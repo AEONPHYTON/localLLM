@@ -1,0 +1,11 @@
+/.idea/
+/.venv/
+/data/
+/documentazione/
+/emotion_analisys/.venv/
+/emotion_analisys/data/
+/python/local_llm_gui.log
+/python/old/
+/test.py
+/localllm.md
+/LocalLLM.iml

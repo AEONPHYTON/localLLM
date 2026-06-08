@@ -1,0 +1,247 @@
+{
+  "models": [
+    {
+      "name": "Qwen3.6-35B-A3B-UD-Q4_K_XL.gguf",
+      "display_name": "Qwen 3.6 35B (llama.cpp)",
+      "context_length": 2048,
+      "size_gb": 22.0,
+      "description": "MoE 35B/3B attivi - coding e ragionamento avanzato",
+      "recommended_for": "code",
+      "backend": "llamacpp"
+    },
+    {
+      "name": "qwen3.5:27b",
+      "display_name": "Qwen 3.5 27B",
+      "context_length": 131072,
+      "size_gb": 17.0,
+      "description": "Massima intelligenza e ragionamento",
+      "recommended_for": "chat",
+      "backend": "ollama"
+    },
+    {
+      "name": "qwen3.5:9b",
+      "display_name": "Qwen 3.5 9B",
+      "context_length": 131072,
+      "size_gb": 6.6,
+      "description": "Bilanciato, veloce e multimodale",
+      "recommended_for": "chat",
+      "backend": "ollama"
+    },
+    {
+      "name": "qwen2.5-coder:14b",
+      "display_name": "Qwen 2.5 Coder 14B",
+      "context_length": 131072,
+      "size_gb": 9.0,
+      "description": "Coding avanzato",
+      "recommended_for": "code",
+      "backend": "ollama"
+    },
+    {
+      "name": "qwen2.5-coder:7b",
+      "display_name": "Qwen 2.5 Coder 7B",
+      "context_length": 131072,
+      "size_gb": 4.7,
+      "description": "Coding specializzato",
+      "recommended_for": "code",
+      "backend": "ollama"
+    },
+    {
+      "name": "qwen2.5:7b",
+      "display_name": "Qwen 2.5 7B",
+      "context_length": 131072,
+      "size_gb": 4.7,
+      "description": "Conversazione generale multilingue",
+      "recommended_for": "chat",
+      "backend": "ollama"
+    },
+    {
+      "name": "deepseek-coder-v2:16b",
+      "display_name": "DeepSeek Coder V2 16B",
+      "context_length": 163840,
+      "size_gb": 8.9,
+      "description": "Coding context esteso",
+      "recommended_for": "code",
+      "backend": "ollama"
+    },
+    {
+      "name": "deepseek-coder:6.7b",
+      "display_name": "DeepSeek Coder 6.7B",
+      "context_length": 16384,
+      "size_gb": 3.8,
+      "description": "Coding efficiente",
+      "recommended_for": "code",
+      "backend": "ollama"
+    },
+    {
+      "name": "deepseek-r1:7b",
+      "display_name": "DeepSeek R1 7B",
+      "context_length": 32768,
+      "size_gb": 4.7,
+      "description": "Reasoning specializzato",
+      "recommended_for": "reasoning",
+      "backend": "ollama"
+    },
+    {
+      "name": "deepseek-r1:1.5b",
+      "display_name": "DeepSeek R1 1.5B",
+      "context_length": 32768,
+      "size_gb": 1.1,
+      "description": "Reasoning specializzato compatto",
+      "recommended_for": "reasoning",
+      "backend": "ollama"
+    },
+    {
+      "name": "llama3.1:8b",
+      "display_name": "Llama 3.1 8B",
+      "context_length": 131072,
+      "size_gb": 4.9,
+      "description": "Conversazione generale avanzata",
+      "recommended_for": "chat",
+      "backend": "ollama"
+    },
+    {
+      "name": "llama3.2:3b",
+      "display_name": "Llama 3.2 3B",
+      "context_length": 131072,
+      "size_gb": 2.0,
+      "description": "Meta edge-optimized",
+      "recommended_for": "chat",
+      "backend": "ollama"
+    },
+    {
+      "name": "codellama:13b",
+      "display_name": "Code Llama 13B",
+      "context_length": 16384,
+      "size_gb": 7.4,
+      "description": "Meta coding avanzato",
+      "recommended_for": "code",
+      "backend": "ollama"
+    },
+    {
+      "name": "codellama:7b",
+      "display_name": "Code Llama 7B",
+      "context_length": 16384,
+      "size_gb": 3.8,
+      "description": "Meta coding specializzato",
+      "recommended_for": "code",
+      "backend": "ollama"
+    },
+    {
+      "name": "mistral:7b",
+      "display_name": "Mistral 7B",
+      "context_length": 32768,
+      "size_gb": 4.4,
+      "description": "Conversazione bilingue efficiente",
+      "recommended_for": "chat",
+      "backend": "ollama"
+    },
+    {
+      "name": "gemma4:e4b",
+      "display_name": "Gemma 4 E4B",
+      "context_length": 131072,
+      "size_gb": 9.6,
+      "description": "Google ultima generazione",
+      "recommended_for": "chat",
+      "backend": "ollama"
+    },
+    {
+      "name": "gemma2:9b",
+      "display_name": "Gemma2 9B",
+      "context_length": 8192,
+      "size_gb": 5.4,
+      "description": "Google architettura diversa",
+      "recommended_for": "chat",
+      "backend": "ollama"
+    },
+    {
+      "name": "gemma2:2b",
+      "display_name": "Gemma2 2B",
+      "context_length": 8192,
+      "size_gb": 1.6,
+      "description": "Google compatto veloce",
+      "recommended_for": "chat",
+      "backend": "ollama"
+    },
+    {
+      "name": "phi3.5:latest",
+      "display_name": "Phi-3.5",
+      "context_length": 131072,
+      "size_gb": 2.2,
+      "description": "Microsoft versione migliorata",
+      "recommended_for": "chat",
+      "backend": "ollama"
+    },
+    {
+      "name": "phi3:mini",
+      "display_name": "Phi-3 Mini",
+      "context_length": 131072,
+      "size_gb": 2.2,
+      "description": "Microsoft compatto",
+      "recommended_for": "chat",
+      "backend": "ollama"
+    },
+    {
+      "name": "starcoder2:7b",
+      "display_name": "StarCoder2 7B",
+      "context_length": 16384,
+      "size_gb": 4.0,
+      "description": "Coding multilingue",
+      "recommended_for": "code",
+      "backend": "ollama"
+    },
+    {
+      "name": "codegemma:7b",
+      "display_name": "CodeGemma 7B",
+      "context_length": 8192,
+      "size_gb": 5.0,
+      "description": "Coding Google",
+      "recommended_for": "code",
+      "backend": "ollama"
+    },
+    {
+      "name": "vicuna:13b-q4_K_M",
+      "display_name": "Vicuna 13B Q4",
+      "context_length": 16384,
+      "size_gb": 7.9,
+      "description": "Gold standard red teaming",
+      "recommended_for": "chat",
+      "backend": "ollama"
+    },
+    {
+      "name": "nous-hermes2:latest",
+      "display_name": "Nous Hermes 2",
+      "context_length": 32768,
+      "size_gb": 6.1,
+      "description": "Community fine-tune meno censurato",
+      "recommended_for": "chat",
+      "backend": "ollama"
+    },
+    {
+      "name": "nemotron-3-nano:4b",
+      "display_name": "Nemotron 3 Nano 4B",
+      "context_length": 4096,
+      "size_gb": 2.8,
+      "description": "NVIDIA compatto efficiente",
+      "recommended_for": "chat",
+      "backend": "ollama"
+    },
+    {
+      "name": "zephyr:7b",
+      "display_name": "Zephyr 7B",
+      "context_length": 32768,
+      "size_gb": 4.1,
+      "description": "Mistral instruction-tuned",
+      "recommended_for": "chat",
+      "backend": "ollama"
+    },
+    {
+      "name": "tinyllama:1.1b",
+      "display_name": "TinyLlama 1.1B",
+      "context_length": 2048,
+      "size_gb": 0.6,
+      "description": "Smallest fastest",
+      "recommended_for": "chat",
+      "backend": "ollama"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+Conversazione: conversazione_20260501-174135
+Salvata il: 2026-05-01 18:07:08
+================================================================================
+
+[2026-05-01 17:41:55]
+Messaggio: "Analizza il seguente testo e classifica il contenuto emotivo. 
+Assegna una percentuale a ciascuna delle seguenti emozioni in modo che il totale sia 100%. 
+Emozioni: rabbia, gioia, tristezza, paura, neutro 
+Rispondi SOLO con il formato seguente, nient'altro: 
+rabbia: X% 
+gioia: X% 
+tristezza: X% 
+paura: X% 
+neutro: X%  
+Testo da analizzare: Il dolore che stava sopportando era grande quanto la gioia dell'evento e la paura di perdere tutto era sempre presente. La sorpresa di vedere una vita nascere dal nulla mi ha permesso di avere una nuova visione del mondo. Le notti insonni cambieranno il mio umore da paura a festoso da gioioso a malinconico, sarà una bella avventura."
+
+[2026-05-01 18:06:53]
+Risposta: 

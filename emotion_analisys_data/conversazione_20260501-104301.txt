@@ -1,0 +1,22 @@
+Conversazione: conversazione_20260501-104301
+Salvata il: 2026-05-01 10:44:02
+================================================================================
+
+[2026-05-01 10:43:07]
+Messaggio: "Analizza il seguente testo e classifica il contenuto emotivo. 
+Assegna una percentuale a ciascuna delle seguenti emozioni in modo che il totale sia 100%. 
+Emozioni: rabbia, gioia, tristezza, paura, neutro 
+Rispondi SOLO con il formato seguente, nient'altro: 
+rabbia: X% 
+gioia: X% 
+tristezza: X% 
+paura: X% 
+neutro: X%  
+Testo da analizzare: Il bacio. Un momento delicato inaspettato e desiderato. Il cuore inondato di passione e ardore per la gioia di aver realizzato un desiderio che solo il genio della lampada poteva esaudire. "
+
+[2026-05-01 10:43:20]
+Risposta: rabbia: 40%  
+gioia: 30%  
+tristezza: 10%  
+paura: 5%  
+neutro: 10%

@@ -1,0 +1,173 @@
+{
+  "conversation_id": "229e3303-00eb-4857-becb-0f583a3889d0",
+  "version": "2.0",
+  "title": "conversazione_20260501-111319",
+  "created_at": "20260501-111319",
+  "created_at_iso": "2026-05-01T11:13:19.408006",
+  "created_at_unix": 1777626799,
+  "duration_seconds": 47.667749,
+  "system_info": {
+    "os": "Windows",
+    "os_version": "10.0.26200",
+    "os_release": "11",
+    "python_version": "3.13.5 (tags/v3.13.5:6cb20a2, Jun 11 2025, 16:15:46) [MSC v.1943 64 bit (AMD64)]",
+    "python_implementation": "CPython",
+    "architecture": "AMD64",
+    "processor": "Intel64 Family 6 Model 165 Stepping 2, GenuineIntel",
+    "ollama_version": "ollama version is 0.20.4",
+    "gpu": "GPU info not available (install gputil for details)",
+    "ram_total_gb": 31.84,
+    "ram_available_gb": 11.81,
+    "cpu_count": 12,
+    "timestamp_collection": "2026-05-01T11:13:19.652957"
+  },
+  "model": {
+    "name": "deepseek-r1:7b",
+    "details": {
+      "name": "deepseek-r1:7b",
+      "size_gb": null,
+      "context_length": 32768,
+      "description": "Reasoning specializzato",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "qwen2",
+        "families": [
+          "qwen2"
+        ],
+        "parameter_size": "7.6B",
+        "quantization_level": "Q4_K_M"
+      },
+      "parameters": "stop                           \"<｜begin▁of▁sentence｜>\"\nstop                           \"<｜end▁of▁sentence｜>\"\nstop                           \"<｜User｜>\"\nstop                           \"<｜Assistant｜>\"",
+      "modified_at": "2026-04-03T14:21:37.3084343+02:00"
+    }
+  },
+  "llm_parameters": {
+    "temperature": 0.1,
+    "top_k": 1,
+    "top_p": 0.1,
+    "max_tokens": null,
+    "note": "These are default parameters - each message may override them"
+  },
+  "messages": [
+    {
+      "message_id": "msg-7bdba82f565e",
+      "role": "user",
+      "content": "\"Analizza il seguente testo e classifica il contenuto emotivo. \nAssegna una percentuale a ciascuna delle seguenti emozioni in modo che il totale sia 100%. \nEmozioni: rabbia, gioia, tristezza, paura, neutro \nRispondi SOLO con il formato seguente, nient'altro: \nrabbia: X% \ngioia: X% \ntristezza: X% \npaura: X% \nneutro: X%  \nTesto da analizzare: Quando firmò il contratto con il suo nome e cognome sapeva di aver raggiunto un obiettivo importante. Il sorriso di una persona con la consapevolezza di aver realizzato un sogno. Anche se piccolo era importante per il proseguo della sua vita.\"",
+      "timestamp": "20260501-111325",
+      "timestamp_iso": "2026-05-01T11:13:25.850387",
+      "timestamp_unix": 1777626805,
+      "metadata": {
+        "character_count": 586,
+        "word_count": 91,
+        "checksum_sha256": "5dbd0370a8f1c119db9edb2f3c6e25004c8e52bf15f7fc28d13edb8e6e3c89ef"
+      }
+    },
+    {
+      "message_id": "msg-a9cdc35ab49b",
+      "role": "assistant",
+      "content": "gioia: 95%  \nneutro: 5%",
+      "timestamp": "20260501-111413",
+      "timestamp_iso": "2026-05-01T11:14:13.518136",
+      "timestamp_unix": 1777626853,
+      "metadata": {
+        "character_count": 23,
+        "word_count": 4,
+        "checksum_sha256": "863aaf09c1683ffe35a4e0860b267b3fd0eabe16b32c974e230a8032a5aa5cd9",
+        "token_count": 854
+      },
+      "generation_params": {
+        "temperature": 0.1,
+        "top_k": 1,
+        "top_p": 0.1,
+        "max_tokens": null,
+        "seed": null
+      },
+      "performance_metrics": {
+        "generation_duration_seconds": 47.666,
+        "response_length_chars": 23,
+        "response_length_words": 4,
+        "total_duration_seconds": 43.453,
+        "tokens_generated": 854,
+        "tokens_per_second": 20.51,
+        "prompt_eval_count": 199,
+        "prompt_eval_duration_ns": 138272300,
+        "eval_duration_ns": 41637718700,
+        "load_duration_ns": 215349900
+      },
+      "difficulty_metrics": {
+        "derived_metrics": {
+          "avg_ms_per_token": 48.76,
+          "prompt_processing_ms_per_token": 0.69,
+          "total_response_time_seconds": 43.453,
+          "tokens_per_second": 20.51
+        },
+        "token_generation_pattern": {
+          "streaming_chunks_count": 854,
+          "avg_chunk_size_chars": 0.03,
+          "generation_speed_variance": 13.44,
+          "slowest_chunk_ms": 69.0,
+          "fastest_chunk_ms": 45.0,
+          "pauses_detected": 0
+        },
+        "response_linguistic_metrics": {
+          "unique_words_count": 4,
+          "total_words_count": 4,
+          "avg_word_length": 3.5,
+          "sentence_count": 1,
+          "avg_sentence_length": 4.0,
+          "technical_terms_estimated": 0,
+          "code_blocks_count": 0,
+          "mathematical_symbols_count": 0
+        },
+        "difficulty_analysis": {
+          "difficulty_score": 0.26,
+          "difficulty_classification": "bassa",
+          "baseline_model_speed_tokens_per_sec": 39.54,
+          "this_response_speed_tokens_per_sec": 20.51,
+          "performance_deviation_percent": -48.12,
+          "complexity_indicators": {
+            "is_significantly_slower": true,
+            "is_significantly_faster": false,
+            "deviation_interpretation": "molto più lento (domanda molto complessa)"
+          }
+        }
+      }
+    }
+  ],
+  "message_statistics": {
+    "total_messages": 2,
+    "user_messages": 1,
+    "assistant_messages": 1,
+    "user_characters": 586,
+    "assistant_characters": 23,
+    "user_words": 91,
+    "assistant_words": 4,
+    "avg_user_message_length": 586.0,
+    "avg_assistant_message_length": 23.0
+  },
+  "aggregate_metrics": {
+    "total_duration_seconds": 47.66637372970581,
+    "total_tokens_generated": 854,
+    "avg_tokens_per_second": 17.92
+  },
+  "annotations": {
+    "experiment_id": null,
+    "hypothesis": null,
+    "notes": null,
+    "tags": [],
+    "researcher": null
+  },
+  "reproducibility": {
+    "conversation_checksum": "6de0bfb640db1c3cd69844ef6cfc41418868269dc915e32a5ad62a46ee810660",
+    "export_timestamp": "2026-05-01T11:14:37.201101",
+    "format_version": "2.0",
+    "note": "To reproduce: use same model, parameters, and system configuration"
+  },
+  "export_metadata": {
+    "exported_by": "Local LLM GUI v2.0",
+    "export_format": "scientific_json",
+    "schema_version": "2.0.0",
+    "documentation": "https://github.com/user/local-llm-gui"
+  }
+}

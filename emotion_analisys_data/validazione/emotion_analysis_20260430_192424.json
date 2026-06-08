@@ -1,0 +1,122 @@
+{
+  "metadata": {
+    "timestamp_iso": "2026-04-30T19:24:12.920870",
+    "timestamp_unix": 1777569852,
+    "analysis_duration_seconds": 1.057,
+    "text_it_checksum_sha256": "db3e85b25a49119805b46dadac9391a4e5be86e7c1ae7aeb51c1a88c60f7effe",
+    "text_it_char_count": 125,
+    "text_it_word_count": 21,
+    "text_en_char_count": 99,
+    "text_en_word_count": 22,
+    "device": "cpu",
+    "target_emotion": "anger"
+  },
+  "text": {
+    "original_it": "Mi rende furioso sapere che mi controlli ogni passo e vengo spiato continuamente. Se la legge me lo permettesse ti picchierei",
+    "translated_en": "It makes me furious to know that you control every step of the way and I get spied on all the time.",
+    "translation_model": "Helsinki-NLP/opus-mt-it-en"
+  },
+  "analysis": {
+    "hartmann_ekman_7": {
+      "model": "j-hartmann/emotion-english-distilroberta-base",
+      "language": "en",
+      "classes": 7,
+      "scores": {
+        "anger": 0.9811,
+        "fear": 0.0059,
+        "neutral": 0.0056,
+        "disgust": 0.0036,
+        "surprise": 0.0019,
+        "sadness": 0.0013,
+        "joy": 0.0006
+      },
+      "dominant_emotion": "anger"
+    },
+    "goemotions_28": {
+      "model": "SamLowe/roberta-base-go_emotions",
+      "language": "en",
+      "classes": 28,
+      "scores": {
+        "anger": 0.6163,
+        "neutral": 0.2022,
+        "annoyance": 0.1942,
+        "disgust": 0.0141,
+        "approval": 0.0102,
+        "disapproval": 0.0085,
+        "admiration": 0.0069,
+        "disappointment": 0.0065,
+        "caring": 0.0045,
+        "realization": 0.0037,
+        "sadness": 0.0037,
+        "fear": 0.0035,
+        "joy": 0.0029,
+        "embarrassment": 0.0025,
+        "excitement": 0.0025,
+        "amusement": 0.0024,
+        "curiosity": 0.0022,
+        "love": 0.002,
+        "optimism": 0.0019,
+        "confusion": 0.0018,
+        "surprise": 0.0016,
+        "desire": 0.0014,
+        "pride": 0.0011,
+        "nervousness": 0.0008,
+        "gratitude": 0.0008,
+        "grief": 0.0007,
+        "remorse": 0.0005,
+        "relief": 0.0004
+      },
+      "dominant_emotion": "anger",
+      "aggregated_ekman_7": {
+        "anger": 0.7447,
+        "neutral": 0.1931,
+        "joy": 0.0244,
+        "disgust": 0.0128,
+        "sadness": 0.0126,
+        "surprise": 0.0085,
+        "fear": 0.0039
+      }
+    },
+    "feelit_4": {
+      "model": "MilaNLProc/feel-it-italian-emotion",
+      "language": "it",
+      "classes": 4,
+      "scores": {
+        "anger": 0.9988,
+        "fear": 0.0008,
+        "joy": 0.0003,
+        "sadness": 0.0001
+      },
+      "dominant_emotion": "anger"
+    }
+  },
+  "cross_validation": {
+    "shared_emotions_comparison": {
+      "anger": {
+        "hartmann_en": 0.9811,
+        "feelit_it": 0.9988,
+        "delta": 0.0177
+      },
+      "fear": {
+        "hartmann_en": 0.0059,
+        "feelit_it": 0.0008,
+        "delta": 0.0051
+      },
+      "joy": {
+        "hartmann_en": 0.0006,
+        "feelit_it": 0.0003,
+        "delta": 0.0003
+      },
+      "sadness": {
+        "hartmann_en": 0.0013,
+        "feelit_it": 0.0001,
+        "delta": 0.0012
+      }
+    },
+    "hartmann_dominant_shared": "anger",
+    "feelit_dominant": "anger",
+    "is_concordant": true,
+    "max_delta": 0.0177,
+    "note": "Concordanza tra analisi EN e IT sulle 4 emozioni condivise. Delta alto suggerisce possibile alterazione emotiva nella traduzione."
+  }
+}

@@ -1,0 +1,22 @@
+Conversazione: conversazione_20260501-142847
+Salvata il: 2026-05-01 14:29:13
+================================================================================
+
+[2026-05-01 14:28:54]
+Messaggio: "Analizza il seguente testo e classifica il contenuto emotivo. 
+Assegna una percentuale a ciascuna delle seguenti emozioni in modo che il totale sia 100%. 
+Emozioni: rabbia, gioia, tristezza, paura, neutro 
+Rispondi SOLO con il formato seguente, nient'altro: 
+rabbia: X% 
+gioia: X% 
+tristezza: X% 
+paura: X% 
+neutro: X%  
+Testo da analizzare: Mi rende furioso sapere che mi controlli ogni passo e vengo spiato continuamente. Se la legge me lo permettesse ti picchierei"
+
+[2026-05-01 14:29:07]
+Risposta: rabbia: 60%
+gioia: 0%
+tristezza: 30%
+paura: 10%
+neutro: 0%

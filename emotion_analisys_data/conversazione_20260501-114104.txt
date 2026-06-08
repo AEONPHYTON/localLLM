@@ -1,0 +1,21 @@
+Conversazione: conversazione_20260501-114104
+Salvata il: 2026-05-01 11:41:28
+================================================================================
+
+[2026-05-01 11:41:09]
+Messaggio: "Analizza il seguente testo e classifica il contenuto emotivo. 
+Assegna una percentuale a ciascuna delle seguenti emozioni in modo che il totale sia 100%. 
+Emozioni: rabbia, gioia, tristezza, paura, neutro 
+Rispondi SOLO con il formato seguente, nient'altro: 
+rabbia: X% 
+gioia: X% 
+tristezza: X% 
+paura: X% 
+neutro: X%  
+Testo da analizzare: Quando ti fanno una promessa dovrebbe essere mantenuta. Se capisci come ti senti dopo una promessa mancata capirai che il mio stato emotivo si è molto ridotto"
+
+[2026-05-01 11:41:16]
+Risposta: rabbia: 60% 
+gioia: 10% 
+tristezza: 25% 
+neutro: 5%

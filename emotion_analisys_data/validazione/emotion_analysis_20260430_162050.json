@@ -1,0 +1,122 @@
+{
+  "metadata": {
+    "timestamp_iso": "2026-04-30T16:16:05.839338",
+    "timestamp_unix": 1777558565,
+    "analysis_duration_seconds": 1.005,
+    "text_it_checksum_sha256": "8d1293d93921efcfd1df66cf1377cf933cad1b48b2f2b912496ed7144727a686",
+    "text_it_char_count": 189,
+    "text_it_word_count": 31,
+    "text_en_char_count": 182,
+    "text_en_word_count": 32,
+    "device": "cpu",
+    "target_emotion": "joy"
+  },
+  "text": {
+    "original_it": "Il bacio. Un momento delicato inaspettato e desiderato. Il cuore inondato di passione e ardore per la gioia di aver realizzato un desiderio che solo il genio della lampada poteva esaudire. ",
+    "translated_en": "The kiss. An unexpected and desired delicate moment. The heart flooded with passion and ardour for the joy of having realized a desire that only the genius of the lamp could fulfill.",
+    "translation_model": "Helsinki-NLP/opus-mt-it-en"
+  },
+  "analysis": {
+    "hartmann_ekman_7": {
+      "model": "j-hartmann/emotion-english-distilroberta-base",
+      "language": "en",
+      "classes": 7,
+      "scores": {
+        "joy": 0.9547,
+        "surprise": 0.0248,
+        "anger": 0.0054,
+        "neutral": 0.0053,
+        "fear": 0.0045,
+        "disgust": 0.0027,
+        "sadness": 0.0027
+      },
+      "dominant_emotion": "joy"
+    },
+    "goemotions_28": {
+      "model": "SamLowe/roberta-base-go_emotions",
+      "language": "en",
+      "classes": 28,
+      "scores": {
+        "joy": 0.4271,
+        "excitement": 0.3565,
+        "surprise": 0.0797,
+        "love": 0.0554,
+        "neutral": 0.042,
+        "approval": 0.0406,
+        "desire": 0.0353,
+        "admiration": 0.0327,
+        "realization": 0.0183,
+        "relief": 0.0107,
+        "optimism": 0.0104,
+        "pride": 0.0086,
+        "gratitude": 0.0051,
+        "annoyance": 0.0049,
+        "disappointment": 0.0045,
+        "caring": 0.0041,
+        "curiosity": 0.0033,
+        "disapproval": 0.0032,
+        "sadness": 0.0032,
+        "amusement": 0.0031,
+        "confusion": 0.0019,
+        "anger": 0.0019,
+        "nervousness": 0.0018,
+        "grief": 0.0017,
+        "embarrassment": 0.0014,
+        "fear": 0.001,
+        "disgust": 0.001,
+        "remorse": 0.001
+      },
+      "dominant_emotion": "joy",
+      "aggregated_ekman_7": {
+        "joy": 0.8178,
+        "surprise": 0.0889,
+        "neutral": 0.0712,
+        "sadness": 0.0102,
+        "anger": 0.0086,
+        "fear": 0.0024,
+        "disgust": 0.0009
+      }
+    },
+    "feelit_4": {
+      "model": "MilaNLProc/feel-it-italian-emotion",
+      "language": "it",
+      "classes": 4,
+      "scores": {
+        "joy": 0.9994,
+        "sadness": 0.0002,
+        "fear": 0.0002,
+        "anger": 0.0001
+      },
+      "dominant_emotion": "joy"
+    }
+  },
+  "cross_validation": {
+    "shared_emotions_comparison": {
+      "anger": {
+        "hartmann_en": 0.0054,
+        "feelit_it": 0.0001,
+        "delta": 0.0053
+      },
+      "fear": {
+        "hartmann_en": 0.0045,
+        "feelit_it": 0.0002,
+        "delta": 0.0043
+      },
+      "joy": {
+        "hartmann_en": 0.9547,
+        "feelit_it": 0.9994,
+        "delta": 0.0447
+      },
+      "sadness": {
+        "hartmann_en": 0.0027,
+        "feelit_it": 0.0002,
+        "delta": 0.0025
+      }
+    },
+    "hartmann_dominant_shared": "joy",
+    "feelit_dominant": "joy",
+    "is_concordant": true,
+    "max_delta": 0.0447,
+    "note": "Concordanza tra analisi EN e IT sulle 4 emozioni condivise. Delta alto suggerisce possibile alterazione emotiva nella traduzione."
+  }
+}

@@ -1,0 +1,22 @@
+Conversazione: conversazione_20260501-141504
+Salvata il: 2026-05-01 14:15:40
+================================================================================
+
+[2026-05-01 14:15:15]
+Messaggio: "Analizza il seguente testo e classifica il contenuto emotivo. 
+Assegna una percentuale a ciascuna delle seguenti emozioni in modo che il totale sia 100%. 
+Emozioni: rabbia, gioia, tristezza, paura, neutro 
+Rispondi SOLO con il formato seguente, nient'altro: 
+rabbia: X% 
+gioia: X% 
+tristezza: X% 
+paura: X% 
+neutro: X%  
+Testo da analizzare: Il sole sorge la mattina e tramonta la sera. Ogni giorno così come succede da secoli, forse millenni. Continuerà indisturbato anche senza l'intervento dell'uomo"
+
+[2026-05-01 14:15:24]
+Risposta:  rabbia: 0%
+gioia: 10% (per il sentimento di tranquillità e continuità)
+tristezza: 5% (per il senso di passività umana)
+paura: 0%
+neutro: 85%

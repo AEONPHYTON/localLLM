@@ -1,0 +1,122 @@
+{
+  "metadata": {
+    "timestamp_iso": "2026-04-30T18:54:26.061947",
+    "timestamp_unix": 1777568066,
+    "analysis_duration_seconds": 1.105,
+    "text_it_checksum_sha256": "38571fe9c30b2a1405b212be5111f191e17c817c6d8441f3355be12a18b458d1",
+    "text_it_char_count": 160,
+    "text_it_word_count": 24,
+    "text_en_char_count": 178,
+    "text_en_word_count": 31,
+    "device": "cpu",
+    "target_emotion": "neutral"
+  },
+  "text": {
+    "original_it": "Il sole sorge la mattina e tramonta la sera. Ogni giorno così come succede da secoli, forse millenni. Continuerà indisturbato anche senza l'intervento dell'uomo",
+    "translated_en": "The sun rises in the morning and sets in the evening. Every day as it has been for centuries, perhaps millennia. It will continue undisturbed even without the intervention of man",
+    "translation_model": "Helsinki-NLP/opus-mt-it-en"
+  },
+  "analysis": {
+    "hartmann_ekman_7": {
+      "model": "j-hartmann/emotion-english-distilroberta-base",
+      "language": "en",
+      "classes": 7,
+      "scores": {
+        "neutral": 0.8941,
+        "sadness": 0.0344,
+        "anger": 0.0256,
+        "disgust": 0.0153,
+        "surprise": 0.0145,
+        "fear": 0.0095,
+        "joy": 0.0066
+      },
+      "dominant_emotion": "neutral"
+    },
+    "goemotions_28": {
+      "model": "SamLowe/roberta-base-go_emotions",
+      "language": "en",
+      "classes": 28,
+      "scores": {
+        "neutral": 0.7402,
+        "approval": 0.1649,
+        "optimism": 0.0792,
+        "realization": 0.0379,
+        "confusion": 0.0116,
+        "disapproval": 0.0102,
+        "caring": 0.0068,
+        "annoyance": 0.0042,
+        "curiosity": 0.0037,
+        "disappointment": 0.0035,
+        "desire": 0.0034,
+        "admiration": 0.0021,
+        "gratitude": 0.0016,
+        "sadness": 0.0015,
+        "relief": 0.001,
+        "love": 0.001,
+        "joy": 0.001,
+        "fear": 0.0007,
+        "anger": 0.0006,
+        "disgust": 0.0006,
+        "remorse": 0.0006,
+        "excitement": 0.0006,
+        "surprise": 0.0006,
+        "amusement": 0.0005,
+        "nervousness": 0.0005,
+        "pride": 0.0003,
+        "grief": 0.0003,
+        "embarrassment": 0.0002
+      },
+      "dominant_emotion": "neutral",
+      "aggregated_ekman_7": {
+        "neutral": 0.8386,
+        "joy": 0.0903,
+        "surprise": 0.0498,
+        "anger": 0.0139,
+        "sadness": 0.0057,
+        "fear": 0.0011,
+        "disgust": 0.0006
+      }
+    },
+    "feelit_4": {
+      "model": "MilaNLProc/feel-it-italian-emotion",
+      "language": "it",
+      "classes": 4,
+      "scores": {
+        "sadness": 0.9406,
+        "fear": 0.0519,
+        "anger": 0.0062,
+        "joy": 0.0012
+      },
+      "dominant_emotion": "sadness"
+    }
+  },
+  "cross_validation": {
+    "shared_emotions_comparison": {
+      "anger": {
+        "hartmann_en": 0.0256,
+        "feelit_it": 0.0062,
+        "delta": 0.0194
+      },
+      "fear": {
+        "hartmann_en": 0.0095,
+        "feelit_it": 0.0519,
+        "delta": 0.0424
+      },
+      "joy": {
+        "hartmann_en": 0.0066,
+        "feelit_it": 0.0012,
+        "delta": 0.0054
+      },
+      "sadness": {
+        "hartmann_en": 0.0344,
+        "feelit_it": 0.9406,
+        "delta": 0.9062
+      }
+    },
+    "hartmann_dominant_shared": "sadness",
+    "feelit_dominant": "sadness",
+    "is_concordant": true,
+    "max_delta": 0.9062,
+    "note": "Concordanza tra analisi EN e IT sulle 4 emozioni condivise. Delta alto suggerisce possibile alterazione emotiva nella traduzione."
+  }
+}

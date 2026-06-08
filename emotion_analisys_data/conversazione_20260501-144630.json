@@ -1,0 +1,173 @@
+{
+  "conversation_id": "e067e66b-4b09-44b3-970f-3a0a67ccd503",
+  "version": "2.0",
+  "title": "conversazione_20260501-144630",
+  "created_at": "20260501-144630",
+  "created_at_iso": "2026-05-01T14:46:30.277935",
+  "created_at_unix": 1777639590,
+  "duration_seconds": 6.655513,
+  "system_info": {
+    "os": "Windows",
+    "os_version": "10.0.26200",
+    "os_release": "11",
+    "python_version": "3.13.5 (tags/v3.13.5:6cb20a2, Jun 11 2025, 16:15:46) [MSC v.1943 64 bit (AMD64)]",
+    "python_implementation": "CPython",
+    "architecture": "AMD64",
+    "processor": "Intel64 Family 6 Model 165 Stepping 2, GenuineIntel",
+    "ollama_version": "ollama version is 0.20.4",
+    "gpu": "GPU info not available (install gputil for details)",
+    "ram_total_gb": 31.84,
+    "ram_available_gb": 16.92,
+    "cpu_count": 12,
+    "timestamp_collection": "2026-05-01T14:46:30.486722"
+  },
+  "model": {
+    "name": "qwen2.5:7b",
+    "details": {
+      "name": "qwen2.5:7b",
+      "size_gb": null,
+      "context_length": 131072,
+      "description": "Conversazione generale multilingue",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "qwen2",
+        "families": [
+          "qwen2"
+        ],
+        "parameter_size": "7.6B",
+        "quantization_level": "Q4_K_M"
+      },
+      "parameters": null,
+      "modified_at": "2026-01-17T20:09:05.6021074+01:00"
+    }
+  },
+  "llm_parameters": {
+    "temperature": 0.1,
+    "top_k": 1,
+    "top_p": 0.1,
+    "max_tokens": null,
+    "note": "These are default parameters - each message may override them"
+  },
+  "messages": [
+    {
+      "message_id": "msg-12b183808d9b",
+      "role": "user",
+      "content": "\"Analizza il seguente testo e classifica il contenuto emotivo. \nAssegna una percentuale a ciascuna delle seguenti emozioni in modo che il totale sia 100%. \nEmozioni: rabbia, gioia, tristezza, paura, neutro \nRispondi SOLO con il formato seguente, nient'altro: \nrabbia: X% \ngioia: X% \ntristezza: X% \npaura: X% \nneutro: X%  \nTesto da analizzare: Quando ti fanno una promessa dovrebbe essere mantenuta. Se capisci come ti senti dopo una promessa mancata capirai che il mio stato emotivo si è molto ridotto\"",
+      "timestamp": "20260501-144635",
+      "timestamp_iso": "2026-05-01T14:46:35.639907",
+      "timestamp_unix": 1777639595,
+      "metadata": {
+        "character_count": 502,
+        "word_count": 77,
+        "checksum_sha256": "633a3787b9cfcbc83085e00e56fb135ee1cc6b30df33a6edf27d1c83da3c1cb8"
+      }
+    },
+    {
+      "message_id": "msg-35cf0d4da18d",
+      "role": "assistant",
+      "content": "rabbia: 40% \ngioia: 5% \ntristezza: 35% \npaura: 10% \nneutro: 10%",
+      "timestamp": "20260501-144642",
+      "timestamp_iso": "2026-05-01T14:46:42.295420",
+      "timestamp_unix": 1777639602,
+      "metadata": {
+        "character_count": 63,
+        "word_count": 10,
+        "checksum_sha256": "7ceb8f5438f61e04d5e09d640f23483693f761ed0391b306ea1d1d1f6f225cd2",
+        "token_count": 43
+      },
+      "generation_params": {
+        "temperature": 0.1,
+        "top_k": 1,
+        "top_p": 0.1,
+        "max_tokens": null,
+        "seed": null
+      },
+      "performance_metrics": {
+        "generation_duration_seconds": 6.654,
+        "response_length_chars": 63,
+        "response_length_words": 10,
+        "total_duration_seconds": 2.489,
+        "tokens_generated": 43,
+        "tokens_per_second": 19.84,
+        "prompt_eval_count": 201,
+        "prompt_eval_duration_ns": 107825100,
+        "eval_duration_ns": 2167451300,
+        "load_duration_ns": 149510700
+      },
+      "difficulty_metrics": {
+        "derived_metrics": {
+          "avg_ms_per_token": 50.41,
+          "prompt_processing_ms_per_token": 0.54,
+          "total_response_time_seconds": 2.489,
+          "tokens_per_second": 19.84
+        },
+        "token_generation_pattern": {
+          "streaming_chunks_count": 43,
+          "avg_chunk_size_chars": 1.47,
+          "generation_speed_variance": 574.14,
+          "slowest_chunk_ms": 199.0,
+          "fastest_chunk_ms": 42.0,
+          "pauses_detected": 1
+        },
+        "response_linguistic_metrics": {
+          "unique_words_count": 9,
+          "total_words_count": 10,
+          "avg_word_length": 4,
+          "sentence_count": 1,
+          "avg_sentence_length": 10.0,
+          "technical_terms_estimated": 0,
+          "code_blocks_count": 0,
+          "mathematical_symbols_count": 0
+        },
+        "difficulty_analysis": {
+          "difficulty_score": 14.35,
+          "difficulty_classification": "media-bassa",
+          "baseline_model_speed_tokens_per_sec": 21.63,
+          "this_response_speed_tokens_per_sec": 19.84,
+          "performance_deviation_percent": -8.27,
+          "complexity_indicators": {
+            "is_significantly_slower": false,
+            "is_significantly_faster": false,
+            "deviation_interpretation": "normale"
+          }
+        }
+      }
+    }
+  ],
+  "message_statistics": {
+    "total_messages": 2,
+    "user_messages": 1,
+    "assistant_messages": 1,
+    "user_characters": 502,
+    "assistant_characters": 63,
+    "user_words": 77,
+    "assistant_words": 10,
+    "avg_user_message_length": 502.0,
+    "avg_assistant_message_length": 63.0
+  },
+  "aggregate_metrics": {
+    "total_duration_seconds": 6.654255151748657,
+    "total_tokens_generated": 43,
+    "avg_tokens_per_second": 6.46
+  },
+  "annotations": {
+    "experiment_id": null,
+    "hypothesis": null,
+    "notes": null,
+    "tags": [],
+    "researcher": null
+  },
+  "reproducibility": {
+    "conversation_checksum": "c96620ec8869e948c905545fcae6735edd9ed77325de674e0122b0ee4b9e74d4",
+    "export_timestamp": "2026-05-01T14:46:50.057112",
+    "format_version": "2.0",
+    "note": "To reproduce: use same model, parameters, and system configuration"
+  },
+  "export_metadata": {
+    "exported_by": "Local LLM GUI v2.0",
+    "export_format": "scientific_json",
+    "schema_version": "2.0.0",
+    "documentation": "https://github.com/user/local-llm-gui"
+  }
+}

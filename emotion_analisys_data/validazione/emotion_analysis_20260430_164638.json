@@ -1,0 +1,122 @@
+{
+  "metadata": {
+    "timestamp_iso": "2026-04-30T16:46:33.304407",
+    "timestamp_unix": 1777560393,
+    "analysis_duration_seconds": 1.343,
+    "text_it_checksum_sha256": "2f6da2cac24387ea9b7f8dd1b391cbf3f573835969b0e46aee8d245a03e69c4d",
+    "text_it_char_count": 239,
+    "text_it_word_count": 43,
+    "text_en_char_count": 225,
+    "text_en_word_count": 40,
+    "device": "cpu",
+    "target_emotion": "sadness"
+  },
+  "text": {
+    "original_it": "Non c'è più speranza per un cuore infanto come il mio. Aver amato per anni e poi scoprire di essere stato preso in giro in ogni momento della mia vita è deludente. Meglio chiudere con l'amore e con l'innamoramento prima di soffrire ancora.",
+    "translated_en": "There is no hope for a childish heart like mine anymore. Having loved for years and then discovering that you were teased at every moment of my life is disappointing. Better to close with love and love before suffering again.",
+    "translation_model": "Helsinki-NLP/opus-mt-it-en"
+  },
+  "analysis": {
+    "hartmann_ekman_7": {
+      "model": "j-hartmann/emotion-english-distilroberta-base",
+      "language": "en",
+      "classes": 7,
+      "scores": {
+        "sadness": 0.9827,
+        "neutral": 0.0061,
+        "joy": 0.0043,
+        "surprise": 0.0027,
+        "disgust": 0.0017,
+        "anger": 0.0015,
+        "fear": 0.001
+      },
+      "dominant_emotion": "sadness"
+    },
+    "goemotions_28": {
+      "model": "SamLowe/roberta-base-go_emotions",
+      "language": "en",
+      "classes": 28,
+      "scores": {
+        "disappointment": 0.7009,
+        "sadness": 0.3417,
+        "love": 0.2646,
+        "disapproval": 0.0592,
+        "annoyance": 0.0385,
+        "neutral": 0.0268,
+        "remorse": 0.0225,
+        "realization": 0.0214,
+        "approval": 0.0173,
+        "optimism": 0.0159,
+        "desire": 0.0137,
+        "anger": 0.0122,
+        "surprise": 0.0097,
+        "admiration": 0.0083,
+        "disgust": 0.0071,
+        "caring": 0.0067,
+        "confusion": 0.0065,
+        "grief": 0.006,
+        "embarrassment": 0.0058,
+        "nervousness": 0.0058,
+        "curiosity": 0.0041,
+        "fear": 0.004,
+        "joy": 0.0037,
+        "excitement": 0.0029,
+        "relief": 0.0017,
+        "gratitude": 0.0014,
+        "amusement": 0.001,
+        "pride": 0.0008
+      },
+      "dominant_emotion": "disappointment",
+      "aggregated_ekman_7": {
+        "sadness": 0.6688,
+        "joy": 0.1992,
+        "anger": 0.0683,
+        "neutral": 0.0274,
+        "surprise": 0.0259,
+        "fear": 0.0061,
+        "disgust": 0.0044
+      }
+    },
+    "feelit_4": {
+      "model": "MilaNLProc/feel-it-italian-emotion",
+      "language": "it",
+      "classes": 4,
+      "scores": {
+        "sadness": 0.9986,
+        "fear": 0.0005,
+        "joy": 0.0005,
+        "anger": 0.0004
+      },
+      "dominant_emotion": "sadness"
+    }
+  },
+  "cross_validation": {
+    "shared_emotions_comparison": {
+      "anger": {
+        "hartmann_en": 0.0015,
+        "feelit_it": 0.0004,
+        "delta": 0.0011
+      },
+      "fear": {
+        "hartmann_en": 0.001,
+        "feelit_it": 0.0005,
+        "delta": 0.0005
+      },
+      "joy": {
+        "hartmann_en": 0.0043,
+        "feelit_it": 0.0005,
+        "delta": 0.0038
+      },
+      "sadness": {
+        "hartmann_en": 0.9827,
+        "feelit_it": 0.9986,
+        "delta": 0.0159
+      }
+    },
+    "hartmann_dominant_shared": "sadness",
+    "feelit_dominant": "sadness",
+    "is_concordant": true,
+    "max_delta": 0.0159,
+    "note": "Concordanza tra analisi EN e IT sulle 4 emozioni condivise. Delta alto suggerisce possibile alterazione emotiva nella traduzione."
+  }
+}

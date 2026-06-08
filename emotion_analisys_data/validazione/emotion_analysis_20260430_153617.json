@@ -1,0 +1,122 @@
+{
+  "metadata": {
+    "timestamp_iso": "2026-04-30T15:35:33.414947",
+    "timestamp_unix": 1777556133,
+    "analysis_duration_seconds": 0.987,
+    "text_it_checksum_sha256": "f29de5435ed394253392d3c079db2d4f5443660e77f7816bf40c398e5d7d08ac",
+    "text_it_char_count": 183,
+    "text_it_word_count": 29,
+    "text_en_char_count": 168,
+    "text_en_word_count": 30,
+    "device": "cpu",
+    "target_emotion": "joy"
+  },
+  "text": {
+    "original_it": "Stava sfogliando il suo catalogo preferito quando arrivò alla pagina che le avevano indicato. Il sorriso di lei si aprì spontaneamente al solo vedere l'immagine del suo caro gattino. ",
+    "translated_en": "She was browsing her favorite catalog when she arrived at the page they had indicated. Her smile spontaneously opened at the very sight of the image of her dear kitten.",
+    "translation_model": "Helsinki-NLP/opus-mt-it-en"
+  },
+  "analysis": {
+    "hartmann_ekman_7": {
+      "model": "j-hartmann/emotion-english-distilroberta-base",
+      "language": "en",
+      "classes": 7,
+      "scores": {
+        "joy": 0.7975,
+        "neutral": 0.1238,
+        "surprise": 0.0356,
+        "disgust": 0.0249,
+        "anger": 0.0144,
+        "sadness": 0.0022,
+        "fear": 0.0017
+      },
+      "dominant_emotion": "joy"
+    },
+    "goemotions_28": {
+      "model": "SamLowe/roberta-base-go_emotions",
+      "language": "en",
+      "classes": 28,
+      "scores": {
+        "neutral": 0.4347,
+        "joy": 0.2689,
+        "excitement": 0.0952,
+        "admiration": 0.0746,
+        "approval": 0.052,
+        "love": 0.0289,
+        "realization": 0.0205,
+        "amusement": 0.0091,
+        "pride": 0.0084,
+        "surprise": 0.0075,
+        "relief": 0.0062,
+        "optimism": 0.0033,
+        "caring": 0.0032,
+        "desire": 0.0032,
+        "sadness": 0.0026,
+        "gratitude": 0.0026,
+        "annoyance": 0.0023,
+        "disappointment": 0.0017,
+        "curiosity": 0.0016,
+        "confusion": 0.0014,
+        "grief": 0.0014,
+        "fear": 0.0013,
+        "nervousness": 0.0013,
+        "disapproval": 0.0009,
+        "disgust": 0.0009,
+        "embarrassment": 0.0008,
+        "anger": 0.0007,
+        "remorse": 0.0006
+      },
+      "dominant_emotion": "neutral",
+      "aggregated_ekman_7": {
+        "joy": 0.4862,
+        "neutral": 0.4699,
+        "surprise": 0.0299,
+        "sadness": 0.0069,
+        "anger": 0.0038,
+        "fear": 0.0025,
+        "disgust": 0.0009
+      }
+    },
+    "feelit_4": {
+      "model": "MilaNLProc/feel-it-italian-emotion",
+      "language": "it",
+      "classes": 4,
+      "scores": {
+        "joy": 0.9994,
+        "sadness": 0.0003,
+        "fear": 0.0002,
+        "anger": 0.0001
+      },
+      "dominant_emotion": "joy"
+    }
+  },
+  "cross_validation": {
+    "shared_emotions_comparison": {
+      "anger": {
+        "hartmann_en": 0.0144,
+        "feelit_it": 0.0001,
+        "delta": 0.0143
+      },
+      "fear": {
+        "hartmann_en": 0.0017,
+        "feelit_it": 0.0002,
+        "delta": 0.0015
+      },
+      "joy": {
+        "hartmann_en": 0.7975,
+        "feelit_it": 0.9994,
+        "delta": 0.2019
+      },
+      "sadness": {
+        "hartmann_en": 0.0022,
+        "feelit_it": 0.0003,
+        "delta": 0.0019
+      }
+    },
+    "hartmann_dominant_shared": "joy",
+    "feelit_dominant": "joy",
+    "is_concordant": true,
+    "max_delta": 0.2019,
+    "note": "Concordanza tra analisi EN e IT sulle 4 emozioni condivise. Delta alto suggerisce possibile alterazione emotiva nella traduzione."
+  }
+}

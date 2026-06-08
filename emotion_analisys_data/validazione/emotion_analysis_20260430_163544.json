@@ -1,0 +1,122 @@
+{
+  "metadata": {
+    "timestamp_iso": "2026-04-30T16:35:21.812268",
+    "timestamp_unix": 1777559721,
+    "analysis_duration_seconds": 1.117,
+    "text_it_checksum_sha256": "5562d6c43826087efaf48ed07dcbf44564bfd2ec9122528cd0ddcf4cd1678690",
+    "text_it_char_count": 193,
+    "text_it_word_count": 33,
+    "text_en_char_count": 178,
+    "text_en_word_count": 33,
+    "device": "cpu",
+    "target_emotion": "fear"
+  },
+  "text": {
+    "original_it": "Sono caduto in un dirupo profondo e buio. Non si vedeva nulla e sentivo muoversi qualcosa dietro di me. Forse era solo suggestione oppure c'era davvero qualcosa dietro di me pronto a mangiarmi.",
+    "translated_en": "I fell into a deep and dark cliff. I couldn't see anything and felt something moving behind me. Maybe it was just suggestion or there was really something behind me ready to eat.",
+    "translation_model": "Helsinki-NLP/opus-mt-it-en"
+  },
+  "analysis": {
+    "hartmann_ekman_7": {
+      "model": "j-hartmann/emotion-english-distilroberta-base",
+      "language": "en",
+      "classes": 7,
+      "scores": {
+        "fear": 0.9642,
+        "surprise": 0.0141,
+        "disgust": 0.0061,
+        "sadness": 0.006,
+        "neutral": 0.0053,
+        "anger": 0.0032,
+        "joy": 0.001
+      },
+      "dominant_emotion": "fear"
+    },
+    "goemotions_28": {
+      "model": "SamLowe/roberta-base-go_emotions",
+      "language": "en",
+      "classes": 28,
+      "scores": {
+        "neutral": 0.3892,
+        "confusion": 0.2932,
+        "realization": 0.1974,
+        "sadness": 0.0837,
+        "disappointment": 0.0756,
+        "nervousness": 0.0386,
+        "fear": 0.0323,
+        "curiosity": 0.0239,
+        "annoyance": 0.0165,
+        "approval": 0.0163,
+        "embarrassment": 0.0152,
+        "surprise": 0.0121,
+        "disapproval": 0.0074,
+        "remorse": 0.0065,
+        "optimism": 0.0058,
+        "grief": 0.0042,
+        "disgust": 0.0042,
+        "relief": 0.003,
+        "caring": 0.003,
+        "joy": 0.0026,
+        "amusement": 0.0023,
+        "anger": 0.0021,
+        "desire": 0.0017,
+        "love": 0.0016,
+        "excitement": 0.0016,
+        "admiration": 0.001,
+        "gratitude": 0.0008,
+        "pride": 0.0005
+      },
+      "dominant_emotion": "neutral",
+      "aggregated_ekman_7": {
+        "surprise": 0.4239,
+        "neutral": 0.3264,
+        "sadness": 0.1491,
+        "fear": 0.0571,
+        "anger": 0.0209,
+        "joy": 0.0192,
+        "disgust": 0.0034
+      }
+    },
+    "feelit_4": {
+      "model": "MilaNLProc/feel-it-italian-emotion",
+      "language": "it",
+      "classes": 4,
+      "scores": {
+        "sadness": 0.9968,
+        "joy": 0.0017,
+        "fear": 0.0013,
+        "anger": 0.0002
+      },
+      "dominant_emotion": "sadness"
+    }
+  },
+  "cross_validation": {
+    "shared_emotions_comparison": {
+      "anger": {
+        "hartmann_en": 0.0032,
+        "feelit_it": 0.0002,
+        "delta": 0.003
+      },
+      "fear": {
+        "hartmann_en": 0.9642,
+        "feelit_it": 0.0013,
+        "delta": 0.9629
+      },
+      "joy": {
+        "hartmann_en": 0.001,
+        "feelit_it": 0.0017,
+        "delta": 0.0007
+      },
+      "sadness": {
+        "hartmann_en": 0.006,
+        "feelit_it": 0.9968,
+        "delta": 0.9908
+      }
+    },
+    "hartmann_dominant_shared": "fear",
+    "feelit_dominant": "sadness",
+    "is_concordant": false,
+    "max_delta": 0.9908,
+    "note": "Concordanza tra analisi EN e IT sulle 4 emozioni condivise. Delta alto suggerisce possibile alterazione emotiva nella traduzione."
+  }
+}

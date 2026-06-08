@@ -1,0 +1,22 @@
+Conversazione: conversazione_20260501-145702
+Salvata il: 2026-05-01 15:07:20
+================================================================================
+
+[2026-05-01 14:57:09]
+Messaggio: "Analizza il seguente testo e classifica il contenuto emotivo. 
+Assegna una percentuale a ciascuna delle seguenti emozioni in modo che il totale sia 100%. 
+Emozioni: rabbia, gioia, tristezza, paura, neutro 
+Rispondi SOLO con il formato seguente, nient'altro: 
+rabbia: X% 
+gioia: X% 
+tristezza: X% 
+paura: X% 
+neutro: X%  
+Testo da analizzare: Rimanere senza soldi, senza amici, senza speranza, senza amore questo è quello che mi spaventa più di ogni cosa. Potrei avere solo un centesimo in banca, ma dubito di riuscire a vivere senza il resto."
+
+[2026-05-01 15:06:15]
+Risposta: rabbia: 0%
+gioia: 0%
+tristezza: 30%
+paura: 65%
+neutro: 5%

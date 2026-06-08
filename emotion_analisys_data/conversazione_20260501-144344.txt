@@ -1,0 +1,22 @@
+Conversazione: conversazione_20260501-144344
+Salvata il: 2026-05-01 14:44:07
+================================================================================
+
+[2026-05-01 14:43:49]
+Messaggio: "Analizza il seguente testo e classifica il contenuto emotivo. 
+Assegna una percentuale a ciascuna delle seguenti emozioni in modo che il totale sia 100%. 
+Emozioni: rabbia, gioia, tristezza, paura, neutro 
+Rispondi SOLO con il formato seguente, nient'altro: 
+rabbia: X% 
+gioia: X% 
+tristezza: X% 
+paura: X% 
+neutro: X%  
+Testo da analizzare: Essere definiti come la persona più cattiva del mondo con un tono così acceso e collerico mi ha fatto infuriare. Io non sono cattivo, odio solo tutti gli esseri viventi."
+
+[2026-05-01 14:43:56]
+Risposta: rabbia: 60% 
+gioia: 0% 
+tristezza: 10% 
+paura: 5% 
+neutro: 25%

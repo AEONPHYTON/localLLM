@@ -1,0 +1,122 @@
+{
+  "metadata": {
+    "timestamp_iso": "2026-04-30T16:39:28.426808",
+    "timestamp_unix": 1777559968,
+    "analysis_duration_seconds": 1.155,
+    "text_it_checksum_sha256": "7c100224422e291f57be452fbe48a0cd6d3b893926314088a8f524e3ae32fa53",
+    "text_it_char_count": 200,
+    "text_it_word_count": 35,
+    "text_en_char_count": 175,
+    "text_en_word_count": 34,
+    "device": "cpu",
+    "target_emotion": "fear"
+  },
+  "text": {
+    "original_it": "Rimanere senza soldi, senza amici, senza speranza, senza amore questo è quello che mi spaventa più di ogni cosa. Potrei avere solo un centesimo in banca, ma dubito di riuscire a vivere senza il resto.",
+    "translated_en": "Staying without money, without friends, without hope, without love is what scares me most of all. I may only have a penny in the bank, but I doubt I can live without the rest.",
+    "translation_model": "Helsinki-NLP/opus-mt-it-en"
+  },
+  "analysis": {
+    "hartmann_ekman_7": {
+      "model": "j-hartmann/emotion-english-distilroberta-base",
+      "language": "en",
+      "classes": 7,
+      "scores": {
+        "fear": 0.9857,
+        "sadness": 0.0068,
+        "neutral": 0.0025,
+        "anger": 0.0019,
+        "surprise": 0.0014,
+        "disgust": 0.0011,
+        "joy": 0.0006
+      },
+      "dominant_emotion": "fear"
+    },
+    "goemotions_28": {
+      "model": "SamLowe/roberta-base-go_emotions",
+      "language": "en",
+      "classes": 28,
+      "scores": {
+        "fear": 0.6173,
+        "nervousness": 0.4025,
+        "sadness": 0.1773,
+        "disappointment": 0.0973,
+        "confusion": 0.0846,
+        "neutral": 0.0346,
+        "realization": 0.0265,
+        "curiosity": 0.0246,
+        "disapproval": 0.0221,
+        "caring": 0.0194,
+        "annoyance": 0.018,
+        "approval": 0.0156,
+        "love": 0.0137,
+        "optimism": 0.0101,
+        "grief": 0.0085,
+        "surprise": 0.0084,
+        "joy": 0.0078,
+        "admiration": 0.0077,
+        "excitement": 0.0074,
+        "embarrassment": 0.0072,
+        "disgust": 0.0068,
+        "anger": 0.0062,
+        "remorse": 0.0048,
+        "desire": 0.0046,
+        "amusement": 0.0044,
+        "relief": 0.0043,
+        "gratitude": 0.001,
+        "pride": 0.0009
+      },
+      "dominant_emotion": "fear",
+      "aggregated_ekman_7": {
+        "fear": 0.6205,
+        "sadness": 0.1795,
+        "surprise": 0.0877,
+        "joy": 0.0495,
+        "neutral": 0.0305,
+        "anger": 0.0282,
+        "disgust": 0.0041
+      }
+    },
+    "feelit_4": {
+      "model": "MilaNLProc/feel-it-italian-emotion",
+      "language": "it",
+      "classes": 4,
+      "scores": {
+        "fear": 0.9957,
+        "joy": 0.0027,
+        "sadness": 0.0012,
+        "anger": 0.0004
+      },
+      "dominant_emotion": "fear"
+    }
+  },
+  "cross_validation": {
+    "shared_emotions_comparison": {
+      "anger": {
+        "hartmann_en": 0.0019,
+        "feelit_it": 0.0004,
+        "delta": 0.0015
+      },
+      "fear": {
+        "hartmann_en": 0.9857,
+        "feelit_it": 0.9957,
+        "delta": 0.01
+      },
+      "joy": {
+        "hartmann_en": 0.0006,
+        "feelit_it": 0.0027,
+        "delta": 0.0021
+      },
+      "sadness": {
+        "hartmann_en": 0.0068,
+        "feelit_it": 0.0012,
+        "delta": 0.0056
+      }
+    },
+    "hartmann_dominant_shared": "fear",
+    "feelit_dominant": "fear",
+    "is_concordant": true,
+    "max_delta": 0.01,
+    "note": "Concordanza tra analisi EN e IT sulle 4 emozioni condivise. Delta alto suggerisce possibile alterazione emotiva nella traduzione."
+  }
+}

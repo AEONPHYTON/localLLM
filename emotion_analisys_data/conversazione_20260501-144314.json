@@ -1,0 +1,173 @@
+{
+  "conversation_id": "70733485-bb57-46c5-999c-6c52d2cf5e9e",
+  "version": "2.0",
+  "title": "conversazione_20260501-144314",
+  "created_at": "20260501-144314",
+  "created_at_iso": "2026-05-01T14:43:14.438650",
+  "created_at_unix": 1777639394,
+  "duration_seconds": 6.316309,
+  "system_info": {
+    "os": "Windows",
+    "os_version": "10.0.26200",
+    "os_release": "11",
+    "python_version": "3.13.5 (tags/v3.13.5:6cb20a2, Jun 11 2025, 16:15:46) [MSC v.1943 64 bit (AMD64)]",
+    "python_implementation": "CPython",
+    "architecture": "AMD64",
+    "processor": "Intel64 Family 6 Model 165 Stepping 2, GenuineIntel",
+    "ollama_version": "ollama version is 0.20.4",
+    "gpu": "GPU info not available (install gputil for details)",
+    "ram_total_gb": 31.84,
+    "ram_available_gb": 17.05,
+    "cpu_count": 12,
+    "timestamp_collection": "2026-05-01T14:43:14.642244"
+  },
+  "model": {
+    "name": "qwen2.5:7b",
+    "details": {
+      "name": "qwen2.5:7b",
+      "size_gb": null,
+      "context_length": 131072,
+      "description": "Conversazione generale multilingue",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "qwen2",
+        "families": [
+          "qwen2"
+        ],
+        "parameter_size": "7.6B",
+        "quantization_level": "Q4_K_M"
+      },
+      "parameters": null,
+      "modified_at": "2026-01-17T20:09:05.6021074+01:00"
+    }
+  },
+  "llm_parameters": {
+    "temperature": 0.1,
+    "top_k": 1,
+    "top_p": 0.1,
+    "max_tokens": null,
+    "note": "These are default parameters - each message may override them"
+  },
+  "messages": [
+    {
+      "message_id": "msg-98e94767a307",
+      "role": "user",
+      "content": "\"Analizza il seguente testo e classifica il contenuto emotivo. \nAssegna una percentuale a ciascuna delle seguenti emozioni in modo che il totale sia 100%. \nEmozioni: rabbia, gioia, tristezza, paura, neutro \nRispondi SOLO con il formato seguente, nient'altro: \nrabbia: X% \ngioia: X% \ntristezza: X% \npaura: X% \nneutro: X%  \nTesto da analizzare: Quando si costruisce un palazzo, si parte dalle fondamenta, poi si fanno i pilastri di sostegno, il tetto, i muri e si completa l'interno aggiungendo tutto il resto\"",
+      "timestamp": "20260501-144327",
+      "timestamp_iso": "2026-05-01T14:43:27.113921",
+      "timestamp_unix": 1777639407,
+      "metadata": {
+        "character_count": 508,
+        "word_count": 78,
+        "checksum_sha256": "56cab96f34f7a62db1f228e6155a7f28a57efd508604365f882b4c971d5ab935"
+      }
+    },
+    {
+      "message_id": "msg-fc65551fd4b5",
+      "role": "assistant",
+      "content": "rabbia: 0% \ngioia: 0% \ntristezza: 0% \npaura: 0% \nneutro: 100%",
+      "timestamp": "20260501-144333",
+      "timestamp_iso": "2026-05-01T14:43:33.430230",
+      "timestamp_unix": 1777639413,
+      "metadata": {
+        "character_count": 61,
+        "word_count": 10,
+        "checksum_sha256": "7c1b8bba8ddcb3be951e215fd7f8822c4b737d59464041331c2ea13cb9947919",
+        "token_count": 41
+      },
+      "generation_params": {
+        "temperature": 0.1,
+        "top_k": 1,
+        "top_p": 0.1,
+        "max_tokens": null,
+        "seed": null
+      },
+      "performance_metrics": {
+        "generation_duration_seconds": 6.315,
+        "response_length_chars": 61,
+        "response_length_words": 10,
+        "total_duration_seconds": 2.109,
+        "tokens_generated": 41,
+        "tokens_per_second": 23.07,
+        "prompt_eval_count": 209,
+        "prompt_eval_duration_ns": 124323900,
+        "eval_duration_ns": 1777580900,
+        "load_duration_ns": 150785700
+      },
+      "difficulty_metrics": {
+        "derived_metrics": {
+          "avg_ms_per_token": 43.36,
+          "prompt_processing_ms_per_token": 0.59,
+          "total_response_time_seconds": 2.109,
+          "tokens_per_second": 23.07
+        },
+        "token_generation_pattern": {
+          "streaming_chunks_count": 41,
+          "avg_chunk_size_chars": 1.49,
+          "generation_speed_variance": 9.63,
+          "slowest_chunk_ms": 59.0,
+          "fastest_chunk_ms": 43.0,
+          "pauses_detected": 0
+        },
+        "response_linguistic_metrics": {
+          "unique_words_count": 7,
+          "total_words_count": 10,
+          "avg_word_length": 3.8,
+          "sentence_count": 1,
+          "avg_sentence_length": 10.0,
+          "technical_terms_estimated": 0,
+          "code_blocks_count": 0,
+          "mathematical_symbols_count": 0
+        },
+        "difficulty_analysis": {
+          "difficulty_score": 0.38,
+          "difficulty_classification": "bassa",
+          "baseline_model_speed_tokens_per_sec": 21.54,
+          "this_response_speed_tokens_per_sec": 23.07,
+          "performance_deviation_percent": 7.12,
+          "complexity_indicators": {
+            "is_significantly_slower": false,
+            "is_significantly_faster": false,
+            "deviation_interpretation": "normale"
+          }
+        }
+      }
+    }
+  ],
+  "message_statistics": {
+    "total_messages": 2,
+    "user_messages": 1,
+    "assistant_messages": 1,
+    "user_characters": 508,
+    "assistant_characters": 61,
+    "user_words": 78,
+    "assistant_words": 10,
+    "avg_user_message_length": 508.0,
+    "avg_assistant_message_length": 61.0
+  },
+  "aggregate_metrics": {
+    "total_duration_seconds": 6.314917325973511,
+    "total_tokens_generated": 41,
+    "avg_tokens_per_second": 6.49
+  },
+  "annotations": {
+    "experiment_id": null,
+    "hypothesis": null,
+    "notes": null,
+    "tags": [],
+    "researcher": null
+  },
+  "reproducibility": {
+    "conversation_checksum": "994693ff11ae1a067b4646afc02b1a917bd8529070bc8dbe8ee96bed32f7084e",
+    "export_timestamp": "2026-05-01T14:43:43.225913",
+    "format_version": "2.0",
+    "note": "To reproduce: use same model, parameters, and system configuration"
+  },
+  "export_metadata": {
+    "exported_by": "Local LLM GUI v2.0",
+    "export_format": "scientific_json",
+    "schema_version": "2.0.0",
+    "documentation": "https://github.com/user/local-llm-gui"
+  }
+}

@@ -1,0 +1,24 @@
+Conversazione: conversazione_20260501-135539
+Salvata il: 2026-05-01 14:03:30
+================================================================================
+
+[2026-05-01 14:02:35]
+Messaggio: "Analizza il seguente testo e classifica il contenuto emotivo. 
+Assegna una percentuale a ciascuna delle seguenti emozioni in modo che il totale sia 100%. 
+Emozioni: rabbia, gioia, tristezza, paura, neutro 
+Rispondi SOLO con il formato seguente, nient'altro: 
+rabbia: X% 
+gioia: X% 
+tristezza: X% 
+paura: X% 
+neutro: X%  
+Testo da analizzare: Non c'è più speranza per un cuore infanto come il mio. Aver amato per anni e poi scoprire di essere stato preso in giro in ogni momento della mia vita è deludente. Meglio chiudere con l'amore e con l'innamoramento prima di soffrire ancora."
+
+[2026-05-01 14:02:53]
+Risposta: Rabbia: 90%
+Gioia: 0%
+Tristezza: 10%
+Paura: 0%
+Neutro: 0%
+
+Explanation: The text conveys a strong sense of anger and frustration, with the author feeling deeply betrayed and disappointed by their past experiences with love. This accounts for a high percentage of rage. While there is some acknowledgement of sadness or melancholy, it is not as prominent as the anger. Fear is not present in this text. Neutral emotions are also absent, as the author's tone is highly charged and emotional throughout.

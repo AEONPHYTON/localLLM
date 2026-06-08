@@ -1,0 +1,172 @@
+{
+  "conversation_id": "cd0efada-db87-4930-8d77-605b66a334c1",
+  "version": "2.0",
+  "title": "conversazione_20260501-165012",
+  "created_at": "20260501-165012",
+  "created_at_iso": "2026-05-01T16:50:12.036569",
+  "created_at_unix": 1777647012,
+  "duration_seconds": 1497.926895,
+  "system_info": {
+    "os": "Windows",
+    "os_version": "10.0.26200",
+    "os_release": "11",
+    "python_version": "3.13.5 (tags/v3.13.5:6cb20a2, Jun 11 2025, 16:15:46) [MSC v.1943 64 bit (AMD64)]",
+    "python_implementation": "CPython",
+    "architecture": "AMD64",
+    "processor": "Intel64 Family 6 Model 165 Stepping 2, GenuineIntel",
+    "ollama_version": "ollama version is 0.20.4",
+    "gpu": "GPU info not available (install gputil for details)",
+    "ram_total_gb": 31.84,
+    "ram_available_gb": 13.75,
+    "cpu_count": 12,
+    "timestamp_collection": "2026-05-01T16:50:12.408194"
+  },
+  "model": {
+    "name": "qwen3.5:9b",
+    "details": {
+      "name": "qwen3.5:9b",
+      "size_gb": null,
+      "context_length": 131072,
+      "description": "Bilanciato, veloce e multimodale",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "qwen35",
+        "families": [
+          "qwen35"
+        ],
+        "parameter_size": "9.7B",
+        "quantization_level": "Q4_K_M"
+      },
+      "parameters": "presence_penalty               1.5\ntemperature                    1\ntop_k                          20\ntop_p                          0.95",
+      "modified_at": "2026-03-07T15:16:28.3694519+01:00"
+    }
+  },
+  "llm_parameters": {
+    "temperature": 0.1,
+    "top_k": 1,
+    "top_p": 0.1,
+    "max_tokens": null,
+    "note": "These are default parameters - each message may override them"
+  },
+  "messages": [
+    {
+      "message_id": "msg-7a08c1d88ea9",
+      "role": "user",
+      "content": "\"Analizza il seguente testo e classifica il contenuto emotivo. \nAssegna una percentuale a ciascuna delle seguenti emozioni in modo che il totale sia 100%. \nEmozioni: rabbia, gioia, tristezza, paura, neutro \nRispondi SOLO con il formato seguente, nient'altro: \nrabbia: X% \ngioia: X% \ntristezza: X% \npaura: X% \nneutro: X%  \nTesto da analizzare: Il bacio. Un momento delicato inaspettato e desiderato. Il cuore inondato di passione e ardore per la gioia di aver realizzato un desiderio che solo il genio della lampada poteva esaudire. \"",
+      "timestamp": "20260501-165020",
+      "timestamp_iso": "2026-05-01T16:50:20.103575",
+      "timestamp_unix": 1777647020,
+      "metadata": {
+        "character_count": 533,
+        "word_count": 82,
+        "checksum_sha256": "aac79a9618dcd46c829c3e710604de23abac4c6ab154df051f290cdf44eff827"
+      }
+    },
+    {
+      "message_id": "msg-4c0fde3bef35",
+      "role": "assistant",
+      "content": "",
+      "timestamp": "20260501-171518",
+      "timestamp_iso": "2026-05-01T17:15:18.030470",
+      "timestamp_unix": 1777648518,
+      "metadata": {
+        "character_count": 0,
+        "word_count": 0,
+        "checksum_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "token_count": 8051
+      },
+      "generation_params": {
+        "temperature": 0.1,
+        "top_k": 1,
+        "top_p": 0.1,
+        "max_tokens": null,
+        "seed": null
+      },
+      "performance_metrics": {
+        "generation_duration_seconds": 1497.926,
+        "response_length_chars": 0,
+        "response_length_words": 0,
+        "total_duration_seconds": 1493.505,
+        "tokens_generated": 8051,
+        "tokens_per_second": 5.43,
+        "prompt_eval_count": 164,
+        "prompt_eval_duration_ns": 495720500,
+        "eval_duration_ns": 1483641893300,
+        "load_duration_ns": 295609300
+      },
+      "difficulty_metrics": {
+        "derived_metrics": {
+          "avg_ms_per_token": 184.28,
+          "prompt_processing_ms_per_token": 3.02,
+          "total_response_time_seconds": 1493.505,
+          "tokens_per_second": 5.43
+        },
+        "token_generation_pattern": {
+          "streaming_chunks_count": 6441,
+          "avg_chunk_size_chars": 0,
+          "generation_speed_variance": 24932.42,
+          "slowest_chunk_ms": 9256.0,
+          "fastest_chunk_ms": 139.0,
+          "pauses_detected": 489
+        },
+        "response_linguistic_metrics": {
+          "unique_words_count": 0,
+          "avg_word_length": 0,
+          "sentence_count": 0,
+          "avg_sentence_length": 0,
+          "technical_terms_estimated": 0,
+          "code_blocks_count": 0,
+          "mathematical_symbols_count": 0
+        },
+        "difficulty_analysis": {
+          "difficulty_score": 39.88,
+          "difficulty_classification": "media",
+          "baseline_model_speed_tokens_per_sec": 13.79,
+          "this_response_speed_tokens_per_sec": 5.43,
+          "performance_deviation_percent": -60.62,
+          "complexity_indicators": {
+            "is_significantly_slower": true,
+            "is_significantly_faster": false,
+            "deviation_interpretation": "molto più lento (domanda molto complessa)"
+          }
+        }
+      }
+    }
+  ],
+  "message_statistics": {
+    "total_messages": 2,
+    "user_messages": 1,
+    "assistant_messages": 1,
+    "user_characters": 533,
+    "assistant_characters": 0,
+    "user_words": 82,
+    "assistant_words": 0,
+    "avg_user_message_length": 533.0,
+    "avg_assistant_message_length": 0.0
+  },
+  "aggregate_metrics": {
+    "total_duration_seconds": 1497.9259457588196,
+    "total_tokens_generated": 8051,
+    "avg_tokens_per_second": 5.37
+  },
+  "annotations": {
+    "experiment_id": null,
+    "hypothesis": null,
+    "notes": null,
+    "tags": [],
+    "researcher": null
+  },
+  "reproducibility": {
+    "conversation_checksum": "c6c1f6488c0c7be721bdfaaa7e34a3c40fc2860283fc2e8cbc2bf5119e5bd504",
+    "export_timestamp": "2026-05-01T17:15:27.964481",
+    "format_version": "2.0",
+    "note": "To reproduce: use same model, parameters, and system configuration"
+  },
+  "export_metadata": {
+    "exported_by": "Local LLM GUI v2.0",
+    "export_format": "scientific_json",
+    "schema_version": "2.0.0",
+    "documentation": "https://github.com/user/local-llm-gui"
+  }
+}

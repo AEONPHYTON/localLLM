@@ -1,0 +1,122 @@
+{
+  "metadata": {
+    "timestamp_iso": "2026-04-30T15:25:02.376520",
+    "timestamp_unix": 1777555502,
+    "analysis_duration_seconds": 1.849,
+    "text_it_checksum_sha256": "5bc633664fd9b15d4fc280e1d252c68b0a202c2abd70e457307ec69ce9d44fbc",
+    "text_it_char_count": 308,
+    "text_it_word_count": 54,
+    "text_en_char_count": 293,
+    "text_en_word_count": 56,
+    "device": "cpu",
+    "target_emotion": "neutral"
+  },
+  "text": {
+    "original_it": "Il dolore che stava sopportando era grande quanto la gioia dell'evento e la paura di perdere tutto era sempre presente. La sorpresa di vedere una vita nascere dal nulla mi ha permesso di avere una nuova visione del mondo. Le notti insonni cambieranno il mio umore da paura a festoso da gioioso a malinconico.",
+    "translated_en": "The pain he was bearing was as great as the joy of the event and the fear of losing everything was always present. The surprise of seeing a life born from nothing allowed me to have a new vision of the world. Sleepless nights will change my mood from fear to festive from joyful to melancholy.",
+    "translation_model": "Helsinki-NLP/opus-mt-it-en"
+  },
+  "analysis": {
+    "hartmann_ekman_7": {
+      "model": "j-hartmann/emotion-english-distilroberta-base",
+      "language": "en",
+      "classes": 7,
+      "scores": {
+        "sadness": 0.5273,
+        "joy": 0.401,
+        "surprise": 0.0332,
+        "fear": 0.0282,
+        "neutral": 0.0071,
+        "anger": 0.0017,
+        "disgust": 0.0015
+      },
+      "dominant_emotion": "sadness"
+    },
+    "goemotions_28": {
+      "model": "SamLowe/roberta-base-go_emotions",
+      "language": "en",
+      "classes": 28,
+      "scores": {
+        "surprise": 0.3482,
+        "joy": 0.1596,
+        "sadness": 0.1578,
+        "realization": 0.0977,
+        "fear": 0.094,
+        "nervousness": 0.0823,
+        "excitement": 0.0752,
+        "disappointment": 0.0648,
+        "neutral": 0.0283,
+        "relief": 0.0264,
+        "grief": 0.017,
+        "love": 0.0165,
+        "optimism": 0.0165,
+        "amusement": 0.0158,
+        "approval": 0.015,
+        "admiration": 0.0138,
+        "curiosity": 0.0081,
+        "annoyance": 0.0078,
+        "embarrassment": 0.0076,
+        "desire": 0.0068,
+        "confusion": 0.006,
+        "disapproval": 0.005,
+        "caring": 0.0049,
+        "pride": 0.0047,
+        "remorse": 0.0034,
+        "anger": 0.0025,
+        "disgust": 0.0024,
+        "gratitude": 0.0015
+      },
+      "dominant_emotion": "surprise",
+      "aggregated_ekman_7": {
+        "surprise": 0.3567,
+        "joy": 0.265,
+        "sadness": 0.1943,
+        "fear": 0.1367,
+        "neutral": 0.0336,
+        "anger": 0.0119,
+        "disgust": 0.0019
+      }
+    },
+    "feelit_4": {
+      "model": "MilaNLProc/feel-it-italian-emotion",
+      "language": "it",
+      "classes": 4,
+      "scores": {
+        "sadness": 0.9957,
+        "joy": 0.0024,
+        "fear": 0.0018,
+        "anger": 0.0001
+      },
+      "dominant_emotion": "sadness"
+    }
+  },
+  "cross_validation": {
+    "shared_emotions_comparison": {
+      "anger": {
+        "hartmann_en": 0.0017,
+        "feelit_it": 0.0001,
+        "delta": 0.0016
+      },
+      "fear": {
+        "hartmann_en": 0.0282,
+        "feelit_it": 0.0018,
+        "delta": 0.0264
+      },
+      "joy": {
+        "hartmann_en": 0.401,
+        "feelit_it": 0.0024,
+        "delta": 0.3986
+      },
+      "sadness": {
+        "hartmann_en": 0.5273,
+        "feelit_it": 0.9957,
+        "delta": 0.4684
+      }
+    },
+    "hartmann_dominant_shared": "sadness",
+    "feelit_dominant": "sadness",
+    "is_concordant": true,
+    "max_delta": 0.4684,
+    "note": "Concordanza tra analisi EN e IT sulle 4 emozioni condivise. Delta alto suggerisce possibile alterazione emotiva nella traduzione."
+  }
+}

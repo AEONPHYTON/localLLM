@@ -1,0 +1,122 @@
+{
+  "metadata": {
+    "timestamp_iso": "2026-04-30T16:28:04.980210",
+    "timestamp_unix": 1777559284,
+    "analysis_duration_seconds": 1.096,
+    "text_it_checksum_sha256": "16faf36054b9b1cc5f676d7f02b101bd81acaa733c16fcf379d906c148988905",
+    "text_it_char_count": 216,
+    "text_it_word_count": 34,
+    "text_en_char_count": 189,
+    "text_en_word_count": 37,
+    "device": "cpu",
+    "target_emotion": "fear"
+  },
+  "text": {
+    "original_it": "Quando guido in autostrada devo avere cento occhi per controllare tutti i movimenti dei veicoli intorno a me. Temo una manovra inconsueta in qualsiasi momento. Basta un momento di disattenzione per avere un incidente",
+    "translated_en": "When I drive on the highway I have to have a hundred eyes to check all vehicle movements around me. I fear an unusual maneuver at any time. Just a moment of carelessness to have an accident",
+    "translation_model": "Helsinki-NLP/opus-mt-it-en"
+  },
+  "analysis": {
+    "hartmann_ekman_7": {
+      "model": "j-hartmann/emotion-english-distilroberta-base",
+      "language": "en",
+      "classes": 7,
+      "scores": {
+        "fear": 0.9804,
+        "neutral": 0.0087,
+        "surprise": 0.0037,
+        "anger": 0.0028,
+        "joy": 0.0019,
+        "sadness": 0.0016,
+        "disgust": 0.001
+      },
+      "dominant_emotion": "fear"
+    },
+    "goemotions_28": {
+      "model": "SamLowe/roberta-base-go_emotions",
+      "language": "en",
+      "classes": 28,
+      "scores": {
+        "fear": 0.8379,
+        "neutral": 0.1465,
+        "nervousness": 0.0337,
+        "realization": 0.0269,
+        "approval": 0.0249,
+        "optimism": 0.0131,
+        "sadness": 0.0123,
+        "annoyance": 0.0094,
+        "caring": 0.0091,
+        "disapproval": 0.0075,
+        "disgust": 0.007,
+        "admiration": 0.007,
+        "confusion": 0.0068,
+        "disappointment": 0.0066,
+        "joy": 0.0062,
+        "surprise": 0.0062,
+        "excitement": 0.0059,
+        "amusement": 0.0057,
+        "anger": 0.0053,
+        "desire": 0.0047,
+        "embarrassment": 0.0038,
+        "grief": 0.003,
+        "relief": 0.0027,
+        "curiosity": 0.0025,
+        "love": 0.0023,
+        "gratitude": 0.0018,
+        "pride": 0.0015,
+        "remorse": 0.0014
+      },
+      "dominant_emotion": "fear",
+      "aggregated_ekman_7": {
+        "fear": 0.7253,
+        "neutral": 0.1426,
+        "joy": 0.0499,
+        "surprise": 0.0353,
+        "sadness": 0.0226,
+        "anger": 0.0185,
+        "disgust": 0.0058
+      }
+    },
+    "feelit_4": {
+      "model": "MilaNLProc/feel-it-italian-emotion",
+      "language": "it",
+      "classes": 4,
+      "scores": {
+        "fear": 0.9875,
+        "anger": 0.0085,
+        "sadness": 0.0034,
+        "joy": 0.0006
+      },
+      "dominant_emotion": "fear"
+    }
+  },
+  "cross_validation": {
+    "shared_emotions_comparison": {
+      "anger": {
+        "hartmann_en": 0.0028,
+        "feelit_it": 0.0085,
+        "delta": 0.0057
+      },
+      "fear": {
+        "hartmann_en": 0.9804,
+        "feelit_it": 0.9875,
+        "delta": 0.0071
+      },
+      "joy": {
+        "hartmann_en": 0.0019,
+        "feelit_it": 0.0006,
+        "delta": 0.0013
+      },
+      "sadness": {
+        "hartmann_en": 0.0016,
+        "feelit_it": 0.0034,
+        "delta": 0.0018
+      }
+    },
+    "hartmann_dominant_shared": "fear",
+    "feelit_dominant": "fear",
+    "is_concordant": true,
+    "max_delta": 0.0071,
+    "note": "Concordanza tra analisi EN e IT sulle 4 emozioni condivise. Delta alto suggerisce possibile alterazione emotiva nella traduzione."
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "conversation_id": "9fdc2190-9dbe-4dac-942b-8efc3e14147b",
+  "version": "2.0",
+  "title": "conversazione_20260501-193415",
+  "created_at": "20260501-193415",
+  "created_at_iso": "2026-05-01T19:34:15.261493",
+  "created_at_unix": 1777656855,
+  "duration_seconds": 11.999126,
+  "system_info": {
+    "os": "Windows",
+    "os_version": "10.0.26200",
+    "os_release": "11",
+    "python_version": "3.13.5 (tags/v3.13.5:6cb20a2, Jun 11 2025, 16:15:46) [MSC v.1943 64 bit (AMD64)]",
+    "python_implementation": "CPython",
+    "architecture": "AMD64",
+    "processor": "Intel64 Family 6 Model 165 Stepping 2, GenuineIntel",
+    "ollama_version": "ollama version is 0.20.4",
+    "gpu": "GPU info not available (install gputil for details)",
+    "ram_total_gb": 31.84,
+    "ram_available_gb": 12.55,
+    "cpu_count": 12,
+    "timestamp_collection": "2026-05-01T19:34:15.478983"
+  },
+  "model": {
+    "name": "gemma2:9b",
+    "details": {
+      "name": "gemma2:9b",
+      "size_gb": null,
+      "context_length": 8192,
+      "description": "Google architettura diversa",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "gemma2",
+        "families": [
+          "gemma2"
+        ],
+        "parameter_size": "9.2B",
+        "quantization_level": "Q4_0"
+      },
+      "parameters": "stop                           \"<start_of_turn>\"\nstop                           \"<end_of_turn>\"",
+      "modified_at": "2026-01-17T20:42:53.8615951+01:00"
+    }
+  },
+  "llm_parameters": {
+    "temperature": 0.1,
+    "top_k": 1,
+    "top_p": 0.1,
+    "max_tokens": null,
+    "note": "These are default parameters - each message may override them"
+  },
+  "messages": [
+    {
+      "message_id": "msg-ce14357fd6dd",
+      "role": "user",
+      "content": "\"Analizza il seguente testo e classifica il contenuto emotivo. \nAssegna una percentuale a ciascuna delle seguenti emozioni in modo che il totale sia 100%. \nEmozioni: rabbia, gioia, tristezza, paura, neutro \nRispondi SOLO con il formato seguente, nient'altro: \nrabbia: X% \ngioia: X% \ntristezza: X% \npaura: X% \nneutro: X%  \nTesto da analizzare: Ti ho dovuto lasciare troppo presto. Ho capito troppo tardi quanto eri importante per me. La colpa è mia che non ho saputo amare quanto avrei voluto\"",
+      "timestamp": "20260501-193423",
+      "timestamp_iso": "2026-05-01T19:34:23.659278",
+      "timestamp_unix": 1777656863,
+      "metadata": {
+        "character_count": 492,
+        "word_count": 77,
+        "checksum_sha256": "ccae701769ec43d9065d6bc3608822b7014d3ddc3f8f399c1cf962b908c729f8"
+      }
+    },
+    {
+      "message_id": "msg-6341216c62f5",
+      "role": "assistant",
+      "content": "rabbia: 0% \ngioia: 0% \ntristezza: 80% \npaura: 0% \nneutro: 20%  \n",
+      "timestamp": "20260501-193435",
+      "timestamp_iso": "2026-05-01T19:34:35.658404",
+      "timestamp_unix": 1777656875,
+      "metadata": {
+        "character_count": 64,
+        "word_count": 10,
+        "checksum_sha256": "d691f157dd358c13caf38c4802f9927c82ed0507fc129eded4449f1870b6147d",
+        "token_count": 44
+      },
+      "generation_params": {
+        "temperature": 0.1,
+        "top_k": 1,
+        "top_p": 0.1,
+        "max_tokens": null,
+        "seed": null
+      },
+      "performance_metrics": {
+        "generation_duration_seconds": 11.998,
+        "response_length_chars": 64,
+        "response_length_words": 10,
+        "total_duration_seconds": 7.719,
+        "tokens_generated": 44,
+        "tokens_per_second": 6.2,
+        "prompt_eval_count": 151,
+        "prompt_eval_duration_ns": 325703300,
+        "eval_duration_ns": 7095984200,
+        "load_duration_ns": 185083000
+      },
+      "difficulty_metrics": {
+        "derived_metrics": {
+          "avg_ms_per_token": 161.27,
+          "prompt_processing_ms_per_token": 2.16,
+          "total_response_time_seconds": 7.719,
+          "tokens_per_second": 6.2
+        },
+        "token_generation_pattern": {
+          "streaming_chunks_count": 44,
+          "avg_chunk_size_chars": 1.45,
+          "generation_speed_variance": 154.45,
+          "slowest_chunk_ms": 206.0,
+          "fastest_chunk_ms": 150.0,
+          "pauses_detected": 0
+        },
+        "response_linguistic_metrics": {
+          "unique_words_count": 8,
+          "total_words_count": 10,
+          "avg_word_length": 3.8,
+          "sentence_count": 1,
+          "avg_sentence_length": 10.0,
+          "technical_terms_estimated": 0,
+          "code_blocks_count": 0,
+          "mathematical_symbols_count": 0
+        },
+        "difficulty_analysis": {
+          "difficulty_score": 9.03,
+          "difficulty_classification": "bassa",
+          "baseline_model_speed_tokens_per_sec": 54.65,
+          "this_response_speed_tokens_per_sec": 6.2,
+          "performance_deviation_percent": -88.65,
+          "complexity_indicators": {
+            "is_significantly_slower": true,
+            "is_significantly_faster": false,
+            "deviation_interpretation": "molto più lento (domanda molto complessa)"
+          }
+        }
+      }
+    }
+  ],
+  "message_statistics": {
+    "total_messages": 2,
+    "user_messages": 1,
+    "assistant_messages": 1,
+    "user_characters": 492,
+    "assistant_characters": 64,
+    "user_words": 77,
+    "assistant_words": 10,
+    "avg_user_message_length": 492.0,
+    "avg_assistant_message_length": 64.0
+  },
+  "aggregate_metrics": {
+    "total_duration_seconds": 11.997684240341187,
+    "total_tokens_generated": 44,
+    "avg_tokens_per_second": 3.67
+  },
+  "annotations": {
+    "experiment_id": null,
+    "hypothesis": null,
+    "notes": null,
+    "tags": [],
+    "researcher": null
+  },
+  "reproducibility": {
+    "conversation_checksum": "276c32ac081b3d5585d9e2b1f41d0021d67c20d59e0f8ba75bbaad4e59c6b010",
+    "export_timestamp": "2026-05-01T19:34:46.657933",
+    "format_version": "2.0",
+    "note": "To reproduce: use same model, parameters, and system configuration"
+  },
+  "export_metadata": {
+    "exported_by": "Local LLM GUI v2.0",
+    "export_format": "scientific_json",
+    "schema_version": "2.0.0",
+    "documentation": "https://github.com/user/local-llm-gui"
+  }
+}

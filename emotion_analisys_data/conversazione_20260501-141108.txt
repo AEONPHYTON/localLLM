@@ -1,0 +1,25 @@
+Conversazione: conversazione_20260501-141108
+Salvata il: 2026-05-01 14:11:47
+================================================================================
+
+[2026-05-01 14:11:15]
+Messaggio: "Analizza il seguente testo e classifica il contenuto emotivo. 
+Assegna una percentuale a ciascuna delle seguenti emozioni in modo che il totale sia 100%. 
+Emozioni: rabbia, gioia, tristezza, paura, neutro 
+Rispondi SOLO con il formato seguente, nient'altro: 
+rabbia: X% 
+gioia: X% 
+tristezza: X% 
+paura: X% 
+neutro: X%  
+Testo da analizzare: Quando firmò il contratto con il suo nome e cognome sapeva di aver raggiunto un obiettivo importante. Il sorriso di una persona con la consapevolezza di aver realizzato un sogno. Anche se piccolo era importante per il proseguo della sua vita."
+
+[2026-05-01 14:11:24]
+Risposta: Gioia: 95%
+Neutro: 5%
+
+Rabbia: 0%
+Tristezza: 0%
+Paura: 0%
+
+Explanation: The text portrays a positive and hopeful emotion, with the person feeling proud and accomplished after achieving an important goal. There is no indication of anger, sadness, or fear in this passage.

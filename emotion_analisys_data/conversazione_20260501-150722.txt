@@ -1,0 +1,18 @@
+Conversazione: conversazione_20260501-150722
+Salvata il: 2026-05-01 15:32:50
+================================================================================
+
+[2026-05-01 15:07:30]
+Messaggio: "Analizza il seguente testo e classifica il contenuto emotivo. 
+Assegna una percentuale a ciascuna delle seguenti emozioni in modo che il totale sia 100%. 
+Emozioni: rabbia, gioia, tristezza, paura, neutro 
+Rispondi SOLO con il formato seguente, nient'altro: 
+rabbia: X% 
+gioia: X% 
+tristezza: X% 
+paura: X% 
+neutro: X%  
+Testo da analizzare: La furia con cui si scatenò contro l'uomo non aveva eguali. Ogni colpo inferto provocava danni irreparabili, ma gli avevano ucciso il figlio"
+
+[2026-05-01 15:30:01]
+Risposta: 

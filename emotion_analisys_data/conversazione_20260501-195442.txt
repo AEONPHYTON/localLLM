@@ -1,0 +1,22 @@
+Conversazione: conversazione_20260501-195442
+Salvata il: 2026-05-01 19:55:53
+================================================================================
+
+[2026-05-01 19:54:49]
+Messaggio: "Analizza il seguente testo e classifica il contenuto emotivo. 
+Assegna una percentuale a ciascuna delle seguenti emozioni in modo che il totale sia 100%. 
+Emozioni: rabbia, gioia, tristezza, paura, neutro 
+Rispondi SOLO con il formato seguente, nient'altro: 
+rabbia: X% 
+gioia: X% 
+tristezza: X% 
+paura: X% 
+neutro: X%  
+Testo da analizzare: Sono caduto in un dirupo profondo e buio. Non si vedeva nulla e sentivo muoversi qualcosa dietro di me. Forse era solo suggestione oppure c'era davvero qualcosa dietro di me pronto a mangiarmi."
+
+[2026-05-01 19:55:36]
+Risposta: rabbia: 0%
+gioia: 2%
+tristezza: 10%
+paura: 85%
+neutro: 3%

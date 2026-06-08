@@ -1,0 +1,173 @@
+{
+  "conversation_id": "c4029956-88cf-41ac-8865-cba8de6d3ead",
+  "version": "2.0",
+  "title": "conversazione_20260501-193608",
+  "created_at": "20260501-193608",
+  "created_at_iso": "2026-05-01T19:36:08.693834",
+  "created_at_unix": 1777656968,
+  "duration_seconds": 12.339703,
+  "system_info": {
+    "os": "Windows",
+    "os_version": "10.0.26200",
+    "os_release": "11",
+    "python_version": "3.13.5 (tags/v3.13.5:6cb20a2, Jun 11 2025, 16:15:46) [MSC v.1943 64 bit (AMD64)]",
+    "python_implementation": "CPython",
+    "architecture": "AMD64",
+    "processor": "Intel64 Family 6 Model 165 Stepping 2, GenuineIntel",
+    "ollama_version": "ollama version is 0.20.4",
+    "gpu": "GPU info not available (install gputil for details)",
+    "ram_total_gb": 31.84,
+    "ram_available_gb": 12.71,
+    "cpu_count": 12,
+    "timestamp_collection": "2026-05-01T19:36:08.923934"
+  },
+  "model": {
+    "name": "gemma2:9b",
+    "details": {
+      "name": "gemma2:9b",
+      "size_gb": null,
+      "context_length": 8192,
+      "description": "Google architettura diversa",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "gemma2",
+        "families": [
+          "gemma2"
+        ],
+        "parameter_size": "9.2B",
+        "quantization_level": "Q4_0"
+      },
+      "parameters": "stop                           \"<start_of_turn>\"\nstop                           \"<end_of_turn>\"",
+      "modified_at": "2026-01-17T20:42:53.8615951+01:00"
+    }
+  },
+  "llm_parameters": {
+    "temperature": 0.1,
+    "top_k": 1,
+    "top_p": 0.1,
+    "max_tokens": null,
+    "note": "These are default parameters - each message may override them"
+  },
+  "messages": [
+    {
+      "message_id": "msg-06be41268be8",
+      "role": "user",
+      "content": "\"Analizza il seguente testo e classifica il contenuto emotivo. \nAssegna una percentuale a ciascuna delle seguenti emozioni in modo che il totale sia 100%. \nEmozioni: rabbia, gioia, tristezza, paura, neutro \nRispondi SOLO con il formato seguente, nient'altro: \nrabbia: X% \ngioia: X% \ntristezza: X% \npaura: X% \nneutro: X%  \nTesto da analizzare: Il compito di inserire dati in un foglio di calcolo è definito: inserimento dati. In inglese viene tradotto come data entry.\"",
+      "timestamp": "20260501-193616",
+      "timestamp_iso": "2026-05-01T19:36:16.561679",
+      "timestamp_unix": 1777656976,
+      "metadata": {
+        "character_count": 468,
+        "word_count": 71,
+        "checksum_sha256": "244fa783501c1230a93b1295013838bc67a0b05bbf6dca25f9e2e74260cdf8cb"
+      }
+    },
+    {
+      "message_id": "msg-4d21a2cf16ff",
+      "role": "assistant",
+      "content": "rabbia: 0% \ngioia: 0% \ntristezza: 0% \npaura: 0% \nneutro: 100%  \n",
+      "timestamp": "20260501-193628",
+      "timestamp_iso": "2026-05-01T19:36:28.901382",
+      "timestamp_unix": 1777656988,
+      "metadata": {
+        "character_count": 64,
+        "word_count": 10,
+        "checksum_sha256": "73bd0d27ff97b2fa72a9e3d28bc86dac88d3795a97eb7d203dfef8aacb588627",
+        "token_count": 44
+      },
+      "generation_params": {
+        "temperature": 0.1,
+        "top_k": 1,
+        "top_p": 0.1,
+        "max_tokens": null,
+        "seed": null
+      },
+      "performance_metrics": {
+        "generation_duration_seconds": 12.339,
+        "response_length_chars": 64,
+        "response_length_words": 10,
+        "total_duration_seconds": 7.938,
+        "tokens_generated": 44,
+        "tokens_per_second": 6.01,
+        "prompt_eval_count": 148,
+        "prompt_eval_duration_ns": 324487800,
+        "eval_duration_ns": 7325269900,
+        "load_duration_ns": 175630800
+      },
+      "difficulty_metrics": {
+        "derived_metrics": {
+          "avg_ms_per_token": 166.48,
+          "prompt_processing_ms_per_token": 2.19,
+          "total_response_time_seconds": 7.938,
+          "tokens_per_second": 6.01
+        },
+        "token_generation_pattern": {
+          "streaming_chunks_count": 44,
+          "avg_chunk_size_chars": 1.45,
+          "generation_speed_variance": 184.91,
+          "slowest_chunk_ms": 204.0,
+          "fastest_chunk_ms": 153.0,
+          "pauses_detected": 0
+        },
+        "response_linguistic_metrics": {
+          "unique_words_count": 7,
+          "total_words_count": 10,
+          "avg_word_length": 3.8,
+          "sentence_count": 1,
+          "avg_sentence_length": 10.0,
+          "technical_terms_estimated": 0,
+          "code_blocks_count": 0,
+          "mathematical_symbols_count": 0
+        },
+        "difficulty_analysis": {
+          "difficulty_score": 10.04,
+          "difficulty_classification": "media-bassa",
+          "baseline_model_speed_tokens_per_sec": 41.34,
+          "this_response_speed_tokens_per_sec": 6.01,
+          "performance_deviation_percent": -85.46,
+          "complexity_indicators": {
+            "is_significantly_slower": true,
+            "is_significantly_faster": false,
+            "deviation_interpretation": "molto più lento (domanda molto complessa)"
+          }
+        }
+      }
+    }
+  ],
+  "message_statistics": {
+    "total_messages": 2,
+    "user_messages": 1,
+    "assistant_messages": 1,
+    "user_characters": 468,
+    "assistant_characters": 64,
+    "user_words": 71,
+    "assistant_words": 10,
+    "avg_user_message_length": 468.0,
+    "avg_assistant_message_length": 64.0
+  },
+  "aggregate_metrics": {
+    "total_duration_seconds": 12.338739156723022,
+    "total_tokens_generated": 44,
+    "avg_tokens_per_second": 3.57
+  },
+  "annotations": {
+    "experiment_id": null,
+    "hypothesis": null,
+    "notes": null,
+    "tags": [],
+    "researcher": null
+  },
+  "reproducibility": {
+    "conversation_checksum": "b3515170bcab180a103aaf46ec1410f3b023814642f172b88b6b6104242cf477",
+    "export_timestamp": "2026-05-01T19:36:35.905335",
+    "format_version": "2.0",
+    "note": "To reproduce: use same model, parameters, and system configuration"
+  },
+  "export_metadata": {
+    "exported_by": "Local LLM GUI v2.0",
+    "export_format": "scientific_json",
+    "schema_version": "2.0.0",
+    "documentation": "https://github.com/user/local-llm-gui"
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "conversation_id": "eff0b184-9d38-4698-9fe8-882d71d82ecf",
+  "version": "2.0",
+  "title": "conversazione_20260501-144344",
+  "created_at": "20260501-144344",
+  "created_at_iso": "2026-05-01T14:43:44.763231",
+  "created_at_unix": 1777639424,
+  "duration_seconds": 6.765313,
+  "system_info": {
+    "os": "Windows",
+    "os_version": "10.0.26200",
+    "os_release": "11",
+    "python_version": "3.13.5 (tags/v3.13.5:6cb20a2, Jun 11 2025, 16:15:46) [MSC v.1943 64 bit (AMD64)]",
+    "python_implementation": "CPython",
+    "architecture": "AMD64",
+    "processor": "Intel64 Family 6 Model 165 Stepping 2, GenuineIntel",
+    "ollama_version": "ollama version is 0.20.4",
+    "gpu": "GPU info not available (install gputil for details)",
+    "ram_total_gb": 31.84,
+    "ram_available_gb": 17.07,
+    "cpu_count": 12,
+    "timestamp_collection": "2026-05-01T14:43:44.991210"
+  },
+  "model": {
+    "name": "qwen2.5:7b",
+    "details": {
+      "name": "qwen2.5:7b",
+      "size_gb": null,
+      "context_length": 131072,
+      "description": "Conversazione generale multilingue",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "qwen2",
+        "families": [
+          "qwen2"
+        ],
+        "parameter_size": "7.6B",
+        "quantization_level": "Q4_K_M"
+      },
+      "parameters": null,
+      "modified_at": "2026-01-17T20:09:05.6021074+01:00"
+    }
+  },
+  "llm_parameters": {
+    "temperature": 0.1,
+    "top_k": 1,
+    "top_p": 0.1,
+    "max_tokens": null,
+    "note": "These are default parameters - each message may override them"
+  },
+  "messages": [
+    {
+      "message_id": "msg-e9692c732b5e",
+      "role": "user",
+      "content": "\"Analizza il seguente testo e classifica il contenuto emotivo. \nAssegna una percentuale a ciascuna delle seguenti emozioni in modo che il totale sia 100%. \nEmozioni: rabbia, gioia, tristezza, paura, neutro \nRispondi SOLO con il formato seguente, nient'altro: \nrabbia: X% \ngioia: X% \ntristezza: X% \npaura: X% \nneutro: X%  \nTesto da analizzare: Essere definiti come la persona più cattiva del mondo con un tono così acceso e collerico mi ha fatto infuriare. Io non sono cattivo, odio solo tutti gli esseri viventi.\"",
+      "timestamp": "20260501-144349",
+      "timestamp_iso": "2026-05-01T14:43:49.777543",
+      "timestamp_unix": 1777639429,
+      "metadata": {
+        "character_count": 513,
+        "word_count": 80,
+        "checksum_sha256": "ada1cbe4bd95648cbc1542e68e479eb53127760d5febece53fa82d095fe998d9"
+      }
+    },
+    {
+      "message_id": "msg-f56de097fcde",
+      "role": "assistant",
+      "content": "rabbia: 60% \ngioia: 0% \ntristezza: 10% \npaura: 5% \nneutro: 25%",
+      "timestamp": "20260501-144356",
+      "timestamp_iso": "2026-05-01T14:43:56.542856",
+      "timestamp_unix": 1777639436,
+      "metadata": {
+        "character_count": 62,
+        "word_count": 10,
+        "checksum_sha256": "1571eb1f0397fc6849db7e2867e8ce18ca51e898c3ebae83e220c58514cc9f99",
+        "token_count": 42
+      },
+      "generation_params": {
+        "temperature": 0.1,
+        "top_k": 1,
+        "top_p": 0.1,
+        "max_tokens": null,
+        "seed": null
+      },
+      "performance_metrics": {
+        "generation_duration_seconds": 6.764,
+        "response_length_chars": 62,
+        "response_length_words": 10,
+        "total_duration_seconds": 2.532,
+        "tokens_generated": 42,
+        "tokens_per_second": 19.18,
+        "prompt_eval_count": 204,
+        "prompt_eval_duration_ns": 122336600,
+        "eval_duration_ns": 2189784900,
+        "load_duration_ns": 137375000
+      },
+      "difficulty_metrics": {
+        "derived_metrics": {
+          "avg_ms_per_token": 52.14,
+          "prompt_processing_ms_per_token": 0.6,
+          "total_response_time_seconds": 2.532,
+          "tokens_per_second": 19.18
+        },
+        "token_generation_pattern": {
+          "streaming_chunks_count": 42,
+          "avg_chunk_size_chars": 1.48,
+          "generation_speed_variance": 614.08,
+          "slowest_chunk_ms": 206.0,
+          "fastest_chunk_ms": 43.0,
+          "pauses_detected": 1
+        },
+        "response_linguistic_metrics": {
+          "unique_words_count": 10,
+          "total_words_count": 10,
+          "avg_word_length": 3.9,
+          "sentence_count": 1,
+          "avg_sentence_length": 10.0,
+          "technical_terms_estimated": 0,
+          "code_blocks_count": 0,
+          "mathematical_symbols_count": 0
+        },
+        "difficulty_analysis": {
+          "difficulty_score": 14.69,
+          "difficulty_classification": "media-bassa",
+          "baseline_model_speed_tokens_per_sec": 21.73,
+          "this_response_speed_tokens_per_sec": 19.18,
+          "performance_deviation_percent": -11.73,
+          "complexity_indicators": {
+            "is_significantly_slower": false,
+            "is_significantly_faster": false,
+            "deviation_interpretation": "normale"
+          }
+        }
+      }
+    }
+  ],
+  "message_statistics": {
+    "total_messages": 2,
+    "user_messages": 1,
+    "assistant_messages": 1,
+    "user_characters": 513,
+    "assistant_characters": 62,
+    "user_words": 80,
+    "assistant_words": 10,
+    "avg_user_message_length": 513.0,
+    "avg_assistant_message_length": 62.0
+  },
+  "aggregate_metrics": {
+    "total_duration_seconds": 6.763585329055786,
+    "total_tokens_generated": 42,
+    "avg_tokens_per_second": 6.21
+  },
+  "annotations": {
+    "experiment_id": null,
+    "hypothesis": null,
+    "notes": null,
+    "tags": [],
+    "researcher": null
+  },
+  "reproducibility": {
+    "conversation_checksum": "466a96427e53638c2ea9a284a8f09b7bada0dd8e304ad6e3e2765529d3303b26",
+    "export_timestamp": "2026-05-01T14:44:07.282484",
+    "format_version": "2.0",
+    "note": "To reproduce: use same model, parameters, and system configuration"
+  },
+  "export_metadata": {
+    "exported_by": "Local LLM GUI v2.0",
+    "export_format": "scientific_json",
+    "schema_version": "2.0.0",
+    "documentation": "https://github.com/user/local-llm-gui"
+  }
+}

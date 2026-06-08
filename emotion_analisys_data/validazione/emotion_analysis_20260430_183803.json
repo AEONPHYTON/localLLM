@@ -1,0 +1,122 @@
+{
+  "metadata": {
+    "timestamp_iso": "2026-04-30T18:37:58.323564",
+    "timestamp_unix": 1777567078,
+    "analysis_duration_seconds": 1.031,
+    "text_it_checksum_sha256": "aba1634b4ce58d9d2507e8982707ad983274cf4eedcad2595c978990a45b42af",
+    "text_it_char_count": 169,
+    "text_it_word_count": 30,
+    "text_en_char_count": 149,
+    "text_en_word_count": 31,
+    "device": "cpu",
+    "target_emotion": "anger"
+  },
+  "text": {
+    "original_it": "Essere definiti come la persona più cattiva del mondo con un tono così acceso e collerico mi ha fatto infuriare. Io non sono cattivo, odio solo tutti gli esseri viventi.",
+    "translated_en": "Being defined as the most evil person in the world with such a burning and angry tone has made me angry. I am not bad, I hate only all living beings.",
+    "translation_model": "Helsinki-NLP/opus-mt-it-en"
+  },
+  "analysis": {
+    "hartmann_ekman_7": {
+      "model": "j-hartmann/emotion-english-distilroberta-base",
+      "language": "en",
+      "classes": 7,
+      "scores": {
+        "anger": 0.9812,
+        "disgust": 0.0093,
+        "neutral": 0.0037,
+        "sadness": 0.0024,
+        "fear": 0.0021,
+        "surprise": 0.0007,
+        "joy": 0.0005
+      },
+      "dominant_emotion": "anger"
+    },
+    "goemotions_28": {
+      "model": "SamLowe/roberta-base-go_emotions",
+      "language": "en",
+      "classes": 28,
+      "scores": {
+        "anger": 0.8579,
+        "annoyance": 0.1476,
+        "neutral": 0.052,
+        "disapproval": 0.0308,
+        "disgust": 0.0186,
+        "sadness": 0.0136,
+        "disappointment": 0.0089,
+        "curiosity": 0.0074,
+        "admiration": 0.0074,
+        "approval": 0.0073,
+        "confusion": 0.006,
+        "caring": 0.0058,
+        "realization": 0.0044,
+        "fear": 0.004,
+        "love": 0.0038,
+        "optimism": 0.0034,
+        "joy": 0.0032,
+        "amusement": 0.0028,
+        "embarrassment": 0.0025,
+        "surprise": 0.0024,
+        "gratitude": 0.0024,
+        "excitement": 0.0019,
+        "desire": 0.0016,
+        "grief": 0.0016,
+        "remorse": 0.0016,
+        "nervousness": 0.0008,
+        "pride": 0.0008,
+        "relief": 0.0004
+      },
+      "dominant_emotion": "anger",
+      "aggregated_ekman_7": {
+        "anger": 0.8629,
+        "neutral": 0.0494,
+        "joy": 0.0279,
+        "sadness": 0.0235,
+        "surprise": 0.0168,
+        "disgust": 0.0155,
+        "fear": 0.004
+      }
+    },
+    "feelit_4": {
+      "model": "MilaNLProc/feel-it-italian-emotion",
+      "language": "it",
+      "classes": 4,
+      "scores": {
+        "anger": 0.9969,
+        "fear": 0.0018,
+        "sadness": 0.0012,
+        "joy": 0.0001
+      },
+      "dominant_emotion": "anger"
+    }
+  },
+  "cross_validation": {
+    "shared_emotions_comparison": {
+      "anger": {
+        "hartmann_en": 0.9812,
+        "feelit_it": 0.9969,
+        "delta": 0.0157
+      },
+      "fear": {
+        "hartmann_en": 0.0021,
+        "feelit_it": 0.0018,
+        "delta": 0.0003
+      },
+      "joy": {
+        "hartmann_en": 0.0005,
+        "feelit_it": 0.0001,
+        "delta": 0.0004
+      },
+      "sadness": {
+        "hartmann_en": 0.0024,
+        "feelit_it": 0.0012,
+        "delta": 0.0012
+      }
+    },
+    "hartmann_dominant_shared": "anger",
+    "feelit_dominant": "anger",
+    "is_concordant": true,
+    "max_delta": 0.0157,
+    "note": "Concordanza tra analisi EN e IT sulle 4 emozioni condivise. Delta alto suggerisce possibile alterazione emotiva nella traduzione."
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "metadata": {
+    "timestamp_iso": "2026-04-30T19:15:23.666823",
+    "timestamp_unix": 1777569323,
+    "analysis_duration_seconds": 0.763,
+    "text_it_checksum_sha256": "e78e2e23f1e52e194963bd84139941d52b5cfdc8b3f1655f004baefa70156339",
+    "text_it_char_count": 123,
+    "text_it_word_count": 21,
+    "text_en_char_count": 114,
+    "text_en_word_count": 20,
+    "device": "cpu",
+    "target_emotion": "neutral"
+  },
+  "text": {
+    "original_it": "Il compio di inserire dati in un foglio di calcolo è definito: inserimento dati. In inglese viene tradotto come data entry.",
+    "translated_en": "The process of entering data into a spreadsheet is defined: data entry. In English it is translated as data entry.",
+    "translation_model": "Helsinki-NLP/opus-mt-it-en"
+  },
+  "analysis": {
+    "hartmann_ekman_7": {
+      "model": "j-hartmann/emotion-english-distilroberta-base",
+      "language": "en",
+      "classes": 7,
+      "scores": {
+        "neutral": 0.9166,
+        "disgust": 0.0323,
+        "surprise": 0.0155,
+        "anger": 0.0146,
+        "fear": 0.0126,
+        "sadness": 0.005,
+        "joy": 0.0035
+      },
+      "dominant_emotion": "neutral"
+    },
+    "goemotions_28": {
+      "model": "SamLowe/roberta-base-go_emotions",
+      "language": "en",
+      "classes": 28,
+      "scores": {
+        "neutral": 0.9157,
+        "approval": 0.0404,
+        "realization": 0.027,
+        "annoyance": 0.0116,
+        "confusion": 0.0056,
+        "disapproval": 0.005,
+        "optimism": 0.0033,
+        "disappointment": 0.0026,
+        "disgust": 0.002,
+        "admiration": 0.0016,
+        "amusement": 0.0015,
+        "anger": 0.0015,
+        "curiosity": 0.0013,
+        "sadness": 0.0012,
+        "fear": 0.0009,
+        "joy": 0.0009,
+        "excitement": 0.0008,
+        "surprise": 0.0007,
+        "caring": 0.0007,
+        "love": 0.0007,
+        "desire": 0.0007,
+        "embarrassment": 0.0006,
+        "gratitude": 0.0004,
+        "relief": 0.0003,
+        "nervousness": 0.0003,
+        "remorse": 0.0002,
+        "pride": 0.0002,
+        "grief": 0.0002
+      },
+      "dominant_emotion": "neutral",
+      "aggregated_ekman_7": {
+        "neutral": 0.9301,
+        "surprise": 0.0337,
+        "anger": 0.0176,
+        "joy": 0.0108,
+        "sadness": 0.0047,
+        "disgust": 0.0019,
+        "fear": 0.0012
+      }
+    },
+    "feelit_4": {
+      "model": "MilaNLProc/feel-it-italian-emotion",
+      "language": "it",
+      "classes": 4,
+      "scores": {
+        "fear": 0.4588,
+        "sadness": 0.255,
+        "anger": 0.2237,
+        "joy": 0.0625
+      },
+      "dominant_emotion": "fear"
+    }
+  },
+  "cross_validation": {
+    "shared_emotions_comparison": {
+      "anger": {
+        "hartmann_en": 0.0146,
+        "feelit_it": 0.2237,
+        "delta": 0.2091
+      },
+      "fear": {
+        "hartmann_en": 0.0126,
+        "feelit_it": 0.4588,
+        "delta": 0.4462
+      },
+      "joy": {
+        "hartmann_en": 0.0035,
+        "feelit_it": 0.0625,
+        "delta": 0.059
+      },
+      "sadness": {
+        "hartmann_en": 0.005,
+        "feelit_it": 0.255,
+        "delta": 0.25
+      }
+    },
+    "hartmann_dominant_shared": "anger",
+    "feelit_dominant": "fear",
+    "is_concordant": false,
+    "max_delta": 0.4462,
+    "note": "Concordanza tra analisi EN e IT sulle 4 emozioni condivise. Delta alto suggerisce possibile alterazione emotiva nella traduzione."
+  }
+}

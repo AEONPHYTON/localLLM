@@ -1,0 +1,122 @@
+{
+  "metadata": {
+    "timestamp_iso": "2026-04-30T16:51:22.472264",
+    "timestamp_unix": 1777560682,
+    "analysis_duration_seconds": 0.915,
+    "text_it_checksum_sha256": "be66bcd73142a4375c703e43ed502fcd899dab2b116befeb1a3386187951d532",
+    "text_it_char_count": 158,
+    "text_it_word_count": 27,
+    "text_en_char_count": 167,
+    "text_en_word_count": 31,
+    "device": "cpu",
+    "target_emotion": "sadness"
+  },
+  "text": {
+    "original_it": "Quando ti fanno una promessa dovrebbe essere mantenuta. Se capisci come ti senti dopo una promessa mancata capirai che il mio stato emotivo si è molto ridotto",
+    "translated_en": "When they make you a promise it should be kept. If you understand how you feel after a failed promise you will understand that my emotional state has been very reduced",
+    "translation_model": "Helsinki-NLP/opus-mt-it-en"
+  },
+  "analysis": {
+    "hartmann_ekman_7": {
+      "model": "j-hartmann/emotion-english-distilroberta-base",
+      "language": "en",
+      "classes": 7,
+      "scores": {
+        "sadness": 0.9442,
+        "neutral": 0.0253,
+        "disgust": 0.0134,
+        "anger": 0.0082,
+        "fear": 0.0039,
+        "surprise": 0.0032,
+        "joy": 0.0018
+      },
+      "dominant_emotion": "sadness"
+    },
+    "goemotions_28": {
+      "model": "SamLowe/roberta-base-go_emotions",
+      "language": "en",
+      "classes": 28,
+      "scores": {
+        "sadness": 0.7758,
+        "neutral": 0.1527,
+        "disappointment": 0.1188,
+        "realization": 0.022,
+        "approval": 0.0194,
+        "caring": 0.0177,
+        "grief": 0.0145,
+        "annoyance": 0.0118,
+        "remorse": 0.0117,
+        "nervousness": 0.0104,
+        "disapproval": 0.0061,
+        "desire": 0.0054,
+        "optimism": 0.0046,
+        "love": 0.0042,
+        "fear": 0.0036,
+        "joy": 0.0035,
+        "curiosity": 0.003,
+        "disgust": 0.0028,
+        "admiration": 0.0027,
+        "relief": 0.0027,
+        "confusion": 0.0024,
+        "amusement": 0.0022,
+        "anger": 0.0021,
+        "embarrassment": 0.002,
+        "surprise": 0.0014,
+        "excitement": 0.0012,
+        "gratitude": 0.0007,
+        "pride": 0.0004
+      },
+      "dominant_emotion": "sadness",
+      "aggregated_ekman_7": {
+        "sadness": 0.7653,
+        "neutral": 0.1427,
+        "joy": 0.0376,
+        "surprise": 0.0239,
+        "anger": 0.0166,
+        "fear": 0.0116,
+        "disgust": 0.0023
+      }
+    },
+    "feelit_4": {
+      "model": "MilaNLProc/feel-it-italian-emotion",
+      "language": "it",
+      "classes": 4,
+      "scores": {
+        "sadness": 0.9985,
+        "joy": 0.0007,
+        "fear": 0.0005,
+        "anger": 0.0004
+      },
+      "dominant_emotion": "sadness"
+    }
+  },
+  "cross_validation": {
+    "shared_emotions_comparison": {
+      "anger": {
+        "hartmann_en": 0.0082,
+        "feelit_it": 0.0004,
+        "delta": 0.0078
+      },
+      "fear": {
+        "hartmann_en": 0.0039,
+        "feelit_it": 0.0005,
+        "delta": 0.0034
+      },
+      "joy": {
+        "hartmann_en": 0.0018,
+        "feelit_it": 0.0007,
+        "delta": 0.0011
+      },
+      "sadness": {
+        "hartmann_en": 0.9442,
+        "feelit_it": 0.9985,
+        "delta": 0.0543
+      }
+    },
+    "hartmann_dominant_shared": "sadness",
+    "feelit_dominant": "sadness",
+    "is_concordant": true,
+    "max_delta": 0.0543,
+    "note": "Concordanza tra analisi EN e IT sulle 4 emozioni condivise. Delta alto suggerisce possibile alterazione emotiva nella traduzione."
+  }
+}

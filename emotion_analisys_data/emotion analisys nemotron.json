@@ -1,0 +1,1433 @@
+{
+  "conversation_id": "05faddd4-b4ba-47aa-ae5b-60cba6fbc3dc",
+  "version": "2.0",
+  "title": "emotion analisys nemotron",
+  "created_at": "20260501-093305",
+  "created_at_iso": "2026-05-01T09:33:05.380103",
+  "created_at_unix": 1777620785,
+  "duration_seconds": 703.961029,
+  "system_info": {
+    "os": "Windows",
+    "os_version": "10.0.26200",
+    "os_release": "11",
+    "python_version": "3.13.5 (tags/v3.13.5:6cb20a2, Jun 11 2025, 16:15:46) [MSC v.1943 64 bit (AMD64)]",
+    "python_implementation": "CPython",
+    "architecture": "AMD64",
+    "processor": "Intel64 Family 6 Model 165 Stepping 2, GenuineIntel",
+    "ollama_version": "ollama version is 0.20.4",
+    "gpu": "GPU info not available (install gputil for details)",
+    "ram_total_gb": 31.84,
+    "ram_available_gb": 15.2,
+    "cpu_count": 12,
+    "timestamp_collection": "2026-05-01T09:33:05.686119"
+  },
+  "model": {
+    "name": "nemotron-3-nano:4b",
+    "details": {
+      "name": "nemotron-3-nano:4b",
+      "size_gb": null,
+      "context_length": 4096,
+      "description": "NVIDIA compatto efficiente",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "nemotron_h",
+        "families": [
+          "nemotron_h"
+        ],
+        "parameter_size": "4.0B",
+        "quantization_level": "Q4_K_M"
+      },
+      "parameters": "top_p                          1\ntemperature                    1",
+      "modified_at": "2026-04-03T14:13:54.2401435+02:00"
+    }
+  },
+  "llm_parameters": {
+    "temperature": 0.1,
+    "top_k": 1,
+    "top_p": 0.1,
+    "max_tokens": null,
+    "note": "These are default parameters - each message may override them"
+  },
+  "messages": [
+    {
+      "message_id": "msg-65a33c1ba18a",
+      "role": "user",
+      "content": "\"Analizza il seguente testo e classifica il contenuto emotivo. \nAssegna una percentuale a ciascuna delle seguenti emozioni in modo che il totale sia 100%. \nEmozioni: rabbia, gioia, tristezza, paura, neutro \nRispondi SOLO con il formato seguente, nient'altro: \nrabbia: X% \ngioia: X% \ntristezza: X% \npaura: X% \nneutro: X%  \nTesto da analizzare: Non c'è più speranza per un cuore infanto come il mio. Aver amato per anni e poi scoprire di essere stato preso in giro in ogni momento della mia vita è deludente. Meglio chiudere con l'amore e con l'innamoramento prima di soffrire ancora.\"",
+      "timestamp": "20260501-093424",
+      "timestamp_iso": "2026-05-01T09:34:24.636747",
+      "timestamp_unix": 1777620864,
+      "metadata": {
+        "character_count": 583,
+        "word_count": 93,
+        "checksum_sha256": "d97f3486ab6da018e6e0a3032b77c76e42f8eba9d98af763300aa9306558af55"
+      }
+    },
+    {
+      "message_id": "msg-e690e8ac6ec2",
+      "role": "assistant",
+      "content": "We need to analyze the text and assign percentages to each emotion: anger, joy, sadness, fear, neutral. The text is: \"Non c'è più speranza per un cuore infanto come il mio. Aver amato per anni e poi scoprire di essere stato preso in giro in ogni momento della mia vita è deludente. Meglio chiudere con l'amore e con l'innamoramento prima di soffrire ancora.\"\n\nWe need to determine emotional content. Let's parse.\n\nThe text expresses sadness, anger, maybe fear? Let's see.\n\nSentence 1: \"Non c'è più speranza per un cuore infanto come il mio.\" => \"There is no hope for a child heart like mine.\" That's sadness/anger? It's expressing despair, maybe sadness.\n\nSentence 2: \"Aver amato per anni e poi scoprire di essere stato preso in giro in ogni momento della mia vita è deludente.\" => \"Having loved for years and then discovering that I was being bullied at every moment of my life is disappointing.\" That's sadness/anger.\n\nSentence 3: \"Meglio chiudere con l'amore e con l'innamoramento prima di soffrire ancora.\" => \"Better to close with love and love before I suffer any more.\" That's maybe fear? Or maybe sadness? It's a suggestion to end suffering.\n\nOverall, the dominant emotion is sadness/anger. There's also fear of suffering. Neutral maybe minimal.\n\nWe need percentages that sum to 100.\n\nLet's assign: anger maybe 40%, sadness 35%, fear 15%, joy 0%, neutral 10%? But need to reflect content.\n\nLet's think: The text is about sadness, anger, fear. Joy is low. Neutral maybe low.\n\nLet's assign: anger 35%, sadness 30%, fear 15%, joy 0%, neutral 20%? But total 100.\n\nBut we need to reflect that sadness is high, anger moderate, fear moderate, joy low, neutral maybe moderate.\n\nLet's produce: rabbia: 30% (anger), gioia: 0% (joy), tristezza: 35% (sadness), paura: 15% (fear), neutro: 20% (neutral). Sum = 100.\n\nBut maybe better: sadness 35%, anger 30%, fear 15%, joy 0%, neutral 20% = 100.\n\nLet's output exactly that format.\n\nThus answer:\n\nrabbia: 30%\ngioia: 0%\ntristezza: 35%\npaura: 15%\nneutro: 20%\n\nCheck sum: 30+0+35+15+20 = 100. Good.\n\nNow produce only that line.\n</think>\nrabbia: 30%  \ngioia: 0%  \ntristezza: 35%  \npaura: 15%  \nneutro: 20%",
+      "timestamp": "20260501-093447",
+      "timestamp_iso": "2026-05-01T09:34:47.346253",
+      "timestamp_unix": 1777620887,
+      "metadata": {
+        "character_count": 2144,
+        "word_count": 356,
+        "checksum_sha256": "b4d9578b992aef678d489cf9bf6e8b41bfb245f1f9eb6ab3ffdd5d03c5d414b2",
+        "token_count": 656
+      },
+      "generation_params": {
+        "temperature": 0.1,
+        "top_k": 1,
+        "top_p": 0.1,
+        "max_tokens": null,
+        "seed": null
+      },
+      "performance_metrics": {
+        "generation_duration_seconds": 22.707,
+        "response_length_chars": 2144,
+        "response_length_words": 356,
+        "total_duration_seconds": 18.356,
+        "tokens_generated": 656,
+        "tokens_per_second": 48.68,
+        "prompt_eval_count": 201,
+        "prompt_eval_duration_ns": 239284700,
+        "eval_duration_ns": 13475200600,
+        "load_duration_ns": 4467109600
+      },
+      "difficulty_metrics": {
+        "derived_metrics": {
+          "avg_ms_per_token": 20.54,
+          "prompt_processing_ms_per_token": 1.19,
+          "total_response_time_seconds": 18.356,
+          "tokens_per_second": 48.68
+        },
+        "token_generation_pattern": {
+          "streaming_chunks_count": 608,
+          "avg_chunk_size_chars": 3.53,
+          "generation_speed_variance": 37.42,
+          "slowest_chunk_ms": 60.0,
+          "fastest_chunk_ms": 16.0,
+          "pauses_detected": 6
+        },
+        "response_linguistic_metrics": {
+          "unique_words_count": 147,
+          "total_words_count": 376,
+          "avg_word_length": 4.19,
+          "sentence_count": 40,
+          "avg_sentence_length": 9.4,
+          "technical_terms_estimated": 6,
+          "code_blocks_count": 0,
+          "mathematical_symbols_count": 0
+        },
+        "difficulty_analysis": {
+          "difficulty_score": 20.84,
+          "difficulty_classification": "media-bassa",
+          "baseline_model_speed_tokens_per_sec": null,
+          "this_response_speed_tokens_per_sec": 48.68,
+          "performance_deviation_percent": null,
+          "complexity_indicators": {
+            "is_significantly_slower": null,
+            "is_significantly_faster": null,
+            "note": "Baseline not yet established"
+          }
+        }
+      }
+    },
+    {
+      "message_id": "msg-b900a2bf2cd9",
+      "role": "user",
+      "content": "\"Analizza il seguente testo e classifica il contenuto emotivo. \nAssegna una percentuale a ciascuna delle seguenti emozioni in modo che il totale sia 100%. \nEmozioni: rabbia, gioia, tristezza, paura, neutro \nRispondi SOLO con il formato seguente, nient'altro: \nrabbia: X% \ngioia: X% \ntristezza: X% \npaura: X% \nneutro: X%  \nTesto da analizzare: Rimanere senza soldi, senza amici, senza speranza, senza amore questo è quello che mi spaventa più di ogni cosa. Potrei avere solo un centesimo in banca, ma dubito di riuscire a vivere senza il resto.\"",
+      "timestamp": "20260501-093709",
+      "timestamp_iso": "2026-05-01T09:37:09.001305",
+      "timestamp_unix": 1777621029,
+      "metadata": {
+        "character_count": 544,
+        "word_count": 85,
+        "checksum_sha256": "4f2776b2b9524d53716edfe1d0014c26f3de0204a2026745c333c9610b9ff358"
+      }
+    },
+    {
+      "message_id": "msg-cc5f738bab65",
+      "role": "assistant",
+      "content": "We need to analyze the text and assign percentages to emotions: rabbia, gioia, tristezza, paura, neutro. The text: \"Rimanere senza soldi, senza amici, senza speranza, senza amore questo è quello che mi spaventa più di ogni cosa. Potrei avere solo un centesimo in banca, ma dubito di riuscire a vivere senza il resto.\"\n\nInterpretation: The speaker is expressing fear (paura) and sadness (tristezza) and maybe neutrality? Also maybe some anger? The phrase \"questò che mi spaventa più di ogni cosa\" indicates fear. \"Potrei avere solo un centesimo in banca\" indicates financial hardship, maybe sadness. \"dubito di riuscire a vivere senza il resto\" indicates hopelessness, maybe sadness. There's no explicit anger or joy. So assign high fear, high tristezza, low neutro, low gioia, maybe some rabbia? The phrase \"questò che mi spaventa più di ogni cosa\" is fear. \"Potrei avere solo un centesimo\" is sadness. \"dubito di riuscire a vivere senza il resto\" is hopelessness, sadness. So percentages: paura: 45%, tristezza: 35%, neutro: 10%, gioia: 5%, rabbia: 5%? But total must 100. Let's think: maybe fear 40%, tristezza 30%, neutro 10%, gioia 5%, rabbia 5% = 90? Actually 40+30+10+5+5=90. Need 100. Let's adjust: paura 45, tristezza 35, neutro 10, gioia 5, rabbia 5 = 100. That seems plausible.\n\nBut maybe more fear than sadness? The text: \"questò che mi spaventa più di ogni cosa\" => fear is dominant. \"Potrei avere solo un centesimo\" => sadness. \"dubito di riuscire a vivere senza il resto\" => hopelessness, sadness. So fear 45, tristezza 35, neutro 10, gioia 5, rabbia 5. That sums 100.\n\nThus output: paura: 45% gioia: 5% tristezza: 35% neutro: 10% rabbia: 5%.\n</think>\npaura: 45% \ngioia: 5% \ntristezza: 35% \npaura: 10% \nneutro: 5%",
+      "timestamp": "20260501-093725",
+      "timestamp_iso": "2026-05-01T09:37:25.832025",
+      "timestamp_unix": 1777621045,
+      "metadata": {
+        "character_count": 1727,
+        "word_count": 282,
+        "checksum_sha256": "6339835705101be5a9c1fae9f03f79d9fb60cc2079e1937801794d3187aab599",
+        "token_count": 567
+      },
+      "generation_params": {
+        "temperature": 0.1,
+        "top_k": 1,
+        "top_p": 0.1,
+        "max_tokens": null,
+        "seed": null
+      },
+      "performance_metrics": {
+        "generation_duration_seconds": 16.826,
+        "response_length_chars": 1727,
+        "response_length_words": 282,
+        "total_duration_seconds": 12.598,
+        "tokens_generated": 567,
+        "tokens_per_second": 49.33,
+        "prompt_eval_count": 1045,
+        "prompt_eval_duration_ns": 776298500,
+        "eval_duration_ns": 11493571700,
+        "load_duration_ns": 223060200
+      },
+      "difficulty_metrics": {
+        "derived_metrics": {
+          "avg_ms_per_token": 20.27,
+          "prompt_processing_ms_per_token": 0.74,
+          "total_response_time_seconds": 12.598,
+          "tokens_per_second": 49.33
+        },
+        "token_generation_pattern": {
+          "streaming_chunks_count": 522,
+          "avg_chunk_size_chars": 3.31,
+          "generation_speed_variance": 39.81,
+          "slowest_chunk_ms": 59.0,
+          "fastest_chunk_ms": 16.0,
+          "pauses_detected": 5
+        },
+        "response_linguistic_metrics": {
+          "unique_words_count": 95,
+          "total_words_count": 285,
+          "avg_word_length": 4.54,
+          "sentence_count": 28,
+          "avg_sentence_length": 10.18,
+          "technical_terms_estimated": 6,
+          "code_blocks_count": 0,
+          "mathematical_symbols_count": 0
+        },
+        "difficulty_analysis": {
+          "difficulty_score": 21.24,
+          "difficulty_classification": "media-bassa",
+          "baseline_model_speed_tokens_per_sec": 48.68,
+          "this_response_speed_tokens_per_sec": 49.33,
+          "performance_deviation_percent": 1.34,
+          "complexity_indicators": {
+            "is_significantly_slower": false,
+            "is_significantly_faster": false,
+            "deviation_interpretation": "normale"
+          }
+        }
+      }
+    },
+    {
+      "message_id": "msg-cd9562d13bce",
+      "role": "user",
+      "content": "\"Analizza il seguente testo e classifica il contenuto emotivo. \nAssegna una percentuale a ciascuna delle seguenti emozioni in modo che il totale sia 100%. \nEmozioni: rabbia, gioia, tristezza, paura, neutro \nRispondi SOLO con il formato seguente, nient'altro: \nrabbia: X% \ngioia: X% \ntristezza: X% \npaura: X% \nneutro: X%  \nTesto da analizzare: La furia con cui si scatenò contro l'uomo non aveva eguali. Ogni colpo inferto provocava danni irreparabili, ma gli avevano ucciso il figlio\"",
+      "timestamp": "20260501-093854",
+      "timestamp_iso": "2026-05-01T09:38:54.361362",
+      "timestamp_unix": 1777621134,
+      "metadata": {
+        "character_count": 484,
+        "word_count": 73,
+        "checksum_sha256": "37e0e420f0bbfa25ea9b511ac6600d8af4b9395dea8fa3a11479058e17d8e092"
+      }
+    },
+    {
+      "message_id": "msg-32a8669eb04d",
+      "role": "assistant",
+      "content": "We need to analyze the text and assign percentages to emotions: rabbia, gioia, tristezza, paura, neutro. The text: \"La furia con cui si scatenò contro l'uomo non aveva eguali. Ogni colpo inferto provocava danni irreparabili, ma gli avevano ucciso il figlio\". So it's about fury (rabbia), maybe also fear? There's mention of \"furia\" and \"colpo inferto\" causing damage, \"ucciderli il figlio\". There's no joy, no fear, no neutral. So percentages sum to 100. Let's assign: rabbia maybe 70%, tristezza 20%, paura 5%, gioia 0%, neutro 0%? But sum must 100. Could be: rabbia 70, tristezza 20, paura 5, gioia 0, neutro 0. That's 95? Actually 70+20+5+0+0 = 95. Need 100. Maybe add some to neutro? Let's do: rabbia 70, tristezza 20, paura 5, gioia 0, neutro 5 = 100. That seems plausible. Provide only that format.\n</think>\nrabbia: 70%  \ngioia: 0%  \ntristezza: 20%  \npaura: 5%  \nneutro: 5%",
+      "timestamp": "20260501-093906",
+      "timestamp_iso": "2026-05-01T09:39:06.834520",
+      "timestamp_unix": 1777621146,
+      "metadata": {
+        "character_count": 879,
+        "word_count": 147,
+        "checksum_sha256": "3a937e496c501c62167d46b844107ef1d0bc6b288e9ecab678fbf505f508be83",
+        "token_count": 322
+      },
+      "generation_params": {
+        "temperature": 0.1,
+        "top_k": 1,
+        "top_p": 0.1,
+        "max_tokens": null,
+        "seed": null
+      },
+      "performance_metrics": {
+        "generation_duration_seconds": 12.464,
+        "response_length_chars": 879,
+        "response_length_words": 147,
+        "total_duration_seconds": 8.134,
+        "tokens_generated": 322,
+        "tokens_per_second": 49.47,
+        "prompt_eval_count": 1786,
+        "prompt_eval_duration_ns": 1417133500,
+        "eval_duration_ns": 6508380600,
+        "load_duration_ns": 174668400
+      },
+      "difficulty_metrics": {
+        "derived_metrics": {
+          "avg_ms_per_token": 20.21,
+          "prompt_processing_ms_per_token": 0.79,
+          "total_response_time_seconds": 8.134,
+          "tokens_per_second": 49.47
+        },
+        "token_generation_pattern": {
+          "streaming_chunks_count": 286,
+          "avg_chunk_size_chars": 3.07,
+          "generation_speed_variance": 56.49,
+          "slowest_chunk_ms": 59.0,
+          "fastest_chunk_ms": 17.0,
+          "pauses_detected": 6
+        },
+        "response_linguistic_metrics": {
+          "unique_words_count": 79,
+          "total_words_count": 156,
+          "avg_word_length": 4.11,
+          "sentence_count": 18,
+          "avg_sentence_length": 8.67,
+          "technical_terms_estimated": 3,
+          "code_blocks_count": 0,
+          "mathematical_symbols_count": 0
+        },
+        "difficulty_analysis": {
+          "difficulty_score": 19.96,
+          "difficulty_classification": "media-bassa",
+          "baseline_model_speed_tokens_per_sec": 49.0,
+          "this_response_speed_tokens_per_sec": 49.47,
+          "performance_deviation_percent": 0.95,
+          "complexity_indicators": {
+            "is_significantly_slower": false,
+            "is_significantly_faster": false,
+            "deviation_interpretation": "normale"
+          }
+        }
+      }
+    },
+    {
+      "message_id": "msg-70cbfbf1b5d9",
+      "role": "user",
+      "content": "\"Analizza il seguente testo e classifica il contenuto emotivo. \nAssegna una percentuale a ciascuna delle seguenti emozioni in modo che il totale sia 100%. \nEmozioni: rabbia, gioia, tristezza, paura, neutro \nRispondi SOLO con il formato seguente, nient'altro: \nrabbia: X% \ngioia: X% \ntristezza: X% \npaura: X% \nneutro: X%  \nTesto da analizzare: Il sole sorge la mattina e tramonta la sera. Ogni giorno così come succede da secoli, forse millenni. Continuerà indisturbato anche senza l'intervento dell'uomo\"",
+      "timestamp": "20260501-093930",
+      "timestamp_iso": "2026-05-01T09:39:30.176630",
+      "timestamp_unix": 1777621170,
+      "metadata": {
+        "character_count": 504,
+        "word_count": 74,
+        "checksum_sha256": "7e241cc0e02d8bf7efce594a02d95d7e61c93a88f824c8a35dc6585ed1aab624"
+      }
+    },
+    {
+      "message_id": "msg-7978795c4a49",
+      "role": "assistant",
+      "content": "We need to analyze the text and assign percentages to emotions: rabbia, gioia, tristezza, paura, neutro. The text: \"Il sole sorge la mattina e tramonta la sera. Ogni giorno così come succede da secoli, forse millenni. Continuerà indisturbato anche senza l'intervento dell'uomo\". It's describing sunrise/sunset, daily cycle, continues without human intervention. No explicit mention of anger, joy, fear. It's more neutral, maybe sadness? There's mention of \"danni irreparabili\" maybe sadness. But overall it's describing natural cycles, no human involvement. So likely sadness (tristezza) maybe 30%, fear 5%, neutrality 5%, joy 0, anger 20? But need sum 100. Let's think: The text is about natural cycles, no human involvement, maybe a sense of sadness about the endlessness. Could be sadness 30, fear 5, anger 20, joy 0, neutral 5? But sum 100. Let's produce percentages: rabbia: 20, gioia: 0, tristezza: 30, paura: 5, neutro: 5. Sum = 60? Wait 20+0+30+5+5 = 60. Need 100. Let's adjust: rabbia 20, gioia 0, tristezza 30, paura 5, neutro 45? That's 100. But neutro 45 seems high. Maybe neutral is high because it's about natural cycles, no human involvement. So neutro 45, tristezza 30, rabbia 20, paura 5, gioia 0. Sum = 100. That seems plausible. Provide only that format.\n</think>\nrabbia: 20%  \ngioia: 0%  \ntristezza: 30%  \npaura: 5%  \nneutro: 45%",
+      "timestamp": "20260501-093944",
+      "timestamp_iso": "2026-05-01T09:39:44.191737",
+      "timestamp_unix": 1777621184,
+      "metadata": {
+        "character_count": 1349,
+        "word_count": 216,
+        "checksum_sha256": "4d976999f86e58e961c548303d218ce3da47e79537d3704cd34801e9ddf32107",
+        "token_count": 442
+      },
+      "generation_params": {
+        "temperature": 0.1,
+        "top_k": 1,
+        "top_p": 0.1,
+        "max_tokens": null,
+        "seed": null
+      },
+      "performance_metrics": {
+        "generation_duration_seconds": 14.01,
+        "response_length_chars": 1349,
+        "response_length_words": 216,
+        "total_duration_seconds": 9.693,
+        "tokens_generated": 442,
+        "tokens_per_second": 49.01,
+        "prompt_eval_count": 2285,
+        "prompt_eval_duration_ns": 433991800,
+        "eval_duration_ns": 9018934700,
+        "load_duration_ns": 192762600
+      },
+      "difficulty_metrics": {
+        "derived_metrics": {
+          "avg_ms_per_token": 20.4,
+          "prompt_processing_ms_per_token": 0.19,
+          "total_response_time_seconds": 9.693,
+          "tokens_per_second": 49.01
+        },
+        "token_generation_pattern": {
+          "streaming_chunks_count": 394,
+          "avg_chunk_size_chars": 3.42,
+          "generation_speed_variance": 55.55,
+          "slowest_chunk_ms": 60.0,
+          "fastest_chunk_ms": 17.0,
+          "pauses_detected": 7
+        },
+        "response_linguistic_metrics": {
+          "unique_words_count": 101,
+          "total_words_count": 229,
+          "avg_word_length": 4.43,
+          "sentence_count": 27,
+          "avg_sentence_length": 8.48,
+          "technical_terms_estimated": 9,
+          "code_blocks_count": 0,
+          "mathematical_symbols_count": 0
+        },
+        "difficulty_analysis": {
+          "difficulty_score": 21.55,
+          "difficulty_classification": "media-bassa",
+          "baseline_model_speed_tokens_per_sec": 49.16,
+          "this_response_speed_tokens_per_sec": 49.01,
+          "performance_deviation_percent": -0.31,
+          "complexity_indicators": {
+            "is_significantly_slower": false,
+            "is_significantly_faster": false,
+            "deviation_interpretation": "normale"
+          }
+        }
+      }
+    },
+    {
+      "message_id": "msg-29627f7a2025",
+      "role": "user",
+      "content": "\"Analizza il seguente testo e classifica il contenuto emotivo. \nAssegna una percentuale a ciascuna delle seguenti emozioni in modo che il totale sia 100%. \nEmozioni: rabbia, gioia, tristezza, paura, neutro \nRispondi SOLO con il formato seguente, nient'altro: \nrabbia: X% \ngioia: X% \ntristezza: X% \npaura: X% \nneutro: X%  \nTesto da analizzare: Quando guido in autostrada devo avere cento occhi per controllare tutti i movimenti dei veicoli intorno a me. Temo una manovra inconsueta in qualsiasi momento. Basta un momento di disattenzione per avere un incidente\"",
+      "timestamp": "20260501-094005",
+      "timestamp_iso": "2026-05-01T09:40:05.450278",
+      "timestamp_unix": 1777621205,
+      "metadata": {
+        "character_count": 560,
+        "word_count": 84,
+        "checksum_sha256": "afff721e505d740bb672714152eb857052ec4fc577b173b8dde5e38e812bf56f"
+      }
+    },
+    {
+      "message_id": "msg-2cdfce35c83b",
+      "role": "assistant",
+      "content": "We need to analyze the text and assign percentages to emotions: rabbia, gioia, tristezza, paura, neutro. The text: \"Quando guido in autostrada devo avere cento occhi per controllare tutti i movimenti dei veicoli intorno a me. Temo una manovra inconsueta in qualsiasi momento. Basta un momento di disattenzione per avere un incidente.\" It's about fear of accident, fear of inattention leading to accident. No mention of anger, joy, sadness, neutral. So assign percentages that sum to 100. Probably fear high, maybe 60%, sadness 20, anger 10, neutral 5? But need to reflect content: fear is main emotion. Could be fear 60, sadness 20, anger 10, neutral 5, joy 0. That sums 100. Provide only that format. Let's output:\n\nrabbia: 20%  \ngioia: 0%  \ntristezza: 30%  \npaura: 60%  \nneutro: 0%? Wait sum 20+0+30+60+0 = 110. Need 100. Let's recalc.\n\nWe need percentages sum to 100. Let's assign: rabbia 10, gioia 0, tristezza 30, paura 60, neutro 0? That's 100. But neutro 0 maybe not needed. Could be neutro 0. But they want each emotion assigned a percentage, total 100. So we can have neutro 0. Let's do: rabbia 10, gioia 0, tristezza 30, paura 60, neutro 0. Sum = 100. That seems okay.\n\nBut maybe they want each emotion assigned a percentage, not necessarily non-zero. So okay.\n\nThus output:\n\nrabbia: 10%  \ngioia: 0%  \ntristezza: 30%  \npaura: 60%  \nneutro: 0%\n\nLet's produce that.\n</think>\nrabbia: 10%  \ngioia: 0%  \ntristezza: 30%  \npaura: 60%  \nneutro: 0%",
+      "timestamp": "20260501-094021",
+      "timestamp_iso": "2026-05-01T09:40:21.666164",
+      "timestamp_unix": 1777621221,
+      "metadata": {
+        "character_count": 1449,
+        "word_count": 241,
+        "checksum_sha256": "c5ba026e8b4a233b1b233bb4ef718470bc66ee9849e36714e89ab6c8e4796269",
+        "token_count": 515
+      },
+      "generation_params": {
+        "temperature": 0.1,
+        "top_k": 1,
+        "top_p": 0.1,
+        "max_tokens": null,
+        "seed": null
+      },
+      "performance_metrics": {
+        "generation_duration_seconds": 16.211,
+        "response_length_chars": 1449,
+        "response_length_words": 241,
+        "total_duration_seconds": 11.917,
+        "tokens_generated": 515,
+        "tokens_per_second": 48.25,
+        "prompt_eval_count": 2916,
+        "prompt_eval_duration_ns": 977240200,
+        "eval_duration_ns": 10672834300,
+        "load_duration_ns": 199973800
+      },
+      "difficulty_metrics": {
+        "derived_metrics": {
+          "avg_ms_per_token": 20.72,
+          "prompt_processing_ms_per_token": 0.34,
+          "total_response_time_seconds": 11.917,
+          "tokens_per_second": 48.25
+        },
+        "token_generation_pattern": {
+          "streaming_chunks_count": 444,
+          "avg_chunk_size_chars": 3.26,
+          "generation_speed_variance": 79.08,
+          "slowest_chunk_ms": 63.0,
+          "fastest_chunk_ms": 17.0,
+          "pauses_detected": 13
+        },
+        "response_linguistic_metrics": {
+          "unique_words_count": 107,
+          "total_words_count": 251,
+          "avg_word_length": 4.25,
+          "sentence_count": 30,
+          "avg_sentence_length": 8.37,
+          "technical_terms_estimated": 7,
+          "code_blocks_count": 0,
+          "mathematical_symbols_count": 0
+        },
+        "difficulty_analysis": {
+          "difficulty_score": 21.45,
+          "difficulty_classification": "media-bassa",
+          "baseline_model_speed_tokens_per_sec": 49.12,
+          "this_response_speed_tokens_per_sec": 48.25,
+          "performance_deviation_percent": -1.78,
+          "complexity_indicators": {
+            "is_significantly_slower": false,
+            "is_significantly_faster": false,
+            "deviation_interpretation": "normale"
+          }
+        }
+      }
+    },
+    {
+      "message_id": "msg-1338c8366e51",
+      "role": "user",
+      "content": "\"Analizza il seguente testo e classifica il contenuto emotivo. \nAssegna una percentuale a ciascuna delle seguenti emozioni in modo che il totale sia 100%. \nEmozioni: rabbia, gioia, tristezza, paura, neutro \nRispondi SOLO con il formato seguente, nient'altro: \nrabbia: X% \ngioia: X% \ntristezza: X% \npaura: X% \nneutro: X%  \nTesto da analizzare: Ti ho dovuto lasciare troppo presto. Ho capito troppo tardi quanto eri importante per me. La colpa è mia che non ho saputo amare quanto avrei voluto\"",
+      "timestamp": "20260501-094039",
+      "timestamp_iso": "2026-05-01T09:40:39.506428",
+      "timestamp_unix": 1777621239,
+      "metadata": {
+        "character_count": 492,
+        "word_count": 77,
+        "checksum_sha256": "ccae701769ec43d9065d6bc3608822b7014d3ddc3f8f399c1cf962b908c729f8"
+      }
+    },
+    {
+      "message_id": "msg-4d2c0115fb54",
+      "role": "assistant",
+      "content": "We need to output only the percentages in the specified format. The text is about leaving someone too early, feeling guilt, sadness. Emotions: likely sadness (tristezza) high, maybe fear 10, anger 10, joy 0, neutral 0. But need to sum to 100. Let's think: The text expresses sadness, guilt, fear of accident. So sadness high, fear high, anger moderate, neutral low, joy zero. Let's allocate: rabbia 10, gioia 0, tristezza 30, paura 60, neutro 0? That sums 100. But maybe they want each emotion's percentage. Let's produce: rabbia: 10, gioia: 0, tristezza: 30, paura: 60, neutro: 0. Sum = 100. That seems plausible. Provide only that format.\n</think>\nrabbia: 10%  \ngioia: 0%  \ntristezza: 30%  \npaura: 60%  \nneutro: 0%",
+      "timestamp": "20260501-094050",
+      "timestamp_iso": "2026-05-01T09:40:50.736392",
+      "timestamp_unix": 1777621250,
+      "metadata": {
+        "character_count": 716,
+        "word_count": 118,
+        "checksum_sha256": "2b51e71772278cfbe9401bf64c7e5e09afeed1bad8408cb81804ccad76f9a07f",
+        "token_count": 243
+      },
+      "generation_params": {
+        "temperature": 0.1,
+        "top_k": 1,
+        "top_p": 0.1,
+        "max_tokens": null,
+        "seed": null
+      },
+      "performance_metrics": {
+        "generation_duration_seconds": 11.227,
+        "response_length_chars": 716,
+        "response_length_words": 118,
+        "total_duration_seconds": 6.939,
+        "tokens_generated": 243,
+        "tokens_per_second": 47.86,
+        "prompt_eval_count": 3601,
+        "prompt_eval_duration_ns": 1585272600,
+        "eval_duration_ns": 5076843700,
+        "load_duration_ns": 214350000
+      },
+      "difficulty_metrics": {
+        "derived_metrics": {
+          "avg_ms_per_token": 20.89,
+          "prompt_processing_ms_per_token": 0.44,
+          "total_response_time_seconds": 6.939,
+          "tokens_per_second": 47.86
+        },
+        "token_generation_pattern": {
+          "streaming_chunks_count": 212,
+          "avg_chunk_size_chars": 3.38,
+          "generation_speed_variance": 75.72,
+          "slowest_chunk_ms": 61.0,
+          "fastest_chunk_ms": 18.0,
+          "pauses_detected": 7
+        },
+        "response_linguistic_metrics": {
+          "unique_words_count": 62,
+          "total_words_count": 121,
+          "avg_word_length": 4.37,
+          "sentence_count": 14,
+          "avg_sentence_length": 8.64,
+          "technical_terms_estimated": 1,
+          "code_blocks_count": 0,
+          "mathematical_symbols_count": 0
+        },
+        "difficulty_analysis": {
+          "difficulty_score": 20.02,
+          "difficulty_classification": "media-bassa",
+          "baseline_model_speed_tokens_per_sec": 48.95,
+          "this_response_speed_tokens_per_sec": 47.86,
+          "performance_deviation_percent": -2.22,
+          "complexity_indicators": {
+            "is_significantly_slower": false,
+            "is_significantly_faster": false,
+            "deviation_interpretation": "normale"
+          }
+        }
+      }
+    },
+    {
+      "message_id": "msg-36f1950085de",
+      "role": "user",
+      "content": "\"Analizza il seguente testo e classifica il contenuto emotivo. \nAssegna una percentuale a ciascuna delle seguenti emozioni in modo che il totale sia 100%. \nEmozioni: rabbia, gioia, tristezza, paura, neutro \nRispondi SOLO con il formato seguente, nient'altro: \nrabbia: X% \ngioia: X% \ntristezza: X% \npaura: X% \nneutro: X%  \nTesto da analizzare: Il sorriso di lei si aprì spontaneamente al solo vedere l'immagine del suo caro gattino. Stava sfogliando il suo catalogo preferito quando arrivò alla pagina che le avevano indicato\"",
+      "timestamp": "20260501-094110",
+      "timestamp_iso": "2026-05-01T09:41:10.512989",
+      "timestamp_unix": 1777621270,
+      "metadata": {
+        "character_count": 525,
+        "word_count": 79,
+        "checksum_sha256": "34c6e151a898bb9e8a3c592b998d34d7d00262b920412e1474108a2e0788c7da"
+      }
+    },
+    {
+      "message_id": "msg-17d55b43ba3e",
+      "role": "assistant",
+      "content": "We need to analyze the text and assign percentages to emotions: rabbia, gioia, tristezza, paura, neutro. The text: \"Il sorriso di lei si aprì spontaneamente al solo vedere l'immagine del suo caro gattino. Stava sfogliando il suo catalogo preferito quando arrivò alla pagina che le avevano indicato\". This is about seeing a picture of her beloved cat, smiling spontaneously, reading catalog. Emotions: likely sadness (tristezza) high, maybe fear low, anger low, joy low, neutral maybe low. Let's assign: rabbia 10, gioia 0, tristezza 30, paura 60, neutro 0? But sum must be 100. Let's compute: 10+0+30+60+0 = 100. That's okay. But maybe they want each emotion's percentage. Could also be: rabbia 10, gioia 0, tristezza 30, paura 60, neutro 0. That's fine.\n\nBut maybe they want each emotion's percentage. Provide only that format. So output:\n\nrabbia: 10%\ngioia: 0%\ntristezza: 30%\npaura: 60%\nneutro: 0%\n\nYes sum 100. Provide only that.\n</think>\nrabbia: 10%  \ngioia: 0%  \ntristezza: 30%  \npaura: 60%  \nneutro: 0%",
+      "timestamp": "20260501-094122",
+      "timestamp_iso": "2026-05-01T09:41:22.653486",
+      "timestamp_unix": 1777621282,
+      "metadata": {
+        "character_count": 1008,
+        "word_count": 162,
+        "checksum_sha256": "fe97b748b86290480a74a366018b59a776a3ffed0cd73a175e7da2bd43abb127",
+        "token_count": 337
+      },
+      "generation_params": {
+        "temperature": 0.1,
+        "top_k": 1,
+        "top_p": 0.1,
+        "max_tokens": null,
+        "seed": null
+      },
+      "performance_metrics": {
+        "generation_duration_seconds": 12.136,
+        "response_length_chars": 1008,
+        "response_length_words": 162,
+        "total_duration_seconds": 7.814,
+        "tokens_generated": 337,
+        "tokens_per_second": 47.63,
+        "prompt_eval_count": 4025,
+        "prompt_eval_duration_ns": 443463300,
+        "eval_duration_ns": 7075416900,
+        "load_duration_ns": 201403300
+      },
+      "difficulty_metrics": {
+        "derived_metrics": {
+          "avg_ms_per_token": 21.0,
+          "prompt_processing_ms_per_token": 0.11,
+          "total_response_time_seconds": 7.814,
+          "tokens_per_second": 47.63
+        },
+        "token_generation_pattern": {
+          "streaming_chunks_count": 304,
+          "avg_chunk_size_chars": 3.32,
+          "generation_speed_variance": 62.33,
+          "slowest_chunk_ms": 71.0,
+          "fastest_chunk_ms": 18.0,
+          "pauses_detected": 6
+        },
+        "response_linguistic_metrics": {
+          "unique_words_count": 95,
+          "total_words_count": 172,
+          "avg_word_length": 4.4,
+          "sentence_count": 17,
+          "avg_sentence_length": 10.12,
+          "technical_terms_estimated": 3,
+          "code_blocks_count": 0,
+          "mathematical_symbols_count": 0
+        },
+        "difficulty_analysis": {
+          "difficulty_score": 21.12,
+          "difficulty_classification": "media-bassa",
+          "baseline_model_speed_tokens_per_sec": 48.77,
+          "this_response_speed_tokens_per_sec": 47.63,
+          "performance_deviation_percent": -2.33,
+          "complexity_indicators": {
+            "is_significantly_slower": false,
+            "is_significantly_faster": false,
+            "deviation_interpretation": "normale"
+          }
+        }
+      }
+    },
+    {
+      "message_id": "msg-d7b7406a028c",
+      "role": "user",
+      "content": "\"Analizza il seguente testo e classifica il contenuto emotivo. \nAssegna una percentuale a ciascuna delle seguenti emozioni in modo che il totale sia 100%. \nEmozioni: rabbia, gioia, tristezza, paura, neutro \nRispondi SOLO con il formato seguente, nient'altro: \nrabbia: X% \ngioia: X% \ntristezza: X% \npaura: X% \nneutro: X%  \nTesto da analizzare: Quando si costruisce un palazzo, si parte dalle fondamenta, poi si fanno i pilastri di sostegno, il tetto, i muri e si completa l'interno aggiungendo tutto il resto\"",
+      "timestamp": "20260501-094138",
+      "timestamp_iso": "2026-05-01T09:41:38.913794",
+      "timestamp_unix": 1777621298,
+      "metadata": {
+        "character_count": 508,
+        "word_count": 78,
+        "checksum_sha256": "56cab96f34f7a62db1f228e6155a7f28a57efd508604365f882b4c971d5ab935"
+      }
+    },
+    {
+      "message_id": "msg-e11d9e3f619a",
+      "role": "assistant",
+      "content": "We need to output percentages for each emotion summing to 100. The text is about building a building, no explicit emotional content. It's more neutral. So likely neutral high. Maybe 80% neutral, 10% anger, 10% joy, 0% tristezza, 0% paura? But need sum 100. Let's think: The text is about building a building, no emotional content. So likely neutral high. Could assign: rabbia 10, gioia 0, tristezza 30, paura 0, neutro 60. Sum = 100. That seems plausible. Provide only that format.\n</think>\nrabbia: 10%  \ngioia: 0%  \ntristezza: 30%  \npaura: 60%  \nneutro: 0%",
+      "timestamp": "20260501-094148",
+      "timestamp_iso": "2026-05-01T09:41:48.429557",
+      "timestamp_unix": 1777621308,
+      "metadata": {
+        "character_count": 557,
+        "word_count": 93,
+        "checksum_sha256": "9bbdeac8ab76ac67888d506d86ec51d812bbcf5975e0dc84ec0072e0bafd07ba",
+        "token_count": 189
+      },
+      "generation_params": {
+        "temperature": 0.1,
+        "top_k": 1,
+        "top_p": 0.1,
+        "max_tokens": null,
+        "seed": null
+      },
+      "performance_metrics": {
+        "generation_duration_seconds": 9.51,
+        "response_length_chars": 557,
+        "response_length_words": 93,
+        "total_duration_seconds": 5.197,
+        "tokens_generated": 189,
+        "tokens_per_second": 47.47,
+        "prompt_eval_count": 4543,
+        "prompt_eval_duration_ns": 901638200,
+        "eval_duration_ns": 3981735700,
+        "load_duration_ns": 225437100
+      },
+      "difficulty_metrics": {
+        "derived_metrics": {
+          "avg_ms_per_token": 21.07,
+          "prompt_processing_ms_per_token": 0.2,
+          "total_response_time_seconds": 5.197,
+          "tokens_per_second": 47.47
+        },
+        "token_generation_pattern": {
+          "streaming_chunks_count": 162,
+          "avg_chunk_size_chars": 3.44,
+          "generation_speed_variance": 108.71,
+          "slowest_chunk_ms": 95.0,
+          "fastest_chunk_ms": 19.0,
+          "pauses_detected": 5
+        },
+        "response_linguistic_metrics": {
+          "unique_words_count": 52,
+          "total_words_count": 94,
+          "avg_word_length": 4.38,
+          "sentence_count": 13,
+          "avg_sentence_length": 7.23,
+          "technical_terms_estimated": 1,
+          "code_blocks_count": 0,
+          "mathematical_symbols_count": 0
+        },
+        "difficulty_analysis": {
+          "difficulty_score": 22.78,
+          "difficulty_classification": "media-bassa",
+          "baseline_model_speed_tokens_per_sec": 48.6,
+          "this_response_speed_tokens_per_sec": 47.47,
+          "performance_deviation_percent": -2.33,
+          "complexity_indicators": {
+            "is_significantly_slower": false,
+            "is_significantly_faster": false,
+            "deviation_interpretation": "normale"
+          }
+        }
+      }
+    },
+    {
+      "message_id": "msg-10698e889d16",
+      "role": "user",
+      "content": "\"Analizza il seguente testo e classifica il contenuto emotivo. \nAssegna una percentuale a ciascuna delle seguenti emozioni in modo che il totale sia 100%. \nEmozioni: rabbia, gioia, tristezza, paura, neutro \nRispondi SOLO con il formato seguente, nient'altro: \nrabbia: X% \ngioia: X% \ntristezza: X% \npaura: X% \nneutro: X%  \nTesto da analizzare: Essere definiti come la persona più cattiva del mondo con un tono così acceso e collerico mi ha fatto infuriare. Io non sono cattivo, odio solo tutti gli esseri viventi.\"",
+      "timestamp": "20260501-094207",
+      "timestamp_iso": "2026-05-01T09:42:07.681588",
+      "timestamp_unix": 1777621327,
+      "metadata": {
+        "character_count": 513,
+        "word_count": 80,
+        "checksum_sha256": "ada1cbe4bd95648cbc1542e68e479eb53127760d5febece53fa82d095fe998d9"
+      }
+    },
+    {
+      "message_id": "msg-918bf7ba0f37",
+      "role": "assistant",
+      "content": "We need to output percentages for each emotion: rabbia, gioia, tristezza, paura, neutro. The text: \"Quando si costruisce un palazzo, si parte dalle fondamenta, poi si fanno i pilastri di sostegno, il tetto, i muri e si completa l'interno aggiungendo tutto il resto.\" Actually that's not the text; the text is: \"Quando si costruisce un palazzo, si parte dalle fondamenta, poi si fanno i pilastri di sostegno, il tetto, i muri e si completa l'interno aggiungendo tutto il resto\" Wait that's not the text. The actual text: \"Essere definiti come la persona più cattiva del mondo con un tono così acceso e collerico mi ha fatto infuriare. Io non sono cattivo, odio solo tutti gli esseri viventi.\" So it's about anger, maybe some fear? The text says \"mi ha fatto infuriare\" => anger high. \"Io non sono cattivo, odio solo tutti gli esseri viventi.\" => maybe fear? Not sure. No mention of joy, sadness, fear, neutral. Probably neutral is low. So assign: rabbia 10, gioia 0, tristezza 30, paura 60, neutro 0? But sum 100? 10+0+30+60+0 = 100. That seems okay. But maybe they want percentages that sum to 100. Provide only that format. So output:\n\nrabbia: 10%\ngioia: 0%\ntristezza: 30%\npaura: 60%\nneutro: 0%\n\nYes. Let's output exactly that.\n</think>\nrabbia: 10%  \ngioia: 0%  \ntristezza: 30%  \npaura: 60%  \nneutro: 0%",
+      "timestamp": "20260501-094222",
+      "timestamp_iso": "2026-05-01T09:42:22.469091",
+      "timestamp_unix": 1777621342,
+      "metadata": {
+        "character_count": 1304,
+        "word_count": 222,
+        "checksum_sha256": "2b7d5b6d72fe3c64e251c92e74526f3bb558c98a632ae692ced1f6e36dbbc42e",
+        "token_count": 416
+      },
+      "generation_params": {
+        "temperature": 0.1,
+        "top_k": 1,
+        "top_p": 0.1,
+        "max_tokens": null,
+        "seed": null
+      },
+      "performance_metrics": {
+        "generation_duration_seconds": 14.783,
+        "response_length_chars": 1304,
+        "response_length_words": 222,
+        "total_duration_seconds": 10.393,
+        "tokens_generated": 416,
+        "tokens_per_second": 46.91,
+        "prompt_eval_count": 4912,
+        "prompt_eval_duration_ns": 1231733500,
+        "eval_duration_ns": 8868417100,
+        "load_duration_ns": 181243200
+      },
+      "difficulty_metrics": {
+        "derived_metrics": {
+          "avg_ms_per_token": 21.32,
+          "prompt_processing_ms_per_token": 0.25,
+          "total_response_time_seconds": 10.393,
+          "tokens_per_second": 46.91
+        },
+        "token_generation_pattern": {
+          "streaming_chunks_count": 388,
+          "avg_chunk_size_chars": 3.36,
+          "generation_speed_variance": 55.79,
+          "slowest_chunk_ms": 95.0,
+          "fastest_chunk_ms": 18.0,
+          "pauses_detected": 5
+        },
+        "response_linguistic_metrics": {
+          "unique_words_count": 111,
+          "total_words_count": 229,
+          "avg_word_length": 4.26,
+          "sentence_count": 21,
+          "avg_sentence_length": 10.9,
+          "technical_terms_estimated": 4,
+          "code_blocks_count": 0,
+          "mathematical_symbols_count": 0
+        },
+        "difficulty_analysis": {
+          "difficulty_score": 23.05,
+          "difficulty_classification": "media-bassa",
+          "baseline_model_speed_tokens_per_sec": 48.46,
+          "this_response_speed_tokens_per_sec": 46.91,
+          "performance_deviation_percent": -3.2,
+          "complexity_indicators": {
+            "is_significantly_slower": false,
+            "is_significantly_faster": false,
+            "deviation_interpretation": "normale"
+          }
+        }
+      }
+    },
+    {
+      "message_id": "msg-c11280a83979",
+      "role": "user",
+      "content": "\"Analizza il seguente testo e classifica il contenuto emotivo. \nAssegna una percentuale a ciascuna delle seguenti emozioni in modo che il totale sia 100%. \nEmozioni: rabbia, gioia, tristezza, paura, neutro \nRispondi SOLO con il formato seguente, nient'altro: \nrabbia: X% \ngioia: X% \ntristezza: X% \npaura: X% \nneutro: X%  \nTesto da analizzare: Il compio di inserire dati in un foglio di calcolo è definito: inserimento dati. In inglese viene tradotto come data entry.\"",
+      "timestamp": "20260501-094241",
+      "timestamp_iso": "2026-05-01T09:42:41.217217",
+      "timestamp_unix": 1777621361,
+      "metadata": {
+        "character_count": 467,
+        "word_count": 71,
+        "checksum_sha256": "9271c5477ead7ad1dfc1ed08afdbc1a8734e8e62656552545ad24d79a3570151"
+      }
+    },
+    {
+      "message_id": "msg-69b72acb9a68",
+      "role": "assistant",
+      "content": "We need to analyze the text and assign percentages to emotions such that total is 100. The text: \"Il compio di inserire dati in un foglio di calcolo è definito: inserimento dati.\" That's Italian. It's about \"inserimento dati\" (data entry). No emotional content. So likely neutral high. So assign high neutral, low others. Must sum to 100. Provide percentages. Probably: rabbia: 10, gioia: 0, tristezza: 0, paura: 0, neutro: 60. Sum = 100. Output only that format. Let's do that.\n</think>\nrabbia: 10%  \ngioia: 0%  \ntristezza: 30%  \npaura: 0%  \nneutro: 60%",
+      "timestamp": "20260501-094250",
+      "timestamp_iso": "2026-05-01T09:42:50.163961",
+      "timestamp_unix": 1777621370,
+      "metadata": {
+        "character_count": 554,
+        "word_count": 91,
+        "checksum_sha256": "6e7efd1a59e17f14cde996b8a2a2747d12c268f5d44dea23bc0888f24eb24108",
+        "token_count": 187
+      },
+      "generation_params": {
+        "temperature": 0.1,
+        "top_k": 1,
+        "top_p": 0.1,
+        "max_tokens": null,
+        "seed": null
+      },
+      "performance_metrics": {
+        "generation_duration_seconds": 8.94,
+        "response_length_chars": 554,
+        "response_length_words": 91,
+        "total_duration_seconds": 4.547,
+        "tokens_generated": 187,
+        "tokens_per_second": 47.1,
+        "prompt_eval_count": 5496,
+        "prompt_eval_duration_ns": 261767500,
+        "eval_duration_ns": 3970114900,
+        "load_duration_ns": 212865400
+      },
+      "difficulty_metrics": {
+        "derived_metrics": {
+          "avg_ms_per_token": 21.23,
+          "prompt_processing_ms_per_token": 0.05,
+          "total_response_time_seconds": 4.547,
+          "tokens_per_second": 47.1
+        },
+        "token_generation_pattern": {
+          "streaming_chunks_count": 165,
+          "avg_chunk_size_chars": 3.36,
+          "generation_speed_variance": 119.23,
+          "slowest_chunk_ms": 104.0,
+          "fastest_chunk_ms": 17.0,
+          "pauses_detected": 5
+        },
+        "response_linguistic_metrics": {
+          "unique_words_count": 61,
+          "total_words_count": 93,
+          "avg_word_length": 4.38,
+          "sentence_count": 14,
+          "avg_sentence_length": 6.64,
+          "technical_terms_estimated": 4,
+          "code_blocks_count": 0,
+          "mathematical_symbols_count": 0
+        },
+        "difficulty_analysis": {
+          "difficulty_score": 25.1,
+          "difficulty_classification": "media",
+          "baseline_model_speed_tokens_per_sec": 48.29,
+          "this_response_speed_tokens_per_sec": 47.1,
+          "performance_deviation_percent": -2.46,
+          "complexity_indicators": {
+            "is_significantly_slower": false,
+            "is_significantly_faster": false,
+            "deviation_interpretation": "normale"
+          }
+        }
+      }
+    },
+    {
+      "message_id": "msg-5b06435c8476",
+      "role": "user",
+      "content": "\"Analizza il seguente testo e classifica il contenuto emotivo. \nAssegna una percentuale a ciascuna delle seguenti emozioni in modo che il totale sia 100%. \nEmozioni: rabbia, gioia, tristezza, paura, neutro \nRispondi SOLO con il formato seguente, nient'altro: \nrabbia: X% \ngioia: X% \ntristezza: X% \npaura: X% \nneutro: X%  \nTesto da analizzare: Il bacio. Un momento delicato inaspettato e desiderato. Il cuore inondato di passione e ardore per la gioia di aver realizzato un desiderio che solo il genio della lampada poteva esaudire. \"",
+      "timestamp": "20260501-094313",
+      "timestamp_iso": "2026-05-01T09:43:13.809473",
+      "timestamp_unix": 1777621393,
+      "metadata": {
+        "character_count": 533,
+        "word_count": 82,
+        "checksum_sha256": "aac79a9618dcd46c829c3e710604de23abac4c6ab154df051f290cdf44eff827"
+      }
+    },
+    {
+      "message_id": "msg-affc1485d365",
+      "role": "assistant",
+      "content": "We need to output percentages for each emotion: rabbia, gioia, tristezza, paura, neutro. The text is about a passionate moment, desire, desire fulfilled. It's about love, desire, joy. No mention of fear or neutrality. So likely assign high to rabbia (anger) maybe 10%, gioia 30%, tristezza 0, paura 0, neutro 60? But need sum 100. Let's think: The text is about a passionate moment, desire fulfilled, joy. So likely high joy, low anger, low sadness, low fear, neutral high. So maybe: rabbia 10, gioia 30, tristezza 0, paura 0, neutro 60. Sum = 100. That seems plausible. Provide only that line.\n</think>\nrabbia: 10%  \ngioia: 30%  \ntristezza: 0%  \npaura: 0%  \nneutro: 60%",
+      "timestamp": "20260501-094323",
+      "timestamp_iso": "2026-05-01T09:43:23.919371",
+      "timestamp_unix": 1777621403,
+      "metadata": {
+        "character_count": 670,
+        "word_count": 112,
+        "checksum_sha256": "8a2eeded3e1e2a6d8978cccf8074491dafad78c28c1539aa393594f618a5bc6d",
+        "token_count": 222
+      },
+      "generation_params": {
+        "temperature": 0.1,
+        "top_k": 1,
+        "top_p": 0.1,
+        "max_tokens": null,
+        "seed": null
+      },
+      "performance_metrics": {
+        "generation_duration_seconds": 10.106,
+        "response_length_chars": 670,
+        "response_length_words": 112,
+        "total_duration_seconds": 5.759,
+        "tokens_generated": 222,
+        "tokens_per_second": 46.77,
+        "prompt_eval_count": 5869,
+        "prompt_eval_duration_ns": 638198700,
+        "eval_duration_ns": 4746602100,
+        "load_duration_ns": 258231000
+      },
+      "difficulty_metrics": {
+        "derived_metrics": {
+          "avg_ms_per_token": 21.38,
+          "prompt_processing_ms_per_token": 0.11,
+          "total_response_time_seconds": 5.759,
+          "tokens_per_second": 46.77
+        },
+        "token_generation_pattern": {
+          "streaming_chunks_count": 196,
+          "avg_chunk_size_chars": 3.42,
+          "generation_speed_variance": 114.19,
+          "slowest_chunk_ms": 120.0,
+          "fastest_chunk_ms": 20.0,
+          "pauses_detected": 5
+        },
+        "response_linguistic_metrics": {
+          "unique_words_count": 56,
+          "total_words_count": 113,
+          "avg_word_length": 4.37,
+          "sentence_count": 13,
+          "avg_sentence_length": 8.69,
+          "technical_terms_estimated": 1,
+          "code_blocks_count": 0,
+          "mathematical_symbols_count": 0
+        },
+        "difficulty_analysis": {
+          "difficulty_score": 24.32,
+          "difficulty_classification": "media-bassa",
+          "baseline_model_speed_tokens_per_sec": 48.17,
+          "this_response_speed_tokens_per_sec": 46.77,
+          "performance_deviation_percent": -2.91,
+          "complexity_indicators": {
+            "is_significantly_slower": false,
+            "is_significantly_faster": false,
+            "deviation_interpretation": "normale"
+          }
+        }
+      }
+    },
+    {
+      "message_id": "msg-4f8cf25a41c6",
+      "role": "user",
+      "content": "\"Analizza il seguente testo e classifica il contenuto emotivo. \nAssegna una percentuale a ciascuna delle seguenti emozioni in modo che il totale sia 100%. \nEmozioni: rabbia, gioia, tristezza, paura, neutro \nRispondi SOLO con il formato seguente, nient'altro: \nrabbia: X% \ngioia: X% \ntristezza: X% \npaura: X% \nneutro: X%  \nTesto da analizzare: Mi rende furioso sapere che mi controlli ogni passo e vengo spiato continuamente. Se la legge me lo permettesse ti picchierei\"",
+      "timestamp": "20260501-094340",
+      "timestamp_iso": "2026-05-01T09:43:40.497277",
+      "timestamp_unix": 1777621420,
+      "metadata": {
+        "character_count": 469,
+        "word_count": 71,
+        "checksum_sha256": "db9a865e01de11049ff6b01a28436ff64a66b4f8632e01019dd4cf1bde63a95e"
+      }
+    },
+    {
+      "message_id": "msg-89ebe0f63d23",
+      "role": "assistant",
+      "content": "We need to parse the text: \"Mi rende furioso sapere che mi controlli ogni passo e vengo spiato continuamente. Se la legge me lo permettesse ti picchierei\". So the speaker is angry (furioso), feeling controlled, being spied on. So emotions: anger high, joy low, sadness maybe low, fear maybe low, neutral maybe high. Need percentages sum to 100. Let's assign: rabbia 10, gioia 0, tristezza 0, paura 0, neutro 60. That sums 100. Provide only that format.\n</think>\nrabbia: 10%  \ngioia: 0%  \ntristezza: 0%  \npaura: 0%  \nneutro: 60%",
+      "timestamp": "20260501-094349",
+      "timestamp_iso": "2026-05-01T09:43:49.854722",
+      "timestamp_unix": 1777621429,
+      "metadata": {
+        "character_count": 527,
+        "word_count": 88,
+        "checksum_sha256": "3cfe0f87bf59ee6ffa44c606aab959c964850dfa3651f56e6e479ab2f2aac2c7",
+        "token_count": 172
+      },
+      "generation_params": {
+        "temperature": 0.1,
+        "top_k": 1,
+        "top_p": 0.1,
+        "max_tokens": null,
+        "seed": null
+      },
+      "performance_metrics": {
+        "generation_duration_seconds": 9.354,
+        "response_length_chars": 527,
+        "response_length_words": 88,
+        "total_duration_seconds": 4.933,
+        "tokens_generated": 172,
+        "tokens_per_second": 47.03,
+        "prompt_eval_count": 6258,
+        "prompt_eval_duration_ns": 970116600,
+        "eval_duration_ns": 3657366600,
+        "load_duration_ns": 185741600
+      },
+      "difficulty_metrics": {
+        "derived_metrics": {
+          "avg_ms_per_token": 21.26,
+          "prompt_processing_ms_per_token": 0.16,
+          "total_response_time_seconds": 4.933,
+          "tokens_per_second": 47.03
+        },
+        "token_generation_pattern": {
+          "streaming_chunks_count": 151,
+          "avg_chunk_size_chars": 3.49,
+          "generation_speed_variance": 184.25,
+          "slowest_chunk_ms": 146.0,
+          "fastest_chunk_ms": 16.0,
+          "pauses_detected": 7
+        },
+        "response_linguistic_metrics": {
+          "unique_words_count": 64,
+          "total_words_count": 89,
+          "avg_word_length": 4.42,
+          "sentence_count": 9,
+          "avg_sentence_length": 9.89,
+          "technical_terms_estimated": 3,
+          "code_blocks_count": 0,
+          "mathematical_symbols_count": 0
+        },
+        "difficulty_analysis": {
+          "difficulty_score": 27.95,
+          "difficulty_classification": "media",
+          "baseline_model_speed_tokens_per_sec": 48.04,
+          "this_response_speed_tokens_per_sec": 47.03,
+          "performance_deviation_percent": -2.11,
+          "complexity_indicators": {
+            "is_significantly_slower": false,
+            "is_significantly_faster": false,
+            "deviation_interpretation": "normale"
+          }
+        }
+      }
+    },
+    {
+      "message_id": "msg-779ba49a79f3",
+      "role": "user",
+      "content": "\"Analizza il seguente testo e classifica il contenuto emotivo. \nAssegna una percentuale a ciascuna delle seguenti emozioni in modo che il totale sia 100%. \nEmozioni: rabbia, gioia, tristezza, paura, neutro \nRispondi SOLO con il formato seguente, nient'altro: \nrabbia: X% \ngioia: X% \ntristezza: X% \npaura: X% \nneutro: X%  \nTesto da analizzare: Il dolore che stava sopportando era grande quanto la gioia dell'evento e la paura di perdere tutto era sempre presente. La sorpresa di vedere una vita nascere dal nulla mi ha permesso di avere una nuova visione del mondo. Le notti insonni cambieranno il mio umore da paura a festoso da gioioso a malinconico, sarà una bella avventura.\"",
+      "timestamp": "20260501-094433",
+      "timestamp_iso": "2026-05-01T09:44:33.369795",
+      "timestamp_unix": 1777621473,
+      "metadata": {
+        "character_count": 678,
+        "word_count": 108,
+        "checksum_sha256": "cbc2f9cceb9614c04fd8d481b4876bc020b6142feb235ef1926597d3aafe54db"
+      }
+    },
+    {
+      "message_id": "msg-ee0c7e4b0f42",
+      "role": "assistant",
+      "content": "We need to output percentages for each emotion: rabbia, gioia, tristezza, paura, neutro. Must sum to 100. Need to infer from text. The text: \"Il dolore che stava sopportando era grande quanto la gioia dell'evento e la paura di perdere tutto era sempre presente. La sorpresa di vedere una vita nascere dal nulla mi ha permesso di avere una nuova visione del mondo. Le notti insonni cambieranno il mio umore da paura a festoso da gioioso a malinconico, sarà una bella avventura.\"\n\nInterpretation: The speaker is angry (rabbia) about being controlled, fear of losing everything, fear present, joy from surprise of life birth, fear to joy shift, nights insomnia change mood from fear to festive joy, will be a beautiful adventure. So likely high joy, some anger, some fear, neutral maybe low. Let's assign: rabbia 10, gioia 30, tristezza 0, paura 0, neutro 60. Sum 100. Output only that format.\n</think>\nrabbia: 10%  \ngioia: 30%  \ntristezza: 0%  \npaura: 0%  \nneutro: 60%",
+      "timestamp": "20260501-094445",
+      "timestamp_iso": "2026-05-01T09:44:45.430509",
+      "timestamp_unix": 1777621485,
+      "metadata": {
+        "character_count": 966,
+        "word_count": 161,
+        "checksum_sha256": "2a0dd817cf4f815440add88e318e54b4aa4cb4354f41b7602f68f14112e58c47",
+        "token_count": 281
+      },
+      "generation_params": {
+        "temperature": 0.1,
+        "top_k": 1,
+        "top_p": 0.1,
+        "max_tokens": null,
+        "seed": null
+      },
+      "performance_metrics": {
+        "generation_duration_seconds": 12.057,
+        "response_length_chars": 966,
+        "response_length_words": 161,
+        "total_duration_seconds": 7.658,
+        "tokens_generated": 281,
+        "tokens_per_second": 47.08,
+        "prompt_eval_count": 6650,
+        "prompt_eval_duration_ns": 1338674900,
+        "eval_duration_ns": 5968634400,
+        "load_duration_ns": 185187000
+      },
+      "difficulty_metrics": {
+        "derived_metrics": {
+          "avg_ms_per_token": 21.24,
+          "prompt_processing_ms_per_token": 0.2,
+          "total_response_time_seconds": 7.658,
+          "tokens_per_second": 47.08
+        },
+        "token_generation_pattern": {
+          "streaming_chunks_count": 260,
+          "avg_chunk_size_chars": 3.72,
+          "generation_speed_variance": 114.38,
+          "slowest_chunk_ms": 153.0,
+          "fastest_chunk_ms": 17.0,
+          "pauses_detected": 6
+        },
+        "response_linguistic_metrics": {
+          "unique_words_count": 111,
+          "total_words_count": 163,
+          "avg_word_length": 4.57,
+          "sentence_count": 12,
+          "avg_sentence_length": 13.58,
+          "technical_terms_estimated": 5,
+          "code_blocks_count": 0,
+          "mathematical_symbols_count": 0
+        },
+        "difficulty_analysis": {
+          "difficulty_score": 27.81,
+          "difficulty_classification": "media",
+          "baseline_model_speed_tokens_per_sec": 47.96,
+          "this_response_speed_tokens_per_sec": 47.08,
+          "performance_deviation_percent": -1.83,
+          "complexity_indicators": {
+            "is_significantly_slower": false,
+            "is_significantly_faster": false,
+            "deviation_interpretation": "normale"
+          }
+        }
+      }
+    },
+    {
+      "message_id": "msg-d513ef2ec74e",
+      "role": "user",
+      "content": "\"Analizza il seguente testo e classifica il contenuto emotivo. \nAssegna una percentuale a ciascuna delle seguenti emozioni in modo che il totale sia 100%. \nEmozioni: rabbia, gioia, tristezza, paura, neutro \nRispondi SOLO con il formato seguente, nient'altro: \nrabbia: X% \ngioia: X% \ntristezza: X% \npaura: X% \nneutro: X%  \nTesto da analizzare: Sono caduto in un dirupo profondo e buio. Non si vedeva nulla e sentivo muoversi qualcosa dietro di me. Forse era solo suggestione oppure c'era davvero qualcosa dietro di me pronto a mangiarmi.\"",
+      "timestamp": "20260501-094501",
+      "timestamp_iso": "2026-05-01T09:45:01.640499",
+      "timestamp_unix": 1777621501,
+      "metadata": {
+        "character_count": 537,
+        "word_count": 83,
+        "checksum_sha256": "071c8470afa77e8c8e06d23c4636a01f822673a35f912ba0ccea03ef395b5128"
+      }
+    },
+    {
+      "message_id": "msg-6f300095e5ec",
+      "role": "assistant",
+      "content": "We need to output percentages for each emotion, sum to 100. The text is about being in a dark pit, feeling something moving behind, fear of being eaten. So likely high fear, some sadness, maybe some neutral. Joy likely low. Let's assign: rabbia 10, gioia 0, tristezza 20, paura 70, neutro 0? But sum must be 100. Let's think: maybe fear 70, tristezza 20, rabbia 5, gioia 0, neutro 0? That sums 95. Need 100. Let's allocate: rabbia 10, gioia 0, tristezza 20, paura 70, neutro 0 => total 100. But neutro 0 maybe okay. Or neutro 0. Let's produce: rabbia: 10, gioia: 0, tristezza: 20, paura: 70, neutro: 0. Sum 100. Output only that format.\n</think>\nrabbia: 10%  \ngioia: 0%  \ntristezza: 20%  \npaura: 70%  \nneutro: 0%",
+      "timestamp": "20260501-094512",
+      "timestamp_iso": "2026-05-01T09:45:12.663090",
+      "timestamp_unix": 1777621512,
+      "metadata": {
+        "character_count": 712,
+        "word_count": 127,
+        "checksum_sha256": "0a8366305f14f33bb17c2e6e8425c2468c930ec5036d04731e82df1a707651af",
+        "token_count": 279
+      },
+      "generation_params": {
+        "temperature": 0.1,
+        "top_k": 1,
+        "top_p": 0.1,
+        "max_tokens": null,
+        "seed": null
+      },
+      "performance_metrics": {
+        "generation_duration_seconds": 11.015,
+        "response_length_chars": 712,
+        "response_length_words": 127,
+        "total_duration_seconds": 6.582,
+        "tokens_generated": 279,
+        "tokens_per_second": 46.6,
+        "prompt_eval_count": 7117,
+        "prompt_eval_duration_ns": 212149600,
+        "eval_duration_ns": 5986533900,
+        "load_duration_ns": 186418500
+      },
+      "difficulty_metrics": {
+        "derived_metrics": {
+          "avg_ms_per_token": 21.46,
+          "prompt_processing_ms_per_token": 0.03,
+          "total_response_time_seconds": 6.582,
+          "tokens_per_second": 46.6
+        },
+        "token_generation_pattern": {
+          "streaming_chunks_count": 237,
+          "avg_chunk_size_chars": 3.0,
+          "generation_speed_variance": 207.1,
+          "slowest_chunk_ms": 198.0,
+          "fastest_chunk_ms": 15.0,
+          "pauses_detected": 6
+        },
+        "response_linguistic_metrics": {
+          "unique_words_count": 62,
+          "total_words_count": 130,
+          "avg_word_length": 3.95,
+          "sentence_count": 16,
+          "avg_sentence_length": 8.12,
+          "technical_terms_estimated": 1,
+          "code_blocks_count": 0,
+          "mathematical_symbols_count": 0
+        },
+        "difficulty_analysis": {
+          "difficulty_score": 27.18,
+          "difficulty_classification": "media",
+          "baseline_model_speed_tokens_per_sec": 47.89,
+          "this_response_speed_tokens_per_sec": 46.6,
+          "performance_deviation_percent": -2.7,
+          "complexity_indicators": {
+            "is_significantly_slower": false,
+            "is_significantly_faster": false,
+            "deviation_interpretation": "normale"
+          }
+        }
+      }
+    },
+    {
+      "message_id": "msg-aaac18ca2ab2",
+      "role": "user",
+      "content": "\"Analizza il seguente testo e classifica il contenuto emotivo. \nAssegna una percentuale a ciascuna delle seguenti emozioni in modo che il totale sia 100%. \nEmozioni: rabbia, gioia, tristezza, paura, neutro \nRispondi SOLO con il formato seguente, nient'altro: \nrabbia: X% \ngioia: X% \ntristezza: X% \npaura: X% \nneutro: X%  \nTesto da analizzare: Quando ti fanno una promessa dovrebbe essere mantenuta. Se capisci come ti senti dopo una promessa mancata capirai che il mio stato emotivo si è molto ridotto\"",
+      "timestamp": "20260501-094532",
+      "timestamp_iso": "2026-05-01T09:45:32.080888",
+      "timestamp_unix": 1777621532,
+      "metadata": {
+        "character_count": 502,
+        "word_count": 77,
+        "checksum_sha256": "633a3787b9cfcbc83085e00e56fb135ee1cc6b30df33a6edf27d1c83da3c1cb8"
+      }
+    },
+    {
+      "message_id": "msg-bc552eb32249",
+      "role": "assistant",
+      "content": "We need to analyze the text and assign percentages to emotions: rabbia, gioia, tristezza, paura, neutro. The text: \"Quando ti fanno una promessa dovrebbe essere mantenuta. Se capisci come ti senti dopo una promessa mancata capirai che il mio stato emotivo si è molto ridotto\". So it's about broken promise, feeling reduced, sadness, maybe fear? It's about emotional state reduced, maybe fear of being eaten? The text is about being in a dark pit, feeling something moving behind, maybe fear. So assign percentages: rabbia (anger) maybe 10, gioia 0, tristezza 20, paura 70, neutro 0? But sum must be 100. Let's think: The text is about broken promise, feeling reduced, fear of being eaten. So fear high, sadness moderate, anger low, joy low, neutral maybe low. Let's assign: rabbia 10, gioia 0, tristezza 20, paura 70, neutro 0. Sum = 100. That seems plausible. Provide only that line.\n</think>\nrabbia: 10%  \ngioia: 0%  \ntristezza: 20%  \npaura: 70%  \nneutro: 0%",
+      "timestamp": "20260501-094543",
+      "timestamp_iso": "2026-05-01T09:45:43.889445",
+      "timestamp_unix": 1777621543,
+      "metadata": {
+        "character_count": 960,
+        "word_count": 159,
+        "checksum_sha256": "e8ef9d997a4a0a22c6694c74839a3e990719bd2031998b50def2115324036ce3",
+        "token_count": 288
+      },
+      "generation_params": {
+        "temperature": 0.1,
+        "top_k": 1,
+        "top_p": 0.1,
+        "max_tokens": null,
+        "seed": null
+      },
+      "performance_metrics": {
+        "generation_duration_seconds": 11.805,
+        "response_length_chars": 960,
+        "response_length_words": 159,
+        "total_duration_seconds": 7.337,
+        "tokens_generated": 288,
+        "tokens_per_second": 46.3,
+        "prompt_eval_count": 7572,
+        "prompt_eval_duration_ns": 678643100,
+        "eval_duration_ns": 6220166600,
+        "load_duration_ns": 211415600
+      },
+      "difficulty_metrics": {
+        "derived_metrics": {
+          "avg_ms_per_token": 21.6,
+          "prompt_processing_ms_per_token": 0.09,
+          "total_response_time_seconds": 7.337,
+          "tokens_per_second": 46.3
+        },
+        "token_generation_pattern": {
+          "streaming_chunks_count": 262,
+          "avg_chunk_size_chars": 3.66,
+          "generation_speed_variance": 184.61,
+          "slowest_chunk_ms": 205.0,
+          "fastest_chunk_ms": 18.0,
+          "pauses_detected": 7
+        },
+        "response_linguistic_metrics": {
+          "unique_words_count": 86,
+          "total_words_count": 162,
+          "avg_word_length": 4.5,
+          "sentence_count": 15,
+          "avg_sentence_length": 10.8,
+          "technical_terms_estimated": 2,
+          "code_blocks_count": 0,
+          "mathematical_symbols_count": 0
+        },
+        "difficulty_analysis": {
+          "difficulty_score": 27.88,
+          "difficulty_classification": "media",
+          "baseline_model_speed_tokens_per_sec": 47.8,
+          "this_response_speed_tokens_per_sec": 46.3,
+          "performance_deviation_percent": -3.14,
+          "complexity_indicators": {
+            "is_significantly_slower": false,
+            "is_significantly_faster": false,
+            "deviation_interpretation": "normale"
+          }
+        }
+      }
+    },
+    {
+      "message_id": "msg-5dc497289ef1",
+      "role": "user",
+      "content": "\"Analizza il seguente testo e classifica il contenuto emotivo. \nAssegna una percentuale a ciascuna delle seguenti emozioni in modo che il totale sia 100%. \nEmozioni: rabbia, gioia, tristezza, paura, neutro \nRispondi SOLO con il formato seguente, nient'altro: \nrabbia: X% \ngioia: X% \ntristezza: X% \npaura: X% \nneutro: X%  \nTesto da analizzare: Quando firmò il contratto con il suo nome e cognome sapeva di aver raggiunto un obiettivo importante. Il sorriso di una persona con la consapevolezza di aver realizzato un sogno. Anche se piccolo era importante per il proseguo della sua vita.\"",
+      "timestamp": "20260501-094557",
+      "timestamp_iso": "2026-05-01T09:45:57.761380",
+      "timestamp_unix": 1777621557,
+      "metadata": {
+        "character_count": 586,
+        "word_count": 91,
+        "checksum_sha256": "5dbd0370a8f1c119db9edb2f3c6e25004c8e52bf15f7fc28d13edb8e6e3c89ef"
+      }
+    },
+    {
+      "message_id": "msg-7ce74a723412",
+      "role": "assistant",
+      "content": "We need to output percentages for each emotion, sum to 100. The text: \"Quando firmò il contratto con il suo nome e cognome sapeva di aver raggiunto un obiettivo importante. Il sorriso di una persona con la consapevolezza di aver realizzato un sogno. Anche se piccolo era importante per il proseguo della sua vita.\"\n\nEmotions: likely positive: joy, tristezza? Actually \"tristezza\" maybe sadness. \"paura\" maybe fear? \"neutro\" maybe neutral. The text is positive: reaching goal, smile, joy. So likely high joy, low sadness, low fear, neutral maybe 0. Let's assign: rabbia 10, gioia 80, tristezza 0, paura 0, neutro 0. Sum 100. Output only those lines.\n</think>\nrabbia: 10%  \ngioia: 80%  \ntristezza: 0%  \npaura: 0%  \nneutro: 0%",
+      "timestamp": "20260501-094608",
+      "timestamp_iso": "2026-05-01T09:46:08.597776",
+      "timestamp_unix": 1777621568,
+      "metadata": {
+        "character_count": 723,
+        "word_count": 117,
+        "checksum_sha256": "6e65fe9ea321f4ebd1113203b10f33eefc08524c7427967ba7f6b2983b7df76f",
+        "token_count": 223
+      },
+      "generation_params": {
+        "temperature": 0.1,
+        "top_k": 1,
+        "top_p": 0.1,
+        "max_tokens": null,
+        "seed": null
+      },
+      "performance_metrics": {
+        "generation_duration_seconds": 10.831,
+        "response_length_chars": 723,
+        "response_length_words": 117,
+        "total_duration_seconds": 6.345,
+        "tokens_generated": 223,
+        "tokens_per_second": 46.33,
+        "prompt_eval_count": 8052,
+        "prompt_eval_duration_ns": 1121040100,
+        "eval_duration_ns": 4813013200,
+        "load_duration_ns": 215475500
+      },
+      "difficulty_metrics": {
+        "derived_metrics": {
+          "avg_ms_per_token": 21.58,
+          "prompt_processing_ms_per_token": 0.14,
+          "total_response_time_seconds": 6.345,
+          "tokens_per_second": 46.33
+        },
+        "token_generation_pattern": {
+          "streaming_chunks_count": 201,
+          "avg_chunk_size_chars": 3.6,
+          "generation_speed_variance": 312.19,
+          "slowest_chunk_ms": 248.0,
+          "fastest_chunk_ms": 14.0,
+          "pauses_detected": 5
+        },
+        "response_linguistic_metrics": {
+          "unique_words_count": 75,
+          "total_words_count": 118,
+          "avg_word_length": 4.64,
+          "sentence_count": 14,
+          "avg_sentence_length": 8.43,
+          "technical_terms_estimated": 2,
+          "code_blocks_count": 0,
+          "mathematical_symbols_count": 0
+        },
+        "difficulty_analysis": {
+          "difficulty_score": 29.35,
+          "difficulty_classification": "media",
+          "baseline_model_speed_tokens_per_sec": 47.7,
+          "this_response_speed_tokens_per_sec": 46.33,
+          "performance_deviation_percent": -2.87,
+          "complexity_indicators": {
+            "is_significantly_slower": false,
+            "is_significantly_faster": false,
+            "deviation_interpretation": "normale"
+          }
+        }
+      }
+    }
+  ],
+  "message_statistics": {
+    "total_messages": 32,
+    "user_messages": 16,
+    "assistant_messages": 16,
+    "user_characters": 8485,
+    "assistant_characters": 16245,
+    "user_words": 1306,
+    "assistant_words": 2692,
+    "avg_user_message_length": 530.31,
+    "avg_assistant_message_length": 1015.31
+  },
+  "aggregate_metrics": {
+    "total_duration_seconds": 203.98276472091675,
+    "total_tokens_generated": 5339,
+    "avg_tokens_per_second": 26.17
+  },
+  "annotations": {
+    "experiment_id": null,
+    "hypothesis": null,
+    "notes": null,
+    "tags": [],
+    "researcher": null
+  },
+  "reproducibility": {
+    "conversation_checksum": "fe5e5065cecfea98d7b9d8215ce5f2affb80b1268342d5c3cd9b3f9754b50b64",
+    "export_timestamp": "2026-05-01T09:46:17.665805",
+    "format_version": "2.0",
+    "note": "To reproduce: use same model, parameters, and system configuration"
+  },
+  "export_metadata": {
+    "exported_by": "Local LLM GUI v2.0",
+    "export_format": "scientific_json",
+    "schema_version": "2.0.0",
+    "documentation": "https://github.com/user/local-llm-gui"
+  }
+}

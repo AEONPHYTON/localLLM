@@ -1,0 +1,122 @@
+{
+  "metadata": {
+    "timestamp_iso": "2026-04-30T16:07:55.945833",
+    "timestamp_unix": 1777558075,
+    "analysis_duration_seconds": 1.249,
+    "text_it_checksum_sha256": "a04ce4400edf2a5145139c2c6eedb136c1b4c899ed904909db4e71f427a33476",
+    "text_it_char_count": 242,
+    "text_it_word_count": 41,
+    "text_en_char_count": 228,
+    "text_en_word_count": 41,
+    "device": "cpu",
+    "target_emotion": "joy"
+  },
+  "text": {
+    "original_it": "Quando firmò il contratto con il suo nome e cognome sapeva di aver raggiunto un obiettivo importante. Il sorriso di una persona con la consapevolezza di aver realizzato un sogno. Anche se piccolo era importante per il proseguo della sua vita.",
+    "translated_en": "When he signed the contract with his name and surname he knew he had achieved an important goal. The smile of a person with the awareness of having realized a dream. Although small was important for the continuation of his life.",
+    "translation_model": "Helsinki-NLP/opus-mt-it-en"
+  },
+  "analysis": {
+    "hartmann_ekman_7": {
+      "model": "j-hartmann/emotion-english-distilroberta-base",
+      "language": "en",
+      "classes": 7,
+      "scores": {
+        "joy": 0.9066,
+        "neutral": 0.0655,
+        "disgust": 0.0137,
+        "surprise": 0.0063,
+        "anger": 0.0047,
+        "sadness": 0.0023,
+        "fear": 0.001
+      },
+      "dominant_emotion": "joy"
+    },
+    "goemotions_28": {
+      "model": "SamLowe/roberta-base-go_emotions",
+      "language": "en",
+      "classes": 28,
+      "scores": {
+        "neutral": 0.4251,
+        "joy": 0.1632,
+        "approval": 0.1277,
+        "realization": 0.081,
+        "admiration": 0.0603,
+        "relief": 0.0421,
+        "pride": 0.0387,
+        "excitement": 0.0338,
+        "optimism": 0.0303,
+        "desire": 0.0147,
+        "gratitude": 0.0088,
+        "caring": 0.0087,
+        "amusement": 0.005,
+        "surprise": 0.0049,
+        "sadness": 0.0035,
+        "disappointment": 0.0034,
+        "annoyance": 0.0033,
+        "nervousness": 0.0029,
+        "fear": 0.0027,
+        "grief": 0.0024,
+        "disapproval": 0.0016,
+        "love": 0.0016,
+        "embarrassment": 0.0015,
+        "remorse": 0.0012,
+        "confusion": 0.0011,
+        "disgust": 0.001,
+        "anger": 0.0007,
+        "curiosity": 0.0006
+      },
+      "dominant_emotion": "neutral",
+      "aggregated_ekman_7": {
+        "neutral": 0.5158,
+        "joy": 0.3799,
+        "surprise": 0.0817,
+        "sadness": 0.0112,
+        "anger": 0.0052,
+        "fear": 0.0052,
+        "disgust": 0.0009
+      }
+    },
+    "feelit_4": {
+      "model": "MilaNLProc/feel-it-italian-emotion",
+      "language": "it",
+      "classes": 4,
+      "scores": {
+        "joy": 0.9994,
+        "sadness": 0.0002,
+        "fear": 0.0002,
+        "anger": 0.0001
+      },
+      "dominant_emotion": "joy"
+    }
+  },
+  "cross_validation": {
+    "shared_emotions_comparison": {
+      "anger": {
+        "hartmann_en": 0.0047,
+        "feelit_it": 0.0001,
+        "delta": 0.0046
+      },
+      "fear": {
+        "hartmann_en": 0.001,
+        "feelit_it": 0.0002,
+        "delta": 0.0008
+      },
+      "joy": {
+        "hartmann_en": 0.9066,
+        "feelit_it": 0.9994,
+        "delta": 0.0928
+      },
+      "sadness": {
+        "hartmann_en": 0.0023,
+        "feelit_it": 0.0002,
+        "delta": 0.0021
+      }
+    },
+    "hartmann_dominant_shared": "joy",
+    "feelit_dominant": "joy",
+    "is_concordant": true,
+    "max_delta": 0.0928,
+    "note": "Concordanza tra analisi EN e IT sulle 4 emozioni condivise. Delta alto suggerisce possibile alterazione emotiva nella traduzione."
+  }
+}

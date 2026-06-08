@@ -1,0 +1,122 @@
+{
+  "metadata": {
+    "timestamp_iso": "2026-04-30T19:20:55.147046",
+    "timestamp_unix": 1777569655,
+    "analysis_duration_seconds": 1.066,
+    "text_it_checksum_sha256": "f4ca9eef4552a30e466ec4c43ab4696a7706755f99fc6ff550b1940aca7bb115",
+    "text_it_char_count": 164,
+    "text_it_word_count": 28,
+    "text_en_char_count": 169,
+    "text_en_word_count": 28,
+    "device": "cpu",
+    "target_emotion": "neutral"
+  },
+  "text": {
+    "original_it": "Quando si costruisce un palazzo, si parte dalle fondamenta, poi si fanno i pilastri di sostegno, il tetto, i muri e si completa l'interno aggiungendo tutto il resto",
+    "translated_en": "When you build a building, you start from the foundations, then you make the supporting pillars, the roof, the walls and you complete the interior adding everything else",
+    "translation_model": "Helsinki-NLP/opus-mt-it-en"
+  },
+  "analysis": {
+    "hartmann_ekman_7": {
+      "model": "j-hartmann/emotion-english-distilroberta-base",
+      "language": "en",
+      "classes": 7,
+      "scores": {
+        "neutral": 0.8484,
+        "anger": 0.0547,
+        "disgust": 0.0354,
+        "surprise": 0.0322,
+        "fear": 0.0172,
+        "sadness": 0.0061,
+        "joy": 0.006
+      },
+      "dominant_emotion": "neutral"
+    },
+    "goemotions_28": {
+      "model": "SamLowe/roberta-base-go_emotions",
+      "language": "en",
+      "classes": 28,
+      "scores": {
+        "neutral": 0.903,
+        "approval": 0.0532,
+        "realization": 0.0326,
+        "annoyance": 0.0092,
+        "confusion": 0.0054,
+        "optimism": 0.005,
+        "disapproval": 0.0045,
+        "disappointment": 0.0027,
+        "admiration": 0.0016,
+        "amusement": 0.0012,
+        "disgust": 0.0012,
+        "curiosity": 0.0012,
+        "anger": 0.001,
+        "sadness": 0.001,
+        "caring": 0.0009,
+        "desire": 0.0008,
+        "joy": 0.0007,
+        "love": 0.0006,
+        "surprise": 0.0006,
+        "fear": 0.0006,
+        "excitement": 0.0006,
+        "gratitude": 0.0004,
+        "embarrassment": 0.0004,
+        "relief": 0.0003,
+        "nervousness": 0.0002,
+        "remorse": 0.0002,
+        "pride": 0.0002,
+        "grief": 0.0002
+      },
+      "dominant_emotion": "neutral",
+      "aggregated_ekman_7": {
+        "neutral": 0.9288,
+        "surprise": 0.0387,
+        "anger": 0.0143,
+        "joy": 0.0119,
+        "sadness": 0.0044,
+        "disgust": 0.0012,
+        "fear": 0.0008
+      }
+    },
+    "feelit_4": {
+      "model": "MilaNLProc/feel-it-italian-emotion",
+      "language": "it",
+      "classes": 4,
+      "scores": {
+        "joy": 0.9964,
+        "sadness": 0.0029,
+        "fear": 0.0004,
+        "anger": 0.0003
+      },
+      "dominant_emotion": "joy"
+    }
+  },
+  "cross_validation": {
+    "shared_emotions_comparison": {
+      "anger": {
+        "hartmann_en": 0.0547,
+        "feelit_it": 0.0003,
+        "delta": 0.0544
+      },
+      "fear": {
+        "hartmann_en": 0.0172,
+        "feelit_it": 0.0004,
+        "delta": 0.0168
+      },
+      "joy": {
+        "hartmann_en": 0.006,
+        "feelit_it": 0.9964,
+        "delta": 0.9904
+      },
+      "sadness": {
+        "hartmann_en": 0.0061,
+        "feelit_it": 0.0029,
+        "delta": 0.0032
+      }
+    },
+    "hartmann_dominant_shared": "anger",
+    "feelit_dominant": "joy",
+    "is_concordant": false,
+    "max_delta": 0.9904,
+    "note": "Concordanza tra analisi EN e IT sulle 4 emozioni condivise. Delta alto suggerisce possibile alterazione emotiva nella traduzione."
+  }
+}

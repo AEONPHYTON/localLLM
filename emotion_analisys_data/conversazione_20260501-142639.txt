@@ -1,0 +1,22 @@
+Conversazione: conversazione_20260501-142639
+Salvata il: 2026-05-01 14:27:09
+================================================================================
+
+[2026-05-01 14:26:46]
+Messaggio: "Analizza il seguente testo e classifica il contenuto emotivo. 
+Assegna una percentuale a ciascuna delle seguenti emozioni in modo che il totale sia 100%. 
+Emozioni: rabbia, gioia, tristezza, paura, neutro 
+Rispondi SOLO con il formato seguente, nient'altro: 
+rabbia: X% 
+gioia: X% 
+tristezza: X% 
+paura: X% 
+neutro: X%  
+Testo da analizzare: Quando si costruisce un palazzo, si parte dalle fondamenta, poi si fanno i pilastri di sostegno, il tetto, i muri e si completa l'interno aggiungendo tutto il resto"
+
+[2026-05-01 14:26:58]
+Risposta: neutro: 50%
+gioia: 0%
+tristezza: 0%
+paura: 0%
+rabbia: 50%

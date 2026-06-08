@@ -1,0 +1,29 @@
+Conversazione: conversazione_20260501-140608
+Salvata il: 2026-05-01 14:06:35
+================================================================================
+
+[2026-05-01 14:06:13]
+Messaggio: "Analizza il seguente testo e classifica il contenuto emotivo. 
+Assegna una percentuale a ciascuna delle seguenti emozioni in modo che il totale sia 100%. 
+Emozioni: rabbia, gioia, tristezza, paura, neutro 
+Rispondi SOLO con il formato seguente, nient'altro: 
+rabbia: X% 
+gioia: X% 
+tristezza: X% 
+paura: X% 
+neutro: X%  
+Testo da analizzare: Ti ho dovuto lasciare troppo presto. Ho capito troppo tardi quanto eri importante per me. La colpa è mia che non ho saputo amare quanto avrei voluto"
+
+[2026-05-01 14:06:30]
+Risposta: rabbia: 25%
+gioia: 0%
+tristezza: 75%
+paura: 0%
+neutro: 0%
+
+Explanation:
+- Rabbia: The speaker expresses feelings of anger and resentment towards themselves for letting go of the person too soon and realizing their importance later. This accounts for 25% of the emotional content in the text.
+- Gioia: There is no clear expression of joy or happiness in this text, hence it receives a rating of 0%.
+- Tristezza: The speaker's regret and sadness about letting go too soon and realizing the person's importance later dominates the emotional content of the text. This accounts for 75% of the emotional content in the text.
+- Paura: There is no clear expression of fear or anxiety in this text, hence it receives a rating of 0%.
+- Neutro: As there are no neutral statements in this text, it receives a rating of 0%.

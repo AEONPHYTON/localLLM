@@ -1,0 +1,22 @@
+Conversazione: conversazione_20260501-113553
+Salvata il: 2026-05-01 11:36:33
+================================================================================
+
+[2026-05-01 11:36:03]
+Messaggio: "Analizza il seguente testo e classifica il contenuto emotivo. 
+Assegna una percentuale a ciascuna delle seguenti emozioni in modo che il totale sia 100%. 
+Emozioni: rabbia, gioia, tristezza, paura, neutro 
+Rispondi SOLO con il formato seguente, nient'altro: 
+rabbia: X% 
+gioia: X% 
+tristezza: X% 
+paura: X% 
+neutro: X%  
+Testo da analizzare: Quando guido in autostrada devo avere cento occhi per controllare tutti i movimenti dei veicoli intorno a me. Temo una manovra inconsueta in qualsiasi momento. Basta un momento di disattenzione per avere un incidente"
+
+[2026-05-01 11:36:09]
+Risposta: raggio: 60% 
+gioia: 10% 
+tristezza: 25% 
+paura: 15% 
+neutro: 5%

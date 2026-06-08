@@ -1,0 +1,122 @@
+{
+  "metadata": {
+    "timestamp_iso": "2026-04-30T18:47:28.065214",
+    "timestamp_unix": 1777567648,
+    "analysis_duration_seconds": 1.066,
+    "text_it_checksum_sha256": "0c33bc40e332265b603e2e3f93a7552afc9b89b0825a8861ae915c5ec36911db",
+    "text_it_char_count": 148,
+    "text_it_word_count": 27,
+    "text_en_char_count": 139,
+    "text_en_word_count": 30,
+    "device": "cpu",
+    "target_emotion": "sadness"
+  },
+  "text": {
+    "original_it": "Ti ho dovuto lasciare troppo presto. Ho capito troppo tardi quanto eri importante per me. La colpa è mia che non ho saputo amare quanto avrei voluto",
+    "translated_en": "I had to leave you too soon. I understood too late how important you were to me. The fault is mine that I couldn't love as much as I wanted",
+    "translation_model": "Helsinki-NLP/opus-mt-it-en"
+  },
+  "analysis": {
+    "hartmann_ekman_7": {
+      "model": "j-hartmann/emotion-english-distilroberta-base",
+      "language": "en",
+      "classes": 7,
+      "scores": {
+        "sadness": 0.964,
+        "neutral": 0.0146,
+        "surprise": 0.0092,
+        "anger": 0.0046,
+        "fear": 0.0035,
+        "joy": 0.0028,
+        "disgust": 0.0014
+      },
+      "dominant_emotion": "sadness"
+    },
+    "goemotions_28": {
+      "model": "SamLowe/roberta-base-go_emotions",
+      "language": "en",
+      "classes": 28,
+      "scores": {
+        "sadness": 0.5536,
+        "disappointment": 0.3351,
+        "neutral": 0.0585,
+        "remorse": 0.0501,
+        "annoyance": 0.0394,
+        "realization": 0.0346,
+        "love": 0.0307,
+        "approval": 0.0293,
+        "disapproval": 0.0239,
+        "desire": 0.0121,
+        "caring": 0.0092,
+        "anger": 0.0088,
+        "grief": 0.0069,
+        "disgust": 0.0054,
+        "nervousness": 0.0052,
+        "embarrassment": 0.0045,
+        "optimism": 0.0044,
+        "admiration": 0.0035,
+        "confusion": 0.003,
+        "curiosity": 0.0019,
+        "joy": 0.0018,
+        "relief": 0.0017,
+        "fear": 0.0017,
+        "surprise": 0.0011,
+        "gratitude": 0.0011,
+        "excitement": 0.0008,
+        "amusement": 0.0008,
+        "pride": 0.0006
+      },
+      "dominant_emotion": "sadness",
+      "aggregated_ekman_7": {
+        "sadness": 0.7727,
+        "neutral": 0.0714,
+        "anger": 0.0586,
+        "joy": 0.0542,
+        "surprise": 0.033,
+        "fear": 0.0056,
+        "disgust": 0.0044
+      }
+    },
+    "feelit_4": {
+      "model": "MilaNLProc/feel-it-italian-emotion",
+      "language": "it",
+      "classes": 4,
+      "scores": {
+        "sadness": 0.9985,
+        "anger": 0.0007,
+        "joy": 0.0005,
+        "fear": 0.0004
+      },
+      "dominant_emotion": "sadness"
+    }
+  },
+  "cross_validation": {
+    "shared_emotions_comparison": {
+      "anger": {
+        "hartmann_en": 0.0046,
+        "feelit_it": 0.0007,
+        "delta": 0.0039
+      },
+      "fear": {
+        "hartmann_en": 0.0035,
+        "feelit_it": 0.0004,
+        "delta": 0.0031
+      },
+      "joy": {
+        "hartmann_en": 0.0028,
+        "feelit_it": 0.0005,
+        "delta": 0.0023
+      },
+      "sadness": {
+        "hartmann_en": 0.964,
+        "feelit_it": 0.9985,
+        "delta": 0.0345
+      }
+    },
+    "hartmann_dominant_shared": "sadness",
+    "feelit_dominant": "sadness",
+    "is_concordant": true,
+    "max_delta": 0.0345,
+    "note": "Concordanza tra analisi EN e IT sulle 4 emozioni condivise. Delta alto suggerisce possibile alterazione emotiva nella traduzione."
+  }
+}

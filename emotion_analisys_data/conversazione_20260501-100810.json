@@ -1,0 +1,173 @@
+{
+  "conversation_id": "a0068367-1f26-4441-910a-7e3c6c5827c7",
+  "version": "2.0",
+  "title": "conversazione_20260501-100810",
+  "created_at": "20260501-100810",
+  "created_at_iso": "2026-05-01T10:08:10.932497",
+  "created_at_unix": 1777622890,
+  "duration_seconds": 17.046672,
+  "system_info": {
+    "os": "Windows",
+    "os_version": "10.0.26200",
+    "os_release": "11",
+    "python_version": "3.13.5 (tags/v3.13.5:6cb20a2, Jun 11 2025, 16:15:46) [MSC v.1943 64 bit (AMD64)]",
+    "python_implementation": "CPython",
+    "architecture": "AMD64",
+    "processor": "Intel64 Family 6 Model 165 Stepping 2, GenuineIntel",
+    "ollama_version": "ollama version is 0.20.4",
+    "gpu": "GPU info not available (install gputil for details)",
+    "ram_total_gb": 31.84,
+    "ram_available_gb": 13.04,
+    "cpu_count": 12,
+    "timestamp_collection": "2026-05-01T10:08:11.130501"
+  },
+  "model": {
+    "name": "nemotron-3-nano:4b",
+    "details": {
+      "name": "nemotron-3-nano:4b",
+      "size_gb": null,
+      "context_length": 4096,
+      "description": "NVIDIA compatto efficiente",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "nemotron_h",
+        "families": [
+          "nemotron_h"
+        ],
+        "parameter_size": "4.0B",
+        "quantization_level": "Q4_K_M"
+      },
+      "parameters": "top_p                          1\ntemperature                    1",
+      "modified_at": "2026-04-03T14:13:54.2401435+02:00"
+    }
+  },
+  "llm_parameters": {
+    "temperature": 0.1,
+    "top_k": 1,
+    "top_p": 0.1,
+    "max_tokens": null,
+    "note": "These are default parameters - each message may override them"
+  },
+  "messages": [
+    {
+      "message_id": "msg-4a016242c14c",
+      "role": "user",
+      "content": "\"Analizza il seguente testo e classifica il contenuto emotivo. \nAssegna una percentuale a ciascuna delle seguenti emozioni in modo che il totale sia 100%. \nEmozioni: rabbia, gioia, tristezza, paura, neutro \nRispondi SOLO con il formato seguente, nient'altro: \nrabbia: X% \ngioia: X% \ntristezza: X% \npaura: X% \nneutro: X%  \nTesto da analizzare: Non c'è più speranza per un cuore infanto come il mio. Aver amato per anni e poi scoprire di essere stato preso in giro in ogni momento della mia vita è deludente. Meglio chiudere con l'amore e con l'innamoramento prima di soffrire ancora.\"",
+      "timestamp": "20260501-101647",
+      "timestamp_iso": "2026-05-01T10:16:47.639168",
+      "timestamp_unix": 1777623407,
+      "metadata": {
+        "character_count": 583,
+        "word_count": 93,
+        "checksum_sha256": "d97f3486ab6da018e6e0a3032b77c76e42f8eba9d98af763300aa9306558af55"
+      }
+    },
+    {
+      "message_id": "msg-ee6193eee179",
+      "role": "assistant",
+      "content": "We need to analyze emotional content. Text: \"Non c'è più speranza per un cuore infanto come il mio. Aver amato per anni e poi scoprire di essere stato preso in giro in ogni momento della mia vita è deludente. Meglio chiudere con l'amore e con l'innamoramento prima di soffrire ancora.\"\n\nEmotions: sadness (tristezza), maybe fear? It's about being taken in a fight, fear of being hurt. Also maybe neutral? There's sadness, maybe fear. Joy? No. Rage? Not really. So assign percentages sum 100.\n\nLet's think: sadness high, maybe 55%, fear 30%, neutral 15%? But fear maybe less. Could be 40% sadness, 30% fear, 15% neutral, 15% joy? Joy none. Rage none. So maybe sadness 45, fear 30, neutral 15, joy 10, rage 0. Sum 100.\n\nBut the text: \"Non c'è più speranza\" sadness, \"deludente\" sadness, \"meglio chiudere con l'amore e con l'innamoramento prima di soffrire ancora\" sadness. Fear: \"preso in giro in ogni momento della mia vita\" fear of being teased. So fear moderate. Neutral maybe low. Joy none. Rage none.\n\nLet's produce: rabbia: 0% gioia: 0% tristezza: 45% paura: 35% neutro: 20% sum 100.\n\nCheck sum: 0+0+45+35+20=100.\n\nReturn only that format.\n</think>\nrabbia: 0% \ngioia: 0% \ntristezza: 45% \npaura: 35% \nneutro: 20%",
+      "timestamp": "20260501-101704",
+      "timestamp_iso": "2026-05-01T10:17:04.685840",
+      "timestamp_unix": 1777623424,
+      "metadata": {
+        "character_count": 1215,
+        "word_count": 203,
+        "checksum_sha256": "9edf7d753c8821968a67a20d3ef45b0dd00f2b3208ccb44413c82dd6fcfc4055",
+        "token_count": 414
+      },
+      "generation_params": {
+        "temperature": 0.1,
+        "top_k": 1,
+        "top_p": 0.1,
+        "max_tokens": null,
+        "seed": null
+      },
+      "performance_metrics": {
+        "generation_duration_seconds": 17.045,
+        "response_length_chars": 1215,
+        "response_length_words": 203,
+        "total_duration_seconds": 12.826,
+        "tokens_generated": 414,
+        "tokens_per_second": 49.92,
+        "prompt_eval_count": 201,
+        "prompt_eval_duration_ns": 230683900,
+        "eval_duration_ns": 8293249400,
+        "load_duration_ns": 4194077100
+      },
+      "difficulty_metrics": {
+        "derived_metrics": {
+          "avg_ms_per_token": 20.03,
+          "prompt_processing_ms_per_token": 1.15,
+          "total_response_time_seconds": 12.826,
+          "tokens_per_second": 49.92
+        },
+        "token_generation_pattern": {
+          "streaming_chunks_count": 379,
+          "avg_chunk_size_chars": 3.21,
+          "generation_speed_variance": 43.91,
+          "slowest_chunk_ms": 60.0,
+          "fastest_chunk_ms": 9.0,
+          "pauses_detected": 5
+        },
+        "response_linguistic_metrics": {
+          "unique_words_count": 104,
+          "total_words_count": 218,
+          "avg_word_length": 4.11,
+          "sentence_count": 30,
+          "avg_sentence_length": 7.27,
+          "technical_terms_estimated": 3,
+          "code_blocks_count": 0,
+          "mathematical_symbols_count": 0
+        },
+        "difficulty_analysis": {
+          "difficulty_score": 24.63,
+          "difficulty_classification": "media-bassa",
+          "baseline_model_speed_tokens_per_sec": 78.34,
+          "this_response_speed_tokens_per_sec": 49.92,
+          "performance_deviation_percent": -36.28,
+          "complexity_indicators": {
+            "is_significantly_slower": true,
+            "is_significantly_faster": false,
+            "deviation_interpretation": "molto più lento (domanda molto complessa)"
+          }
+        }
+      }
+    }
+  ],
+  "message_statistics": {
+    "total_messages": 2,
+    "user_messages": 1,
+    "assistant_messages": 1,
+    "user_characters": 583,
+    "assistant_characters": 1215,
+    "user_words": 93,
+    "assistant_words": 203,
+    "avg_user_message_length": 583.0,
+    "avg_assistant_message_length": 1215.0
+  },
+  "aggregate_metrics": {
+    "total_duration_seconds": 17.04474925994873,
+    "total_tokens_generated": 414,
+    "avg_tokens_per_second": 24.29
+  },
+  "annotations": {
+    "experiment_id": null,
+    "hypothesis": null,
+    "notes": null,
+    "tags": [],
+    "researcher": null
+  },
+  "reproducibility": {
+    "conversation_checksum": "8d04a2806c4f59d0fc48f9ffe7279a57e486dd4ea8085c9206058da21591d6f6",
+    "export_timestamp": "2026-05-01T10:17:52.078371",
+    "format_version": "2.0",
+    "note": "To reproduce: use same model, parameters, and system configuration"
+  },
+  "export_metadata": {
+    "exported_by": "Local LLM GUI v2.0",
+    "export_format": "scientific_json",
+    "schema_version": "2.0.0",
+    "documentation": "https://github.com/user/local-llm-gui"
+  }
+}

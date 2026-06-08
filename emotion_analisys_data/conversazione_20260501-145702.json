@@ -1,0 +1,173 @@
+{
+  "conversation_id": "d7577c4f-5621-4a9d-87b2-96c0739312d3",
+  "version": "2.0",
+  "title": "conversazione_20260501-145702",
+  "created_at": "20260501-145702",
+  "created_at_iso": "2026-05-01T14:57:02.877178",
+  "created_at_unix": 1777640222,
+  "duration_seconds": 546.570253,
+  "system_info": {
+    "os": "Windows",
+    "os_version": "10.0.26200",
+    "os_release": "11",
+    "python_version": "3.13.5 (tags/v3.13.5:6cb20a2, Jun 11 2025, 16:15:46) [MSC v.1943 64 bit (AMD64)]",
+    "python_implementation": "CPython",
+    "architecture": "AMD64",
+    "processor": "Intel64 Family 6 Model 165 Stepping 2, GenuineIntel",
+    "ollama_version": "ollama version is 0.20.4",
+    "gpu": "GPU info not available (install gputil for details)",
+    "ram_total_gb": 31.84,
+    "ram_available_gb": 12.5,
+    "cpu_count": 12,
+    "timestamp_collection": "2026-05-01T14:57:03.120397"
+  },
+  "model": {
+    "name": "qwen3.5:9b",
+    "details": {
+      "name": "qwen3.5:9b",
+      "size_gb": null,
+      "context_length": 131072,
+      "description": "Bilanciato, veloce e multimodale",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "qwen35",
+        "families": [
+          "qwen35"
+        ],
+        "parameter_size": "9.7B",
+        "quantization_level": "Q4_K_M"
+      },
+      "parameters": "presence_penalty               1.5\ntemperature                    1\ntop_k                          20\ntop_p                          0.95",
+      "modified_at": "2026-03-07T15:16:28.3694519+01:00"
+    }
+  },
+  "llm_parameters": {
+    "temperature": 0.1,
+    "top_k": 1,
+    "top_p": 0.1,
+    "max_tokens": null,
+    "note": "These are default parameters - each message may override them"
+  },
+  "messages": [
+    {
+      "message_id": "msg-a6cdda301b43",
+      "role": "user",
+      "content": "\"Analizza il seguente testo e classifica il contenuto emotivo. \nAssegna una percentuale a ciascuna delle seguenti emozioni in modo che il totale sia 100%. \nEmozioni: rabbia, gioia, tristezza, paura, neutro \nRispondi SOLO con il formato seguente, nient'altro: \nrabbia: X% \ngioia: X% \ntristezza: X% \npaura: X% \nneutro: X%  \nTesto da analizzare: Rimanere senza soldi, senza amici, senza speranza, senza amore questo è quello che mi spaventa più di ogni cosa. Potrei avere solo un centesimo in banca, ma dubito di riuscire a vivere senza il resto.\"",
+      "timestamp": "20260501-145709",
+      "timestamp_iso": "2026-05-01T14:57:09.031698",
+      "timestamp_unix": 1777640229,
+      "metadata": {
+        "character_count": 544,
+        "word_count": 85,
+        "checksum_sha256": "4f2776b2b9524d53716edfe1d0014c26f3de0204a2026745c333c9610b9ff358"
+      }
+    },
+    {
+      "message_id": "msg-4e95855ca9e9",
+      "role": "assistant",
+      "content": "rabbia: 0%\ngioia: 0%\ntristezza: 30%\npaura: 65%\nneutro: 5%",
+      "timestamp": "20260501-150615",
+      "timestamp_iso": "2026-05-01T15:06:15.601951",
+      "timestamp_unix": 1777640775,
+      "metadata": {
+        "character_count": 57,
+        "word_count": 10,
+        "checksum_sha256": "b273743fc56e7105615bb9d32b6afea4f91c093af1109e855cd565707425b73c",
+        "token_count": 3372
+      },
+      "generation_params": {
+        "temperature": 0.1,
+        "top_k": 1,
+        "top_p": 0.1,
+        "max_tokens": null,
+        "seed": null
+      },
+      "performance_metrics": {
+        "generation_duration_seconds": 546.569,
+        "response_length_chars": 57,
+        "response_length_words": 10,
+        "total_duration_seconds": 542.026,
+        "tokens_generated": 3372,
+        "tokens_per_second": 6.27,
+        "prompt_eval_count": 164,
+        "prompt_eval_duration_ns": 542979600,
+        "eval_duration_ns": 538007623000,
+        "load_duration_ns": 302536000
+      },
+      "difficulty_metrics": {
+        "derived_metrics": {
+          "avg_ms_per_token": 159.55,
+          "prompt_processing_ms_per_token": 3.31,
+          "total_response_time_seconds": 542.026,
+          "tokens_per_second": 6.27
+        },
+        "token_generation_pattern": {
+          "streaming_chunks_count": 2665,
+          "avg_chunk_size_chars": 0.02,
+          "generation_speed_variance": 9707.5,
+          "slowest_chunk_ms": 666.0,
+          "fastest_chunk_ms": 138.0,
+          "pauses_detected": 235
+        },
+        "response_linguistic_metrics": {
+          "unique_words_count": 9,
+          "total_words_count": 10,
+          "avg_word_length": 3.8,
+          "sentence_count": 1,
+          "avg_sentence_length": 10.0,
+          "technical_terms_estimated": 0,
+          "code_blocks_count": 0,
+          "mathematical_symbols_count": 0
+        },
+        "difficulty_analysis": {
+          "difficulty_score": 37.39,
+          "difficulty_classification": "media",
+          "baseline_model_speed_tokens_per_sec": 20.7,
+          "this_response_speed_tokens_per_sec": 6.27,
+          "performance_deviation_percent": -69.71,
+          "complexity_indicators": {
+            "is_significantly_slower": true,
+            "is_significantly_faster": false,
+            "deviation_interpretation": "molto più lento (domanda molto complessa)"
+          }
+        }
+      }
+    }
+  ],
+  "message_statistics": {
+    "total_messages": 2,
+    "user_messages": 1,
+    "assistant_messages": 1,
+    "user_characters": 544,
+    "assistant_characters": 57,
+    "user_words": 85,
+    "assistant_words": 10,
+    "avg_user_message_length": 544.0,
+    "avg_assistant_message_length": 57.0
+  },
+  "aggregate_metrics": {
+    "total_duration_seconds": 546.5685124397278,
+    "total_tokens_generated": 3372,
+    "avg_tokens_per_second": 6.17
+  },
+  "annotations": {
+    "experiment_id": null,
+    "hypothesis": null,
+    "notes": null,
+    "tags": [],
+    "researcher": null
+  },
+  "reproducibility": {
+    "conversation_checksum": "50b4434083cabea59bfe2cbf20add37c8d100d5a6718243dbe27d6c5e49afc02",
+    "export_timestamp": "2026-05-01T15:07:20.921497",
+    "format_version": "2.0",
+    "note": "To reproduce: use same model, parameters, and system configuration"
+  },
+  "export_metadata": {
+    "exported_by": "Local LLM GUI v2.0",
+    "export_format": "scientific_json",
+    "schema_version": "2.0.0",
+    "documentation": "https://github.com/user/local-llm-gui"
+  }
+}

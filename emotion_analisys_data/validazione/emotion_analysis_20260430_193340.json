@@ -1,0 +1,122 @@
+{
+  "metadata": {
+    "timestamp_iso": "2026-04-30T19:33:23.790899",
+    "timestamp_unix": 1777570403,
+    "analysis_duration_seconds": 0.938,
+    "text_it_checksum_sha256": "c77610f4d4cbaafea435e61113b657378f795901412eabf513f0a2da70c7a9a7",
+    "text_it_char_count": 140,
+    "text_it_word_count": 23,
+    "text_en_char_count": 136,
+    "text_en_word_count": 24,
+    "device": "cpu",
+    "target_emotion": "anger"
+  },
+  "text": {
+    "original_it": "La furia con cui si scatenò contro l'uomo non aveva eguali. Ogni colpo inferto provocava danni irreparabili, ma gli avevano ucciso il figlio",
+    "translated_en": "The fury with which he fought against the man had no equal. Every blow inflicted caused irreparable damage, but they had killed his son.",
+    "translation_model": "Helsinki-NLP/opus-mt-it-en"
+  },
+  "analysis": {
+    "hartmann_ekman_7": {
+      "model": "j-hartmann/emotion-english-distilroberta-base",
+      "language": "en",
+      "classes": 7,
+      "scores": {
+        "anger": 0.9583,
+        "disgust": 0.0195,
+        "neutral": 0.0139,
+        "sadness": 0.0048,
+        "fear": 0.0015,
+        "surprise": 0.0013,
+        "joy": 0.0007
+      },
+      "dominant_emotion": "anger"
+    },
+    "goemotions_28": {
+      "model": "SamLowe/roberta-base-go_emotions",
+      "language": "en",
+      "classes": 28,
+      "scores": {
+        "anger": 0.4356,
+        "neutral": 0.2663,
+        "sadness": 0.1203,
+        "annoyance": 0.1085,
+        "disapproval": 0.0267,
+        "disappointment": 0.026,
+        "disgust": 0.0215,
+        "approval": 0.0124,
+        "fear": 0.012,
+        "realization": 0.0112,
+        "grief": 0.0083,
+        "admiration": 0.0058,
+        "caring": 0.0056,
+        "embarrassment": 0.0035,
+        "optimism": 0.0028,
+        "desire": 0.0022,
+        "amusement": 0.002,
+        "surprise": 0.0018,
+        "confusion": 0.0018,
+        "remorse": 0.0017,
+        "love": 0.0017,
+        "joy": 0.0017,
+        "curiosity": 0.0017,
+        "pride": 0.0014,
+        "gratitude": 0.0014,
+        "nervousness": 0.0013,
+        "relief": 0.001,
+        "excitement": 0.0009
+      },
+      "dominant_emotion": "anger",
+      "aggregated_ekman_7": {
+        "anger": 0.5251,
+        "neutral": 0.2564,
+        "sadness": 0.147,
+        "joy": 0.0244,
+        "disgust": 0.0198,
+        "surprise": 0.0152,
+        "fear": 0.0122
+      }
+    },
+    "feelit_4": {
+      "model": "MilaNLProc/feel-it-italian-emotion",
+      "language": "it",
+      "classes": 4,
+      "scores": {
+        "anger": 0.8522,
+        "fear": 0.1225,
+        "sadness": 0.0224,
+        "joy": 0.0029
+      },
+      "dominant_emotion": "anger"
+    }
+  },
+  "cross_validation": {
+    "shared_emotions_comparison": {
+      "anger": {
+        "hartmann_en": 0.9583,
+        "feelit_it": 0.8522,
+        "delta": 0.1061
+      },
+      "fear": {
+        "hartmann_en": 0.0015,
+        "feelit_it": 0.1225,
+        "delta": 0.121
+      },
+      "joy": {
+        "hartmann_en": 0.0007,
+        "feelit_it": 0.0029,
+        "delta": 0.0022
+      },
+      "sadness": {
+        "hartmann_en": 0.0048,
+        "feelit_it": 0.0224,
+        "delta": 0.0176
+      }
+    },
+    "hartmann_dominant_shared": "anger",
+    "feelit_dominant": "anger",
+    "is_concordant": true,
+    "max_delta": 0.121,
+    "note": "Concordanza tra analisi EN e IT sulle 4 emozioni condivise. Delta alto suggerisce possibile alterazione emotiva nella traduzione."
+  }
+}

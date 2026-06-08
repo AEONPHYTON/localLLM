@@ -1,0 +1,173 @@
+{
+  "conversation_id": "66b886bd-dc89-4b5f-bbef-299492a49e3a",
+  "version": "2.0",
+  "title": "conversazione_20260501-112753",
+  "created_at": "20260501-112753",
+  "created_at_iso": "2026-05-01T11:27:53.692930",
+  "created_at_unix": 1777627673,
+  "duration_seconds": 4.95578,
+  "system_info": {
+    "os": "Windows",
+    "os_version": "10.0.26200",
+    "os_release": "11",
+    "python_version": "3.13.5 (tags/v3.13.5:6cb20a2, Jun 11 2025, 16:15:46) [MSC v.1943 64 bit (AMD64)]",
+    "python_implementation": "CPython",
+    "architecture": "AMD64",
+    "processor": "Intel64 Family 6 Model 165 Stepping 2, GenuineIntel",
+    "ollama_version": "ollama version is 0.20.4",
+    "gpu": "GPU info not available (install gputil for details)",
+    "ram_total_gb": 31.84,
+    "ram_available_gb": 12.61,
+    "cpu_count": 12,
+    "timestamp_collection": "2026-05-01T11:27:53.955585"
+  },
+  "model": {
+    "name": "tinyllama:1.1b",
+    "details": {
+      "name": "tinyllama:1.1b",
+      "size_gb": null,
+      "context_length": 2048,
+      "description": "Smallest fastest",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "llama",
+        "families": [
+          "llama"
+        ],
+        "parameter_size": "1B",
+        "quantization_level": "Q4_0"
+      },
+      "parameters": "stop                           \"<|system|>\"\nstop                           \"<|user|>\"\nstop                           \"<|assistant|>\"\nstop                           \"</s>\"",
+      "modified_at": "2026-01-17T20:33:29.0927833+01:00"
+    }
+  },
+  "llm_parameters": {
+    "temperature": 0.1,
+    "top_k": 1,
+    "top_p": 0.1,
+    "max_tokens": null,
+    "note": "These are default parameters - each message may override them"
+  },
+  "messages": [
+    {
+      "message_id": "msg-b4c5464a8d7d",
+      "role": "user",
+      "content": "\"Analizza il seguente testo e classifica il contenuto emotivo. \nAssegna una percentuale a ciascuna delle seguenti emozioni in modo che il totale sia 100%. \nEmozioni: rabbia, gioia, tristezza, paura, neutro \nRispondi SOLO con il formato seguente, nient'altro: \nrabbia: X% \ngioia: X% \ntristezza: X% \npaura: X% \nneutro: X%  \nTesto da analizzare: Quando si costruisce un palazzo, si parte dalle fondamenta, poi si fanno i pilastri di sostegno, il tetto, i muri e si completa l'interno aggiungendo tutto il resto\"",
+      "timestamp": "20260501-112759",
+      "timestamp_iso": "2026-05-01T11:27:59.896752",
+      "timestamp_unix": 1777627679,
+      "metadata": {
+        "character_count": 508,
+        "word_count": 78,
+        "checksum_sha256": "56cab96f34f7a62db1f228e6155a7f28a57efd508604365f882b4c971d5ab935"
+      }
+    },
+    {
+      "message_id": "msg-d4093eca77e4",
+      "role": "assistant",
+      "content": "Consegna: \nRabbia: 10% \nGioia: 10% \nTristezza: 10% \nPaura: 10% \nNeutro: 10% \n\nClassificazione: \nRabbia: 90% \nGioia: 10% \nTristezza: 10% \nPaura: 10% \nNeutro: 10%",
+      "timestamp": "20260501-112804",
+      "timestamp_iso": "2026-05-01T11:28:04.852532",
+      "timestamp_unix": 1777627684,
+      "metadata": {
+        "character_count": 160,
+        "word_count": 22,
+        "checksum_sha256": "23f76cae91c27f3fa8d7a0e763417ac4c3f8c4d3c209f325fc798f8c9d9c4dd4",
+        "token_count": 110
+      },
+      "generation_params": {
+        "temperature": 0.1,
+        "top_k": 1,
+        "top_p": 0.1,
+        "max_tokens": null,
+        "seed": null
+      },
+      "performance_metrics": {
+        "generation_duration_seconds": 4.954,
+        "response_length_chars": 160,
+        "response_length_words": 22,
+        "total_duration_seconds": 0.829,
+        "tokens_generated": 110,
+        "tokens_per_second": 157.42,
+        "prompt_eval_count": 217,
+        "prompt_eval_duration_ns": 25064900,
+        "eval_duration_ns": 698757600,
+        "load_duration_ns": 52660100
+      },
+      "difficulty_metrics": {
+        "derived_metrics": {
+          "avg_ms_per_token": 6.35,
+          "prompt_processing_ms_per_token": 0.12,
+          "total_response_time_seconds": 0.829,
+          "tokens_per_second": 157.42
+        },
+        "token_generation_pattern": {
+          "streaming_chunks_count": 110,
+          "avg_chunk_size_chars": 1.45,
+          "generation_speed_variance": 3.25,
+          "slowest_chunk_ms": 15.0,
+          "fastest_chunk_ms": 1.0,
+          "pauses_detected": 2
+        },
+        "response_linguistic_metrics": {
+          "unique_words_count": 9,
+          "total_words_count": 22,
+          "avg_word_length": 4.77,
+          "sentence_count": 1,
+          "avg_sentence_length": 22.0,
+          "technical_terms_estimated": 1,
+          "code_blocks_count": 0,
+          "mathematical_symbols_count": 0
+        },
+        "difficulty_analysis": {
+          "difficulty_score": 17.25,
+          "difficulty_classification": "media-bassa",
+          "baseline_model_speed_tokens_per_sec": 67.43,
+          "this_response_speed_tokens_per_sec": 157.42,
+          "performance_deviation_percent": 133.46,
+          "complexity_indicators": {
+            "is_significantly_slower": false,
+            "is_significantly_faster": true,
+            "deviation_interpretation": "molto più veloce (domanda molto semplice)"
+          }
+        }
+      }
+    }
+  ],
+  "message_statistics": {
+    "total_messages": 2,
+    "user_messages": 1,
+    "assistant_messages": 1,
+    "user_characters": 508,
+    "assistant_characters": 160,
+    "user_words": 78,
+    "assistant_words": 22,
+    "avg_user_message_length": 508.0,
+    "avg_assistant_message_length": 160.0
+  },
+  "aggregate_metrics": {
+    "total_duration_seconds": 4.954224109649658,
+    "total_tokens_generated": 110,
+    "avg_tokens_per_second": 22.2
+  },
+  "annotations": {
+    "experiment_id": null,
+    "hypothesis": null,
+    "notes": null,
+    "tags": [],
+    "researcher": null
+  },
+  "reproducibility": {
+    "conversation_checksum": "c25b54bd935c8de33151be217314d92205db65a2a18b22046a2d49f48e501ca7",
+    "export_timestamp": "2026-05-01T11:28:25.713508",
+    "format_version": "2.0",
+    "note": "To reproduce: use same model, parameters, and system configuration"
+  },
+  "export_metadata": {
+    "exported_by": "Local LLM GUI v2.0",
+    "export_format": "scientific_json",
+    "schema_version": "2.0.0",
+    "documentation": "https://github.com/user/local-llm-gui"
+  }
+}

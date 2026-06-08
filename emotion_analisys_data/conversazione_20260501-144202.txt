@@ -1,0 +1,22 @@
+Conversazione: conversazione_20260501-144202
+Salvata il: 2026-05-01 14:42:31
+================================================================================
+
+[2026-05-01 14:42:10]
+Messaggio: "Analizza il seguente testo e classifica il contenuto emotivo. 
+Assegna una percentuale a ciascuna delle seguenti emozioni in modo che il totale sia 100%. 
+Emozioni: rabbia, gioia, tristezza, paura, neutro 
+Rispondi SOLO con il formato seguente, nient'altro: 
+rabbia: X% 
+gioia: X% 
+tristezza: X% 
+paura: X% 
+neutro: X%  
+Testo da analizzare: Ti ho dovuto lasciare troppo presto. Ho capito troppo tardi quanto eri importante per me. La colpa è mia che non ho saputo amare quanto avrei voluto"
+
+[2026-05-01 14:42:16]
+Risposta: rabbia: 5% 
+gioia: 5% 
+tristezza: 60% 
+paura: 10% 
+neutro: 20%
